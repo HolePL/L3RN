@@ -1,0 +1,1102 @@
+{
+  "wersja": "0.3",
+  "data": "2026-12-14",
+  "cel": "matura 2027, formuła 2023",
+  "sciezka_opis": "Każdy przedmiot ma jedną kolejność nauki (pole sciezka). Ekran główny pokazuje pierwszy nieukończony element ścieżki każdego przedmiotu. Powtórki i fiszki działają osobno i obejmują tylko to, co uczeń już przerobił.",
+  "legenda_status": {
+    "wzorcowy": "gotowy wzór do akceptacji",
+    "planowany": "jest w spisie, treść do napisania"
+  },
+  "przedmioty": [
+    {
+      "id": "mat",
+      "przedmiot": "Matematyka",
+      "poziom": "podstawowy",
+      "egzamin": "5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zadań, próg 30%, karta wzorów CKE i prosty kalkulator",
+      "dzialy": [
+        {
+          "id": "mat-01",
+          "tytul": "Liczby rzeczywiste",
+          "moduly": [
+            {
+              "id": "mat-01-01",
+              "tytul": "Zbiory liczbowe i przedziały",
+              "status": "planowany",
+              "wizualizacja": "Oś liczbowa: przeciągane końce przedziału, suma i część wspólna dwóch przedziałów zmieniają się na żywo"
+            },
+            {
+              "id": "mat-01-02",
+              "tytul": "Podzielność i reszty z dzielenia, proste dowody (I.2)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-01-03",
+              "tytul": "Potęgi i pierwiastki, także stopnia nieparzystego z liczb ujemnych (I.3–I.5)",
+              "status": "planowany",
+              "wizualizacja": "Wykres y = aˣ dla kilku podstaw: monotoniczność potęgowania dla a > 1 i 0 < a < 1"
+            },
+            {
+              "id": "mat-01-04",
+              "tytul": "Logarytmy: związek z potęgą, logarytm iloczynu, ilorazu i potęgi (I.9)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-01-05",
+              "tytul": "Procenty, procent składany, lokaty i kredyty (I.8)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-01-06",
+              "tytul": "Wartość bezwzględna i odległość na osi",
+              "status": "planowany",
+              "wizualizacja": "Odległość |x − a| jako odcinek na osi; zbiór rozwiązań |x − a| < r podświetla się przy zmianie a i r"
+            }
+          ]
+        },
+        {
+          "id": "mat-02",
+          "tytul": "Wyrażenia algebraiczne",
+          "moduly": [
+            {
+              "id": "mat-02-01",
+              "tytul": "Wzory skróconego mnożenia: (a + b)², (a − b)², a² − b² (II.1)",
+              "status": "planowany",
+              "wizualizacja": "Kwadrat (a + b)² rozcięty na cztery prostokąty: pokazuje, skąd bierze się 2ab"
+            },
+            {
+              "id": "mat-02-02",
+              "tytul": "Działania na wielomianach, wyłączanie przed nawias (II.2–II.3)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-02-03",
+              "tytul": "Mnożenie i dzielenie wyrażeń wymiernych (II.4)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-02-04",
+              "tytul": "Przekształcanie wzorów",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-03",
+          "tytul": "Równania i nierówności",
+          "moduly": [
+            {
+              "id": "mat-03-01",
+              "tytul": "Równania i nierówności liniowe, także sprzeczne i tożsamościowe (III.1–III.3)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-03-02",
+              "tytul": "Równania kwadratowe",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-03-03",
+              "tytul": "Nierówności kwadratowe",
+              "status": "planowany",
+              "wizualizacja": "Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań"
+            },
+            {
+              "id": "mat-03-04",
+              "tytul": "Równania wielomianowe w postaci iloczynowej",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-03-05",
+              "tytul": "Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1)",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-04",
+          "tytul": "Układy równań",
+          "moduly": [
+            {
+              "id": "mat-04-01",
+              "tytul": "Układy równań liniowych: metody rozwiązywania",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-04-02",
+              "tytul": "Interpretacja graficzna układu",
+              "status": "planowany",
+              "wizualizacja": "Dwie proste z suwakami współczynników: jeden punkt wspólny, brak (równoległe) lub nieskończenie wiele (pokrywają się)"
+            },
+            {
+              "id": "mat-04-03",
+              "tytul": "Zadania tekstowe prowadzące do układów",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-05",
+          "tytul": "Funkcje",
+          "moduly": [
+            {
+              "id": "mat-05-01",
+              "tytul": "Pojęcie funkcji, dziedzina, zbiór wartości, odczytywanie z wykresu",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-05-02",
+              "tytul": "Przesunięcia wykresów: y = f(x − a), y = f(x) + b (V.12)",
+              "status": "planowany",
+              "wizualizacja": "Wykres dowolnej funkcji z suwakami wektora przesunięcia; pod spodem zmienia się wzór"
+            },
+            {
+              "id": "mat-05-03",
+              "tytul": "Funkcja liniowa: współczynniki, wyznaczanie wzoru (V.5–V.6)",
+              "status": "planowany",
+              "wizualizacja": "Prosta y = ax + b z suwakami a i b: a obraca prostą, b przesuwa ją w pionie"
+            },
+            {
+              "id": "mat-05-04",
+              "tytul": "Funkcja kwadratowa",
+              "status": "wzorcowy",
+              "wizualizacja": "Parabola z suwakami a, b, c oraz a, p, q (postać kanoniczna); znak Δ i liczba miejsc zerowych na żywo",
+              "plik": "matematyka/moduly/mat-05-04-funkcja-kwadratowa.md"
+            },
+            {
+              "id": "mat-05-05",
+              "tytul": "Proporcjonalność odwrotna, funkcja y = a/x (V.13)",
+              "status": "planowany",
+              "wizualizacja": "Hiperbola z suwakiem a: zmiana ćwiartek dla a < 0"
+            },
+            {
+              "id": "mat-05-06",
+              "tytul": "Funkcja wykładnicza i logarytmiczna w zastosowaniach (V.14)",
+              "status": "planowany",
+              "wizualizacja": "y = aˣ z suwakiem podstawy: wzrost dla a > 1, spadek dla 0 < a < 1, wspólny punkt (0, 1)"
+            },
+            {
+              "id": "mat-05-07",
+              "tytul": "Funkcje w zastosowaniach (modele z życia)",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-06",
+          "tytul": "Ciągi",
+          "moduly": [
+            {
+              "id": "mat-06-01",
+              "tytul": "Ciągi: wzór ogólny, wzór rekurencyjny, monotoniczność (VI.1–VI.3)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-06-02",
+              "tytul": "Ciąg arytmetyczny",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-06-03",
+              "tytul": "Ciąg geometryczny",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-06-04",
+              "tytul": "Ciągi w zadaniach praktycznych (VI.7)",
+              "status": "planowany",
+              "wizualizacja": "Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)"
+            }
+          ]
+        },
+        {
+          "id": "mat-07",
+          "tytul": "Trygonometria",
+          "moduly": [
+            {
+              "id": "mat-07-01",
+              "tytul": "Funkcje trygonometryczne kąta ostrego",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-07-02",
+              "tytul": "Kąty od 0° do 180°, wartości szczególne",
+              "status": "planowany",
+              "wizualizacja": "Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego"
+            },
+            {
+              "id": "mat-07-03",
+              "tytul": "Tożsamości trygonometryczne",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-07-04",
+              "tytul": "Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)",
+              "status": "planowany",
+              "uwagi": "Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony"
+            }
+          ]
+        },
+        {
+          "id": "mat-08",
+          "tytul": "Planimetria",
+          "moduly": [
+            {
+              "id": "mat-08-01",
+              "tytul": "Kąty, proste równoległe i prostopadłe",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-08-02",
+              "tytul": "Trójkąty: Pitagoras, nierówność trójkąta, Tales",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-08-03",
+              "tytul": "Przystawanie i podobieństwo figur",
+              "status": "planowany",
+              "wizualizacja": "Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy"
+            },
+            {
+              "id": "mat-08-04",
+              "tytul": "Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-08-05",
+              "tytul": "Okrąg i koło: kąty środkowe i wpisane, styczna",
+              "status": "planowany",
+              "wizualizacja": "Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia"
+            },
+            {
+              "id": "mat-08-06",
+              "tytul": "Pola i obwody, wycinek koła i długość łuku (VIII.6)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-08-08",
+              "tytul": "Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-08-07",
+              "tytul": "Dowody geometryczne",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-09",
+          "tytul": "Geometria analityczna",
+          "moduly": [
+            {
+              "id": "mat-09-01",
+              "tytul": "Równanie prostej, proste równoległe i prostopadłe",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-09-02",
+              "tytul": "Długość i środek odcinka",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-09-03",
+              "tytul": "Równanie okręgu",
+              "status": "planowany",
+              "wizualizacja": "Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo"
+            },
+            {
+              "id": "mat-09-04",
+              "tytul": "Symetrie względem osi i początku układu",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-10",
+          "tytul": "Stereometria",
+          "moduly": [
+            {
+              "id": "mat-10-01",
+              "tytul": "Graniastosłupy",
+              "status": "planowany",
+              "wizualizacja": "Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą"
+            },
+            {
+              "id": "mat-10-02",
+              "tytul": "Ostrosłupy",
+              "status": "planowany",
+              "wizualizacja": "Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą"
+            },
+            {
+              "id": "mat-10-03",
+              "tytul": "Bryły obrotowe: walec, stożek, kula",
+              "status": "planowany",
+              "wizualizacja": "Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę"
+            },
+            {
+              "id": "mat-10-04",
+              "tytul": "Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6)",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-11",
+          "tytul": "Kombinatoryka",
+          "moduly": [
+            {
+              "id": "mat-11-01",
+              "tytul": "Reguła mnożenia i reguła dodawania",
+              "status": "planowany",
+              "wizualizacja": "Drzewko wyborów rozwijane krok po kroku"
+            },
+            {
+              "id": "mat-11-02",
+              "tytul": "Zliczanie: ustawienia i wybory bez powtórzeń",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "mat-12",
+          "tytul": "Rachunek prawdopodobieństwa i statystyka",
+          "moduly": [
+            {
+              "id": "mat-12-01",
+              "tytul": "Prawdopodobieństwo klasyczne",
+              "status": "planowany"
+            },
+            {
+              "id": "mat-12-02",
+              "tytul": "Średnia arytmetyczna i średnia ważona (XII.2)",
+              "status": "planowany",
+              "uwagi": "Odchylenia standardowego nie ma w wymaganiach od 2025; mediana do potwierdzenia [Z]"
+            }
+          ]
+        },
+        {
+          "id": "mat-13",
+          "tytul": "Optymalizacja",
+          "moduly": [
+            {
+              "id": "mat-13-01",
+              "tytul": "Zadania optymalizacyjne z funkcją kwadratową",
+              "status": "planowany",
+              "wizualizacja": "Prostokąt o stałym obwodzie z suwakiem boku obok wykresu pola: maksimum w wierzchołku paraboli"
+            }
+          ]
+        },
+        {
+          "id": "mat-14",
+          "tytul": "Rozumowanie i dowody algebraiczne",
+          "moduly": [
+            {
+              "id": "mat-14-01",
+              "tytul": "Dowody algebraiczne: podzielność, reszty, proste nierówności",
+              "status": "planowany"
+            }
+          ]
+        }
+      ],
+      "sciezka": [
+        "mat-01-01",
+        "mat-01-02",
+        "mat-01-03",
+        "mat-01-04",
+        "mat-01-05",
+        "mat-01-06",
+        "mat-02-01",
+        "mat-02-02",
+        "mat-02-03",
+        "mat-02-04",
+        "mat-03-01",
+        "mat-04-01",
+        "mat-04-02",
+        "mat-04-03",
+        "mat-05-01",
+        "mat-05-02",
+        "mat-05-03",
+        "mat-03-02",
+        "mat-05-04",
+        "mat-03-03",
+        "mat-13-01",
+        "mat-03-04",
+        "mat-03-05",
+        "mat-05-05",
+        "mat-05-06",
+        "mat-05-07",
+        "mat-06-01",
+        "mat-06-02",
+        "mat-06-03",
+        "mat-06-04",
+        "mat-07-01",
+        "mat-07-02",
+        "mat-07-03",
+        "mat-07-04",
+        "mat-08-01",
+        "mat-08-02",
+        "mat-08-03",
+        "mat-08-04",
+        "mat-08-05",
+        "mat-08-06",
+        "mat-08-08",
+        "mat-08-07",
+        "mat-09-01",
+        "mat-09-02",
+        "mat-09-03",
+        "mat-09-04",
+        "mat-10-01",
+        "mat-10-02",
+        "mat-10-03",
+        "mat-10-04",
+        "mat-11-01",
+        "mat-11-02",
+        "mat-12-01",
+        "mat-12-02",
+        "mat-14-01"
+      ]
+    },
+    {
+      "id": "pol",
+      "przedmiot": "Język polski",
+      "poziom": "podstawowy",
+      "egzamin": "Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test historycznoliteracki 15, wypracowanie 35), próg 30%. Ustny: maj 2027, zadanie jawne + niejawne, 30 pkt, lista 76 pytań jawnych na lata 2026–2028",
+      "dzialy": [
+        {
+          "id": "pol-00",
+          "tytul": "Warsztat maturalny (przed epokami)",
+          "moduly": [
+            {
+              "id": "pol-00-01",
+              "tytul": "Jak wygląda matura z polskiego 2027 i jak ją punktują",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-02",
+              "tytul": "Rodzaje i gatunki literackie",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-03",
+              "tytul": "Środki stylistyczne z przykładami",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-04",
+              "tytul": "Wypracowanie: teza, argument, przykład, kontekst, kompozycja",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-05",
+              "tytul": "Konteksty: jakie są i jak je wpleść",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-06",
+              "tytul": "Język polski w użyciu: czytanie tekstów nieliterackich",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-07",
+              "tytul": "Notatka syntetyzująca (60–90 wyrazów)",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-08",
+              "tytul": "Funkcje języka, perswazja i manipulacja, norma i błędy",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-09",
+              "tytul": "Ortografia 2026: stare i nowe zasady",
+              "status": "planowany",
+              "uwagi": "Egzaminatorzy uznają obie wersje w latach 2026–2030"
+            },
+            {
+              "id": "pol-00-10",
+              "tytul": "Matura ustna: jak zbudować 10-minutową wypowiedź",
+              "status": "planowany"
+            },
+            {
+              "id": "pol-00-11",
+              "tytul": "Oś czasu epok",
+              "status": "planowany",
+              "wizualizacja": "Oś czasu epok z lekturami, wydarzeniami historycznymi i nakładaniem się epok; kliknięcie otwiera epokę"
+            },
+            {
+              "id": "pol-00-12",
+              "tytul": "Lektury ze szkoły podstawowej w teście: bajki Krasickiego, Dziady cz. II, Pan Tadeusz (księgi I, II, IV, X, XI, XII), Zemsta, Balladyna",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "pol-01",
+          "tytul": "Biblia",
+          "lektury": [
+            {
+              "id": "lek-biblia",
+              "tytul": "Biblia",
+              "fragmenty": "Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana"
+            }
+          ]
+        },
+        {
+          "id": "pol-02",
+          "tytul": "Antyk",
+          "status": "wzorcowy",
+          "plik": "polski/epoki/pol-02-antyk.md",
+          "lektury": [
+            {
+              "id": "lek-mitologia",
+              "tytul": "Mitologia, cz. I Grecja",
+              "autor": "Jan Parandowski",
+              "status": "wzorcowy",
+              "plik": "polski/lektury/lek-mitologia.md"
+            },
+            {
+              "id": "lek-iliada",
+              "tytul": "Iliada (fragmenty)",
+              "autor": "Homer",
+              "status": "wzorcowy",
+              "plik": "polski/lektury/lek-iliada.md"
+            },
+            {
+              "id": "lek-antygona",
+              "tytul": "Antygona",
+              "autor": "Sofokles",
+              "status": "wzorcowy",
+              "plik": "polski/lektury/lek-antygona.md"
+            }
+          ],
+          "warto_znac": [
+            "Sofokles, Król Edyp",
+            "Horacy, wybrane pieśni (carpe diem, Exegi monumentum)",
+            "Platon, mit jaskini (z Państwa)"
+          ]
+        },
+        {
+          "id": "pol-03",
+          "tytul": "Średniowiecze",
+          "lektury": [
+            {
+              "id": "lek-lament",
+              "tytul": "Lament świętokrzyski (fragmenty)"
+            },
+            {
+              "id": "lek-polikarp",
+              "tytul": "Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)"
+            },
+            {
+              "id": "lek-roland",
+              "tytul": "Pieśń o Rolandzie (fragmenty)"
+            }
+          ],
+          "wiersze_w_tescie": [
+            "Bogurodzica"
+          ],
+          "z_podstawy_2018": [
+            "Legenda o św. Aleksym (fragmenty)",
+            "Kwiatki świętego Franciszka z Asyżu (fragmenty)",
+            "Gall Anonim, Kronika polska (fragmenty)"
+          ],
+          "warto_znac": [
+            "Dante, Boska komedia (fragmenty Piekła)"
+          ]
+        },
+        {
+          "id": "pol-04",
+          "tytul": "Renesans",
+          "lektury": [
+            {
+              "id": "lek-makbet",
+              "tytul": "Makbet",
+              "autor": "William Szekspir"
+            }
+          ],
+          "wiersze_w_tescie": [
+            "Jan Kochanowski, Pieśń IX ks. I",
+            "Jan Kochanowski, Pieśń V ks. II",
+            "Jan Kochanowski, Treny IX, X, XI"
+          ],
+          "z_podstawy_2018": [
+            "Jan Kochanowski, Odprawa posłów greckich",
+            "William Szekspir, Romeo i Julia",
+            "Piotr Skarga, Kazania sejmowe (fragmenty)"
+          ],
+          "warto_znac": [
+            "Jan Kochanowski, Treny (cały cykl) i wybrane fraszki"
+          ]
+        },
+        {
+          "id": "pol-05",
+          "tytul": "Barok",
+          "lektury": [
+            {
+              "id": "lek-skapiec",
+              "tytul": "Skąpiec",
+              "autor": "Molier"
+            }
+          ],
+          "uwagi": "Skąpiec (1668) to klasycyzm francuski w czasach baroku; w szkole omawiany przy baroku lub oświeceniu [Z]",
+          "z_podstawy_2018": [
+            "Jan Chryzostom Pasek, Pamiętniki (fragmenty)"
+          ],
+          "warto_znac": [
+            "Mikołaj Sęp Szarzyński, wybrane sonety",
+            "Jan Andrzej Morsztyn, wybrane wiersze"
+          ]
+        },
+        {
+          "id": "pol-06",
+          "tytul": "Oświecenie",
+          "lektury": [
+            {
+              "id": "lek-satyra",
+              "tytul": "Wybrana satyra",
+              "autor": "Ignacy Krasicki"
+            }
+          ],
+          "wiersze_w_tescie": [
+            "Ignacy Krasicki, Hymn do miłości ojczyzny"
+          ],
+          "warto_znac": [
+            "Julian Ursyn Niemcewicz, Powrót posła"
+          ]
+        },
+        {
+          "id": "pol-07",
+          "tytul": "Romantyzm",
+          "lektury": [
+            {
+              "id": "lek-ballady",
+              "tytul": "Ballady i romanse, w tym Romantyczność",
+              "autor": "Adam Mickiewicz"
+            },
+            {
+              "id": "lek-dziady3",
+              "tytul": "Dziady cz. III",
+              "autor": "Adam Mickiewicz"
+            }
+          ],
+          "wiersze_w_tescie": [
+            "Adam Mickiewicz, Oda do młodości",
+            "Juliusz Słowacki, Testament mój"
+          ],
+          "z_podstawy_2018": [
+            "Adam Mickiewicz, Konrad Wallenrod",
+            "Adam Mickiewicz, Pan Tadeusz (lista ze szkoły podstawowej)"
+          ],
+          "warto_znac": [
+            "Juliusz Słowacki, Kordian",
+            "Adam Mickiewicz, Sonety krymskie"
+          ]
+        },
+        {
+          "id": "pol-08",
+          "tytul": "Pozytywizm",
+          "lektury": [
+            {
+              "id": "lek-lalka",
+              "tytul": "Lalka",
+              "autor": "Bolesław Prus"
+            },
+            {
+              "id": "lek-potop",
+              "tytul": "Potop (fragmenty)",
+              "autor": "Henryk Sienkiewicz"
+            },
+            {
+              "id": "lek-zbrodnia",
+              "tytul": "Zbrodnia i kara",
+              "autor": "Fiodor Dostojewski"
+            }
+          ],
+          "z_podstawy_2018": [
+            "Bolesław Prus, Z legend dawnego Egiptu",
+            "Eliza Orzeszkowa, Gloria victis"
+          ],
+          "warto_znac": [
+            "Eliza Orzeszkowa, Nad Niemnem",
+            "Bolesław Prus, Kamizelka"
+          ]
+        },
+        {
+          "id": "pol-09",
+          "tytul": "Młoda Polska",
+          "lektury": [
+            {
+              "id": "lek-wesele",
+              "tytul": "Wesele",
+              "autor": "Stanisław Wyspiański"
+            },
+            {
+              "id": "lek-chlopi",
+              "tytul": "Chłopi (fragmenty)",
+              "autor": "Władysław Stanisław Reymont"
+            }
+          ],
+          "z_podstawy_2018": [
+            "Stefan Żeromski, Rozdzióbią nas kruki, wrony…"
+          ],
+          "warto_znac": [
+            "Stefan Żeromski, Ludzie bezdomni",
+            "Kazimierz Przerwa-Tetmajer i Jan Kasprowicz, wybrane wiersze"
+          ]
+        },
+        {
+          "id": "pol-10",
+          "tytul": "Dwudziestolecie międzywojenne",
+          "lektury": [
+            {
+              "id": "lek-przedwiosnie",
+              "tytul": "Przedwiośnie",
+              "autor": "Stefan Żeromski"
+            },
+            {
+              "id": "lek-ferdydurke",
+              "tytul": "Ferdydurke (fragmenty)",
+              "autor": "Witold Gombrowicz"
+            }
+          ],
+          "warto_znac": [
+            "Michaił Bułhakow, Mistrz i Małgorzata",
+            "Franz Kafka, Proces",
+            "Bruno Schulz, Sklepy cynamonowe"
+          ]
+        },
+        {
+          "id": "pol-11",
+          "tytul": "Literatura wojny i okupacji",
+          "lektury": [
+            {
+              "id": "lek-borowski",
+              "tytul": "Proszę państwa do gazu",
+              "autor": "Tadeusz Borowski"
+            },
+            {
+              "id": "lek-inny-swiat",
+              "tytul": "Inny świat (fragmenty)",
+              "autor": "Gustaw Herling-Grudziński"
+            },
+            {
+              "id": "lek-krall",
+              "tytul": "Zdążyć przed Panem Bogiem",
+              "autor": "Hanna Krall"
+            }
+          ],
+          "z_podstawy_2018": [
+            "Tadeusz Borowski, Ludzie, którzy szli",
+            "Józef Mackiewicz, Droga donikąd (fragmenty)"
+          ],
+          "warto_znac": [
+            "Zofia Nałkowska, Medaliony",
+            "Krzysztof Kamil Baczyński, wybrane wiersze",
+            "Czesław Miłosz, Campo di Fiori"
+          ]
+        },
+        {
+          "id": "pol-12",
+          "tytul": "Literatura powojenna (po 1945)",
+          "lektury": [
+            {
+              "id": "lek-dzuma",
+              "tytul": "Dżuma",
+              "autor": "Albert Camus"
+            },
+            {
+              "id": "lek-1984",
+              "tytul": "Rok 1984",
+              "autor": "George Orwell"
+            },
+            {
+              "id": "lek-tango",
+              "tytul": "Tango",
+              "autor": "Sławomir Mrożek"
+            },
+            {
+              "id": "lek-edek",
+              "tytul": "Górą „Edek”",
+              "autor": "Marek Nowakowski"
+            },
+            {
+              "id": "lek-tokarczuk",
+              "tytul": "Profesor Andrews w Warszawie",
+              "autor": "Olga Tokarczuk"
+            },
+            {
+              "id": "lek-kapuscinski",
+              "tytul": "Podróże z Herodotem (fragmenty)",
+              "autor": "Ryszard Kapuściński"
+            }
+          ],
+          "z_podstawy_2018": [
+            "Marek Nowakowski, Raport o stanie wojennym (wybrane opowiadanie)"
+          ],
+          "warto_znac": [
+            "Zbigniew Herbert, Przesłanie Pana Cogito, Potęga smaku",
+            "Wisława Szymborska, wybrane wiersze",
+            "Tadeusz Różewicz, Ocalony",
+            "Aldous Huxley, Nowy wspaniały świat"
+          ]
+        },
+        {
+          "id": "pol-13",
+          "tytul": "Literatura po 1989",
+          "lektury": [
+            {
+              "id": "lek-miejsce",
+              "tytul": "Miejsce",
+              "autor": "Andrzej Stasiuk"
+            }
+          ],
+          "z_podstawy_2018": [
+            "Antoni Libera, Madame",
+            "Jacek Dukaj, Katedra"
+          ],
+          "warto_znac": [
+            "Olga Tokarczuk, Prawiek i inne czasy",
+            "Wiesław Myśliwski, Traktat o łuskaniu fasoli"
+          ]
+        }
+      ],
+      "w_kazdej_epoce": [
+        "Charakter epoki: ramy czasowe, filozofia, światopogląd, sztuka",
+        "Najważniejsi twórcy i pojęcia",
+        "Lektury: streszczenie, opracowanie, postacie, motywy, konteksty, cytaty",
+        "Pytania jawne z matury ustnej z planem wypowiedzi",
+        "Tematy wypracowań z poprzednich lat pasujące do epoki",
+        "Teksty spoza listy, które mogą pojawić się w teście (poezja, fragmenty)"
+      ],
+      "w_kazdej_lekturze": [
+        "Metryczka",
+        "Streszczenie szczegółowe",
+        "Plan wydarzeń",
+        "Opracowanie (problematyka, interpretacja)",
+        "Postacie",
+        "Motywy z odnośnikami",
+        "Konteksty",
+        "Cytaty",
+        "Pytania jawne",
+        "Fiszki"
+      ],
+      "objasnienie_dodatkowych": {
+        "wiersze_w_tescie": "Wiersze wymienione w podstawie: test może sprawdzać ich znajomość, fragment zawsze jest w arkuszu (informator CKE, rozdz. 3.1)",
+        "z_podstawy_2018": "Lektury obowiązkowe z podstawy 2018, które wolno wykorzystać jako lekturę obowiązkową w wypracowaniu do 2028 r. (informator CKE, rozdz. 2.1)",
+        "warto_znac": "Dodatkowe, spoza wymagań: dobre jako drugi utwór lub kontekst w wypracowaniu (wybór redakcji, krótka karta)"
+      },
+      "sciezka": [
+        "pol-00-01",
+        "pol-00-11",
+        "pol-00-02",
+        "pol-00-03",
+        "pol-00-04",
+        "pol-00-05",
+        "lek-biblia",
+        "pol-02",
+        "lek-mitologia",
+        "lek-iliada",
+        "lek-antygona",
+        "pol-00-10",
+        "pol-00-06",
+        "pol-00-07",
+        "pol-03",
+        "lek-lament",
+        "lek-polikarp",
+        "lek-roland",
+        "pol-04",
+        "lek-makbet",
+        "pol-00-08",
+        "pol-05",
+        "lek-skapiec",
+        "pol-06",
+        "lek-satyra",
+        "pol-00-09",
+        "pol-07",
+        "lek-ballady",
+        "lek-dziady3",
+        "pol-00-12",
+        "pol-08",
+        "lek-lalka",
+        "lek-potop",
+        "lek-zbrodnia",
+        "pol-09",
+        "lek-wesele",
+        "lek-chlopi",
+        "pol-10",
+        "lek-przedwiosnie",
+        "lek-ferdydurke",
+        "pol-11",
+        "lek-borowski",
+        "lek-inny-swiat",
+        "lek-krall",
+        "pol-12",
+        "lek-dzuma",
+        "lek-1984",
+        "lek-tango",
+        "lek-edek",
+        "lek-tokarczuk",
+        "lek-kapuscinski",
+        "pol-13",
+        "lek-miejsce"
+      ]
+    },
+    {
+      "id": "ang",
+      "przedmiot": "Język angielski",
+      "poziom": "podstawowy i rozszerzony",
+      "egzamin": "PP: 6 maja 2027, 120 min, 60 pkt (słuchanie 15, czytanie 20, środki językowe 13, e-mail/wpis 100–150 słów 12). PR: 7 maja 2027, 150 min, 60 pkt (słuchanie 15, czytanie 18, środki językowe 14, list formalny/rozprawka/artykuł 200–250 słów 13)",
+      "uklad": "Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagadnieniem gramatycznym, a osobna ścieżka uczy typów zadań egzaminacyjnych. Treści tylko na rozszerzenie są oznaczone PR. Poziom podstawowy: B1/B1+, rozszerzony: B2/B2+",
+      "dzialy": [
+        {
+          "id": "ang-A",
+          "tytul": "Moduły tematyczne (słownictwo + gramatyka)",
+          "moduly": [
+            {
+              "id": "ang-01",
+              "tytul": "Człowiek + czasy teraźniejsze (Present Simple, Continuous, stative verbs)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-02",
+              "tytul": "Miejsce zamieszkania + czasy przeszłe (Past Simple, Continuous, used to, would)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-03",
+              "tytul": "Edukacja + Present Perfect Simple i Continuous",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-04",
+              "tytul": "Praca + okresy warunkowe 0–III i wishes (PR: okresy mieszane, inwersja)",
+              "status": "wzorcowy",
+              "plik": "angielski/moduly/ang-04-praca-conditionals.md",
+              "slownictwo": "angielski/moduly/ang-04-slownictwo.json"
+            },
+            {
+              "id": "ang-05",
+              "tytul": "Życie prywatne + Past Perfect i narracja",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-06",
+              "tytul": "Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-07",
+              "tytul": "Zakupy i usługi + stopniowanie przymiotników, porównania",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-08",
+              "tytul": "Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-09",
+              "tytul": "Kultura + strona bierna (passive, have something done)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-10",
+              "tytul": "Sport + czasowniki modalne (teraźniejszość i przeszłość)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-11",
+              "tytul": "Zdrowie + bezokolicznik i gerund (verb patterns)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-12",
+              "tytul": "Nauka i technika + mowa zależna (reported speech)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-13",
+              "tytul": "Świat przyrody + zdania względne (relative clauses)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-14",
+              "tytul": "Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags",
+              "status": "planowany"
+            }
+          ]
+        },
+        {
+          "id": "ang-B",
+          "tytul": "Umiejętności egzaminacyjne",
+          "moduly": [
+            {
+              "id": "ang-B1",
+              "tytul": "Rozumienie ze słuchu: typy zadań i strategie",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B2",
+              "tytul": "Rozumienie tekstów pisanych: typy zadań i strategie",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B3",
+              "tytul": "Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B4",
+              "tytul": "Słowotwórstwo: przedrostki i przyrostki (PR)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B5",
+              "tytul": "E-mail / wpis na blogu lub forum (PP, 100–150 słów)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B6",
+              "tytul": "List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B7",
+              "tytul": "Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału",
+              "status": "planowany"
+            },
+            {
+              "id": "ang-B8",
+              "tytul": "Phrasal verbs i kolokacje najczęstsze na maturze",
+              "status": "planowany"
+            }
+          ]
+        }
+      ],
+      "sciezka": [
+        "ang-01",
+        "ang-B5",
+        "ang-02",
+        "ang-B1",
+        "ang-03",
+        "ang-B2",
+        "ang-04",
+        "ang-B3",
+        "ang-05",
+        "ang-06",
+        "ang-B4",
+        "ang-07",
+        "ang-B7",
+        "ang-08",
+        "ang-B8",
+        "ang-09",
+        "ang-10",
+        "ang-11",
+        "ang-12",
+        "ang-B6",
+        "ang-13",
+        "ang-14"
+      ]
+    }
+  ]
+}

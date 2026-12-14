@@ -1,0 +1,1055 @@
+{
+  "id": "ang-04-slownictwo",
+  "modul": "ang-04",
+  "obszar": "praca",
+  "hasla": [
+    {
+      "id": "ang-04-v01",
+      "en": "apply for a job",
+      "pl": "ubiegać się o pracę",
+      "przyklad": "She applied for a job at a bank.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v02",
+      "en": "job application",
+      "pl": "podanie o pracę",
+      "przyklad": "I sent three job applications last week.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v03",
+      "en": "CV (BrE) / résumé (AmE)",
+      "pl": "życiorys, CV",
+      "przyklad": "Update your CV before you apply.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v04",
+      "en": "cover letter",
+      "pl": "list motywacyjny",
+      "przyklad": "A good cover letter explains why you want the job.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v05",
+      "en": "job interview",
+      "pl": "rozmowa kwalifikacyjna",
+      "przyklad": "I've got a job interview on Monday.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v06",
+      "en": "vacancy",
+      "pl": "wolne stanowisko, wakat",
+      "przyklad": "There's a vacancy in the sales department.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v07",
+      "en": "candidate / applicant",
+      "pl": "kandydat",
+      "przyklad": "They interviewed ten candidates.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v08",
+      "en": "hire / take on",
+      "pl": "zatrudnić",
+      "przyklad": "The shop took on two students for the summer.",
+      "poziom": "PR",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v09",
+      "en": "qualifications",
+      "pl": "kwalifikacje",
+      "przyklad": "You need the right qualifications for this job.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v10",
+      "en": "gain experience",
+      "pl": "zdobyć doświadczenie",
+      "przyklad": "I want to gain some experience abroad.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v11",
+      "en": "salary",
+      "pl": "pensja (miesięczna, roczna)",
+      "przyklad": "Her salary is paid monthly.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v12",
+      "en": "wage(s)",
+      "pl": "płaca (godzinowa, tygodniowa)",
+      "przyklad": "The minimum wage has gone up.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v13",
+      "en": "full-time / part-time",
+      "pl": "na pełny etat / na część etatu",
+      "przyklad": "He works part-time in a restaurant.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v14",
+      "en": "flexible hours / flexitime",
+      "pl": "elastyczne godziny pracy",
+      "przyklad": "The job offers flexible hours.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v15",
+      "en": "work overtime",
+      "pl": "pracować w nadgodzinach",
+      "przyklad": "I had to work overtime to finish the project.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v16",
+      "en": "shift / work shifts",
+      "pl": "zmiana / pracować na zmiany",
+      "przyklad": "Nurses often work night shifts.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v17",
+      "en": "benefits / perks",
+      "pl": "dodatkowe świadczenia",
+      "przyklad": "Free gym membership is one of the perks.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v18",
+      "en": "pay rise (BrE) / raise (AmE)",
+      "pl": "podwyżka",
+      "przyklad": "I'm going to ask for a pay rise.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v19",
+      "en": "promotion / be promoted",
+      "pl": "awans / awansować",
+      "przyklad": "She was promoted to manager.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v20",
+      "en": "work from home / remote work",
+      "pl": "praca zdalna",
+      "przyklad": "Many people now work from home.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v21",
+      "en": "employer",
+      "pl": "pracodawca",
+      "przyklad": "My employer pays for my training.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v22",
+      "en": "employee",
+      "pl": "pracownik",
+      "przyklad": "The company has 200 employees.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v23",
+      "en": "colleague / co-worker",
+      "pl": "współpracownik",
+      "przyklad": "I get on well with my colleagues.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v24",
+      "en": "staff",
+      "pl": "personel",
+      "przyklad": "The staff are very friendly.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v25",
+      "en": "freelancer / self-employed",
+      "pl": "wolny strzelec / samozatrudniony",
+      "przyklad": "As a freelancer, she chooses her own projects.",
+      "poziom": "PR",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v26",
+      "en": "trainee / intern",
+      "pl": "stażysta, praktykant",
+      "przyklad": "He's working as an intern at a law firm.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-04-v27",
+      "en": "resign / quit",
+      "pl": "zrezygnować z pracy",
+      "przyklad": "He quit his job to travel the world.",
+      "poziom": "PP",
+      "grupa": "utrata"
+    },
+    {
+      "id": "ang-04-v28",
+      "en": "be fired / be dismissed",
+      "pl": "zostać zwolnionym (dyscyplinarnie)",
+      "przyklad": "She was fired for being late every day.",
+      "poziom": "PP",
+      "grupa": "utrata"
+    },
+    {
+      "id": "ang-04-v29",
+      "en": "be made redundant / be laid off",
+      "pl": "zostać zwolnionym (likwidacja stanowiska)",
+      "przyklad": "Fifty workers were made redundant when the factory closed.",
+      "poziom": "PR",
+      "grupa": "utrata"
+    },
+    {
+      "id": "ang-04-v30",
+      "en": "unemployed / unemployment",
+      "pl": "bezrobotny / bezrobocie",
+      "przyklad": "Unemployment among young people is falling.",
+      "poziom": "PP",
+      "grupa": "utrata"
+    },
+    {
+      "id": "ang-04-v31",
+      "en": "retire / retirement / pension",
+      "pl": "przejść na emeryturę / emerytura / świadczenie emerytalne",
+      "przyklad": "My grandfather retired at 65.",
+      "poziom": "PP",
+      "grupa": "utrata"
+    },
+    {
+      "id": "ang-04-v32",
+      "en": "demanding",
+      "pl": "wymagający",
+      "przyklad": "Teaching is a demanding job.",
+      "poziom": "PP",
+      "grupa": "cechy"
+    },
+    {
+      "id": "ang-04-v33",
+      "en": "rewarding",
+      "pl": "dający satysfakcję",
+      "przyklad": "Working with children is very rewarding.",
+      "poziom": "PP",
+      "grupa": "cechy"
+    },
+    {
+      "id": "ang-04-v34",
+      "en": "well-paid / badly-paid",
+      "pl": "dobrze / źle płatny",
+      "przyklad": "It's a well-paid but stressful job.",
+      "poziom": "PP",
+      "grupa": "cechy"
+    },
+    {
+      "id": "ang-04-v35",
+      "en": "challenging",
+      "pl": "stanowiący wyzwanie",
+      "przyklad": "I'm looking for something more challenging.",
+      "poziom": "PP",
+      "grupa": "cechy"
+    },
+    {
+      "id": "ang-04-v36",
+      "en": "monotonous / repetitive",
+      "pl": "monotonny / powtarzalny",
+      "przyklad": "Factory work can be monotonous.",
+      "poziom": "PP",
+      "grupa": "cechy"
+    },
+    {
+      "id": "ang-04-v37",
+      "en": "make / earn a living",
+      "pl": "zarabiać na życie",
+      "przyklad": "He makes a living as a photographer.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v38",
+      "en": "run a business",
+      "pl": "prowadzić firmę",
+      "przyklad": "My parents run a small business.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v39",
+      "en": "be in charge of",
+      "pl": "być odpowiedzialnym za, kierować",
+      "przyklad": "She's in charge of the marketing team.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v40",
+      "en": "meet a deadline",
+      "pl": "zmieścić się w terminie",
+      "przyklad": "We worked all night to meet the deadline.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v41",
+      "en": "take a day off",
+      "pl": "wziąć dzień wolny",
+      "przyklad": "I'm taking a day off on Friday.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v42",
+      "en": "career ladder",
+      "pl": "drabina kariery",
+      "przyklad": "She climbed the career ladder quickly.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v43",
+      "en": "work-life balance",
+      "pl": "równowaga między pracą a życiem prywatnym",
+      "przyklad": "Remote work can improve your work-life balance.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v44",
+      "en": "job security",
+      "pl": "stabilność zatrudnienia",
+      "przyklad": "Many young people value job security.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v45",
+      "en": "burnout",
+      "pl": "wypalenie zawodowe",
+      "przyklad": "Long hours can lead to burnout.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-04-v46",
+      "en": "accountant",
+      "pl": "księgowy",
+      "przyklad": "She works as an accountant for a big firm.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v47",
+      "en": "architect",
+      "pl": "architekt",
+      "przyklad": "The architect designed a new library.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v48",
+      "en": "builder / construction worker",
+      "pl": "budowlaniec",
+      "przyklad": "The builders finished the roof in a week.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v49",
+      "en": "cashier",
+      "pl": "kasjer",
+      "przyklad": "The cashier gave me the wrong change.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v50",
+      "en": "chef / cook",
+      "pl": "szef kuchni / kucharz",
+      "przyklad": "The chef recommended the fish.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v51",
+      "en": "civil servant",
+      "pl": "urzędnik państwowy",
+      "przyklad": "Her father is a civil servant.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v52",
+      "en": "electrician",
+      "pl": "elektryk",
+      "przyklad": "We need an electrician to fix the lights.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v53",
+      "en": "engineer",
+      "pl": "inżynier",
+      "przyklad": "He's a software engineer.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v54",
+      "en": "firefighter",
+      "pl": "strażak",
+      "przyklad": "Firefighters rescued the family.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v55",
+      "en": "hairdresser",
+      "pl": "fryzjer",
+      "przyklad": "My hairdresser is always booked.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v56",
+      "en": "journalist",
+      "pl": "dziennikarz",
+      "przyklad": "The journalist interviewed the mayor.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v57",
+      "en": "lawyer / solicitor",
+      "pl": "prawnik / radca prawny",
+      "przyklad": "You should talk to a lawyer.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v58",
+      "en": "mechanic",
+      "pl": "mechanik",
+      "przyklad": "The mechanic repaired my car.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v59",
+      "en": "nurse",
+      "pl": "pielęgniarka, pielęgniarz",
+      "przyklad": "Nurses work long shifts.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v60",
+      "en": "plumber",
+      "pl": "hydraulik",
+      "przyklad": "Call a plumber, the pipe is leaking.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v61",
+      "en": "receptionist",
+      "pl": "recepcjonista",
+      "przyklad": "The receptionist booked a room for us.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v62",
+      "en": "sales representative",
+      "pl": "przedstawiciel handlowy",
+      "przyklad": "She's a sales representative for a drinks company.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v63",
+      "en": "shop assistant",
+      "pl": "sprzedawca w sklepie",
+      "przyklad": "The shop assistant helped me find a size.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v64",
+      "en": "vet",
+      "pl": "weterynarz",
+      "przyklad": "We took the dog to the vet.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v65",
+      "en": "waiter / waitress",
+      "pl": "kelner / kelnerka",
+      "przyklad": "The waitress brought the bill.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v66",
+      "en": "translator / interpreter",
+      "pl": "tłumacz pisemny / ustny",
+      "przyklad": "An interpreter helped at the meeting.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v67",
+      "en": "tradesman / craftsman",
+      "pl": "rzemieślnik",
+      "przyklad": "Skilled tradesmen are hard to find.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-04-v68",
+      "en": "office / headquarters",
+      "pl": "biuro / siedziba główna",
+      "przyklad": "The company's headquarters are in London.",
+      "poziom": "PP",
+      "grupa": "miejsca"
+    },
+    {
+      "id": "ang-04-v69",
+      "en": "factory / plant",
+      "pl": "fabryka / zakład",
+      "przyklad": "He works at a car plant.",
+      "poziom": "PP",
+      "grupa": "miejsca"
+    },
+    {
+      "id": "ang-04-v70",
+      "en": "department",
+      "pl": "dział",
+      "przyklad": "She works in the HR department.",
+      "poziom": "PP",
+      "grupa": "miejsca"
+    },
+    {
+      "id": "ang-04-v71",
+      "en": "branch",
+      "pl": "oddział, filia",
+      "przyklad": "The bank opened a new branch.",
+      "poziom": "PR",
+      "grupa": "miejsca"
+    },
+    {
+      "id": "ang-04-v72",
+      "en": "open-plan office",
+      "pl": "biuro typu open space",
+      "przyklad": "I find open-plan offices noisy.",
+      "poziom": "PR",
+      "grupa": "miejsca"
+    },
+    {
+      "id": "ang-04-v73",
+      "en": "attend a meeting",
+      "pl": "uczestniczyć w spotkaniu",
+      "przyklad": "I have to attend a meeting at 10.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v74",
+      "en": "deal with customers / complaints",
+      "pl": "obsługiwać klientów / reklamacje",
+      "przyklad": "She deals with customer complaints.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v75",
+      "en": "do paperwork",
+      "pl": "wypełniać dokumenty",
+      "przyklad": "I spend hours doing paperwork.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v76",
+      "en": "give a presentation",
+      "pl": "zrobić prezentację",
+      "przyklad": "He gave a presentation to the board.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v77",
+      "en": "make a decision",
+      "pl": "podjąć decyzję",
+      "przyklad": "The manager made a quick decision.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v78",
+      "en": "negotiate",
+      "pl": "negocjować",
+      "przyklad": "They negotiated a better contract.",
+      "poziom": "PR",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v79",
+      "en": "supervise",
+      "pl": "nadzorować",
+      "przyklad": "She supervises a team of five.",
+      "poziom": "PR",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v80",
+      "en": "work in a team / teamwork",
+      "pl": "pracować w zespole / praca zespołowa",
+      "przyklad": "Teamwork is essential here.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v81",
+      "en": "commute",
+      "pl": "dojeżdżać do pracy",
+      "przyklad": "I commute to work by train.",
+      "poziom": "PP",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v82",
+      "en": "be on duty / off duty",
+      "pl": "być na służbie / po służbie",
+      "przyklad": "The doctor is on duty tonight.",
+      "poziom": "PR",
+      "grupa": "czynnosci"
+    },
+    {
+      "id": "ang-04-v83",
+      "en": "job advert / job ad",
+      "pl": "ogłoszenie o pracę",
+      "przyklad": "I saw a job advert online.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v84",
+      "en": "requirements",
+      "pl": "wymagania",
+      "przyklad": "Do you meet the requirements?",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v85",
+      "en": "reference",
+      "pl": "referencje",
+      "przyklad": "My former boss wrote me a reference.",
+      "poziom": "PR",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v86",
+      "en": "shortlist",
+      "pl": "lista najlepszych kandydatów",
+      "przyklad": "Three candidates were shortlisted.",
+      "poziom": "PR",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v87",
+      "en": "probation period",
+      "pl": "okres próbny",
+      "przyklad": "There's a three-month probation period.",
+      "poziom": "PR",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v88",
+      "en": "skills / soft skills",
+      "pl": "umiejętności / umiejętności miękkie",
+      "przyklad": "Communication is a key soft skill.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v89",
+      "en": "work experience / work placement",
+      "pl": "praktyka zawodowa",
+      "przyklad": "I did a work placement at a hotel.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v90",
+      "en": "summer job / holiday job",
+      "pl": "praca wakacyjna",
+      "przyklad": "Lots of students have summer jobs.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v91",
+      "en": "volunteer",
+      "pl": "wolontariusz; pracować jako wolontariusz",
+      "przyklad": "She volunteers at an animal shelter.",
+      "poziom": "PP",
+      "grupa": "szukanie"
+    },
+    {
+      "id": "ang-04-v92",
+      "en": "earn",
+      "pl": "zarabiać",
+      "przyklad": "How much do you earn?",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v93",
+      "en": "bonus",
+      "pl": "premia",
+      "przyklad": "Everyone got a bonus at Christmas.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v94",
+      "en": "income",
+      "pl": "dochód",
+      "przyklad": "Her income has doubled.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v95",
+      "en": "tax",
+      "pl": "podatek",
+      "przyklad": "You pay tax on your salary.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v96",
+      "en": "contract / permanent contract / temporary contract",
+      "pl": "umowa / na czas nieokreślony / na czas określony",
+      "przyklad": "He signed a permanent contract.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v97",
+      "en": "paid leave / sick leave / maternity leave",
+      "pl": "płatny urlop / zwolnienie lekarskie / urlop macierzyński",
+      "przyklad": "She's on maternity leave.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v98",
+      "en": "annual leave / holiday",
+      "pl": "urlop wypoczynkowy",
+      "przyklad": "I've got 26 days' annual leave.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v99",
+      "en": "trade union",
+      "pl": "związek zawodowy",
+      "przyklad": "The trade union organised a strike.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v100",
+      "en": "go on strike",
+      "pl": "strajkować",
+      "przyklad": "Teachers went on strike.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v101",
+      "en": "working conditions",
+      "pl": "warunki pracy",
+      "przyklad": "Working conditions have improved.",
+      "poziom": "PP",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v102",
+      "en": "nine-to-five job",
+      "pl": "praca od 9 do 17, etatowa",
+      "przyklad": "I don't want a nine-to-five job.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v103",
+      "en": "perk / fringe benefit",
+      "pl": "dodatek pozapłacowy",
+      "przyklad": "A company car is a nice perk.",
+      "poziom": "PR",
+      "grupa": "warunki"
+    },
+    {
+      "id": "ang-04-v104",
+      "en": "reliable",
+      "pl": "solidny, godny zaufania",
+      "przyklad": "We need someone reliable.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v105",
+      "en": "hard-working",
+      "pl": "pracowity",
+      "przyklad": "She's very hard-working.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v106",
+      "en": "punctual",
+      "pl": "punktualny",
+      "przyklad": "Be punctual for the interview.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v107",
+      "en": "organised",
+      "pl": "zorganizowany",
+      "przyklad": "You need to be well organised.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v108",
+      "en": "ambitious",
+      "pl": "ambitny",
+      "przyklad": "He's ambitious and wants to be a director.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v109",
+      "en": "self-motivated",
+      "pl": "zmotywowany, samodzielny",
+      "przyklad": "We're looking for a self-motivated person.",
+      "poziom": "PR",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v110",
+      "en": "experienced / qualified",
+      "pl": "doświadczony / wykwalifikowany",
+      "przyklad": "She's a qualified nurse.",
+      "poziom": "PP",
+      "grupa": "cechy-osoby"
+    },
+    {
+      "id": "ang-04-v111",
+      "en": "take over",
+      "pl": "przejąć (firmę, obowiązki)",
+      "przyklad": "A bigger company took over the business.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v112",
+      "en": "set up a business",
+      "pl": "założyć firmę",
+      "przyklad": "She set up her own business at 25.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v113",
+      "en": "lay off",
+      "pl": "zwolnić (z powodu redukcji)",
+      "przyklad": "The factory laid off 200 workers.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v114",
+      "en": "fill in a form",
+      "pl": "wypełnić formularz",
+      "przyklad": "Fill in the application form.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v115",
+      "en": "turn down an offer",
+      "pl": "odrzucić ofertę",
+      "przyklad": "He turned down the job offer.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v116",
+      "en": "carry out",
+      "pl": "przeprowadzić, wykonać",
+      "przyklad": "We carried out a survey.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v117",
+      "en": "take on",
+      "pl": "zatrudnić; podjąć się",
+      "przyklad": "I can't take on any more work.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v118",
+      "en": "hand in your notice",
+      "pl": "złożyć wypowiedzenie",
+      "przyklad": "She handed in her notice yesterday.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v119",
+      "en": "work out",
+      "pl": "rozwiązać, wymyślić",
+      "przyklad": "We need to work out a solution.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v120",
+      "en": "get on with (colleagues)",
+      "pl": "dogadywać się (ze współpracownikami)",
+      "przyklad": "I get on well with my boss.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-04-v121",
+      "en": "climb the career ladder",
+      "pl": "piąć się po szczeblach kariery",
+      "przyklad": "He wants to climb the career ladder fast.",
+      "poziom": "PR",
+      "grupa": "idiomy"
+    },
+    {
+      "id": "ang-04-v122",
+      "en": "be snowed under",
+      "pl": "być zawalonym pracą",
+      "przyklad": "I'm snowed under with work this week.",
+      "poziom": "PR",
+      "grupa": "idiomy"
+    },
+    {
+      "id": "ang-04-v123",
+      "en": "call it a day",
+      "pl": "skończyć na dziś",
+      "przyklad": "Let's call it a day.",
+      "poziom": "PR",
+      "grupa": "idiomy"
+    },
+    {
+      "id": "ang-04-v124",
+      "en": "get the sack",
+      "pl": "zostać wylanym z pracy",
+      "przyklad": "He got the sack for stealing.",
+      "poziom": "PR",
+      "grupa": "idiomy"
+    },
+    {
+      "id": "ang-04-v125",
+      "en": "learn the ropes",
+      "pl": "wdrożyć się, poznać zasady",
+      "przyklad": "It took me a month to learn the ropes.",
+      "poziom": "PR",
+      "grupa": "idiomy"
+    },
+    {
+      "id": "ang-04-v126",
+      "en": "employ → employer, employee, employment, unemployed, unemployment",
+      "pl": "rodzina wyrazu: zatrudniać",
+      "przyklad": "Unemployment fell last year.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-04-v127",
+      "en": "apply → applicant, application",
+      "pl": "rodzina wyrazu: ubiegać się",
+      "przyklad": "The application deadline is Friday.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-04-v128",
+      "en": "qualify → qualification, qualified, unqualified",
+      "pl": "rodzina wyrazu: kwalifikować",
+      "przyklad": "He's unqualified for this role.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-04-v129",
+      "en": "responsible → responsibility, irresponsible",
+      "pl": "rodzina wyrazu: odpowiedzialny",
+      "przyklad": "It's a job with a lot of responsibility.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-04-v130",
+      "en": "profession → professional, unprofessional",
+      "pl": "rodzina wyrazu: zawód",
+      "przyklad": "His behaviour was unprofessional.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-04-v131",
+      "en": "retire → retirement, retired",
+      "pl": "rodzina wyrazu: przejść na emeryturę",
+      "przyklad": "She took early retirement.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}

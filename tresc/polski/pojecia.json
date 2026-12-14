@@ -1,0 +1,879 @@
+{
+  "id": "pol-pojecia",
+  "opis": "Fiszki z pojęciami do zakładki Polski → Pojęcia. Pojęcie z epoki odblokowuje się, gdy uczeń dojdzie do tej epoki w ścieżce; pojęcia ogólne są dostępne od początku.",
+  "pojecia": [
+    {
+      "id": "poj-001",
+      "termin": "motyw",
+      "definicja": "Powtarzający się w literaturze element treści: sytuacja, postać, przedmiot lub idea, np. motyw wędrówki.",
+      "przyklad": "motyw winy i kary: Antygona, Makbet, Zbrodnia i kara",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-002",
+      "termin": "topos",
+      "definicja": "Motyw utrwalony w kulturze od starożytności, powtarzany w wielu epokach, np. świat jako teatr, życie jako podróż.",
+      "przyklad": "theatrum mundi: Szekspir, Kochanowski",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-003",
+      "termin": "archetyp",
+      "definicja": "Pierwowzór postaci lub sytuacji, do którego odwołują się późniejsze utwory.",
+      "przyklad": "Prometeusz jako archetyp buntownika",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-004",
+      "termin": "alegoria",
+      "definicja": "Obraz, postać lub fabuła, która ma jedno, ustalone znaczenie ukryte, np. kobieta z wagą = sprawiedliwość.",
+      "przyklad": "Śmierć jako kościotrup w Rozmowie Mistrza Polikarpa",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-005",
+      "termin": "symbol",
+      "definicja": "Obraz lub przedmiot o wielu możliwych znaczeniach, które czytelnik odczytuje sam.",
+      "przyklad": "złoty róg i chochoł w Weselu",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-006",
+      "termin": "parabola",
+      "definicja": "Utwór, którego fabuła ma sens ogólny, uniwersalny; zdarzenia są przykładem prawdy o człowieku.",
+      "przyklad": "Dżuma Camusa",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-007",
+      "termin": "groteska",
+      "definicja": "Połączenie elementów sprzecznych: tragizmu i komizmu, realizmu i absurdu.",
+      "przyklad": "Ferdydurke, Tango",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-008",
+      "termin": "ironia",
+      "definicja": "Mówienie czegoś w taki sposób, by odbiorca zrozumiał coś przeciwnego.",
+      "przyklad": "satyry Krasickiego",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-009",
+      "termin": "satyra",
+      "definicja": "Utwór ośmieszający wady ludzi, grup lub zjawisk.",
+      "przyklad": "Krasicki, wybrana satyra",
+      "epoka": "pol-06",
+      "epoka_nazwa": "Oświecenie",
+      "kategoria": "gatunki"
+    },
+    {
+      "id": "poj-010",
+      "termin": "antyutopia (dystopia)",
+      "definicja": "Utwór pokazujący przyszłe społeczeństwo jako przerażające, zwykle totalitarne.",
+      "przyklad": "Rok 1984 Orwella",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "gatunki"
+    },
+    {
+      "id": "poj-011",
+      "termin": "reportaż",
+      "definicja": "Gatunek literatury faktu: relacja z rzeczywistych zdarzeń, często z perspektywy świadka.",
+      "przyklad": "Podróże z Herodotem, Zdążyć przed Panem Bogiem",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "gatunki"
+    },
+    {
+      "id": "poj-012",
+      "termin": "kontekst",
+      "definicja": "Wiedza spoza utworu, która pomaga go zinterpretować: historyczny, biograficzny, filozoficzny, kulturowy, literacki.",
+      "przyklad": "wymagany na maturze ustnej i w wypracowaniu",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-013",
+      "termin": "bohater dynamiczny",
+      "definicja": "Postać, która zmienia się w trakcie utworu.",
+      "przyklad": "Kmicic w Potopie, Raskolnikow",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-014",
+      "termin": "narrator wszechwiedzący",
+      "definicja": "Narrator, który wie wszystko o świecie i postaciach, także o ich myślach.",
+      "przyklad": "Iliada, Lalka (część rozdziałów)",
+      "epoka": "ogolne",
+      "epoka_nazwa": "Pojęcia ogólne",
+      "kategoria": "teoria"
+    },
+    {
+      "id": "poj-015",
+      "termin": "mit",
+      "definicja": "Opowieść o bogach i herosach, która tłumaczy świat, zjawiska i obyczaje.",
+      "przyklad": "Mitologia Parandowskiego",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-016",
+      "termin": "fatum",
+      "definicja": "Nieodwracalny los, przeznaczenie, któremu podlegają nawet bogowie.",
+      "przyklad": "klątwa Labdakidów w Antygonie",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-017",
+      "termin": "hybris",
+      "definicja": "Pycha, przekroczenie ludzkiej miary wobec bogów; prowadzi do kary.",
+      "przyklad": "Kreon, Niobe",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-018",
+      "termin": "konflikt tragiczny",
+      "definicja": "Starcie dwóch równorzędnych racji; każdy wybór prowadzi do klęski.",
+      "przyklad": "Antygona i Kreon",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-019",
+      "termin": "wina tragiczna",
+      "definicja": "Błąd bohatera, często nieświadomy, który uruchamia katastrofę.",
+      "przyklad": "upór Kreona",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-020",
+      "termin": "ironia tragiczna",
+      "definicja": "Bohater działa, by uniknąć nieszczęścia, a właśnie je sprowadza.",
+      "przyklad": "Edyp",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-021",
+      "termin": "katharsis",
+      "definicja": "Oczyszczenie widza przez litość i trwogę przeżyte podczas tragedii (Arystoteles).",
+      "przyklad": "reakcja widza na finał Antygony",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-022",
+      "termin": "mimesis",
+      "definicja": "Sztuka jako naśladowanie rzeczywistości (Platon, Arystoteles).",
+      "przyklad": "teoria sztuki antycznej",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-023",
+      "termin": "decorum",
+      "definicja": "Zasada stosowności: styl dopasowany do tematu; w tragedii śmierć nie dzieje się na scenie.",
+      "przyklad": "relacja Posłańca w Antygonie",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-024",
+      "termin": "kalokagatia",
+      "definicja": "Ideał łączący piękno fizyczne i dobro moralne.",
+      "przyklad": "grecki wzór człowieka",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-025",
+      "termin": "inwokacja",
+      "definicja": "Wezwanie Muzy lub bóstwa na początku utworu.",
+      "przyklad": "„Gniew, bogini, opiewaj...” w Iliadzie",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-026",
+      "termin": "porównanie homeryckie",
+      "definicja": "Rozbudowane porównanie, które rozwija się w osobny obraz.",
+      "przyklad": "Iliada",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-027",
+      "termin": "epitet stały",
+      "definicja": "Określenie stale przypisane postaci lub rzeczy.",
+      "przyklad": "„szybkonogi Achilles”",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-028",
+      "termin": "retardacja",
+      "definicja": "Spowolnienie akcji przez opisy lub dygresje.",
+      "przyklad": "opis tarczy Achillesa",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-029",
+      "termin": "carpe diem",
+      "definicja": "„Chwytaj dzień”: korzystaj z chwili, bo życie jest krótkie (Horacy).",
+      "przyklad": "kontekst do motywu przemijania",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-030",
+      "termin": "aurea mediocritas",
+      "definicja": "„Złoty środek”: umiar jako droga do szczęścia (Horacy).",
+      "przyklad": "kontekst do Skąpca",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-031",
+      "termin": "non omnis moriar",
+      "definicja": "„Nie wszystek umrę”: twórca przetrwa w swoim dziele (Horacy).",
+      "przyklad": "kontekst do motywu sławy",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-032",
+      "termin": "postawa prometejska",
+      "definicja": "Bunt w imię dobra ludzi, z gotowością na cierpienie.",
+      "przyklad": "Prometeusz, Konrad z Dziadów cz. III",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-033",
+      "termin": "stoicyzm",
+      "definicja": "Spokój wobec losu, panowanie nad emocjami, akceptacja tego, czego nie da się zmienić.",
+      "przyklad": "kontekst do Hioba, Dżumy",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-034",
+      "termin": "epikureizm",
+      "definicja": "Szczęście jako brak cierpienia i umiarkowana przyjemność.",
+      "przyklad": "kontekst do motywu szczęścia",
+      "epoka": "pol-02",
+      "epoka_nazwa": "Antyk",
+      "kategoria": "antyk"
+    },
+    {
+      "id": "poj-035",
+      "termin": "apokalipsa",
+      "definicja": "Objawienie o końcu świata i ostatecznym zwycięstwie dobra; też gatunek.",
+      "przyklad": "Apokalipsa św. Jana",
+      "epoka": "pol-01",
+      "epoka_nazwa": "Biblia",
+      "kategoria": "biblia"
+    },
+    {
+      "id": "poj-036",
+      "termin": "vanitas",
+      "definicja": "Motyw marności i przemijania wszystkiego, co ziemskie („marność nad marnościami”).",
+      "przyklad": "Księga Koheleta, sztuka baroku (martwa natura z czaszką)",
+      "epoka": "pol-01",
+      "epoka_nazwa": "Biblia",
+      "kategoria": "biblia"
+    },
+    {
+      "id": "poj-037",
+      "termin": "cierpienie niezawinione",
+      "definicja": "Cierpienie człowieka sprawiedliwego, który nie zawinił; pytanie o sens zła.",
+      "przyklad": "Księga Hioba",
+      "epoka": "pol-01",
+      "epoka_nazwa": "Biblia",
+      "kategoria": "biblia"
+    },
+    {
+      "id": "poj-038",
+      "termin": "psalm",
+      "definicja": "Pieśń religijna: modlitwa, dziękczynienie, błaganie lub pochwała Boga.",
+      "przyklad": "Księga Psalmów",
+      "epoka": "pol-01",
+      "epoka_nazwa": "Biblia",
+      "kategoria": "biblia"
+    },
+    {
+      "id": "poj-039",
+      "termin": "przypowieść",
+      "definicja": "Krótka opowieść z ukrytym pouczeniem moralnym (parabola biblijna).",
+      "przyklad": "przypowieść o synu marnotrawnym",
+      "epoka": "pol-01",
+      "epoka_nazwa": "Biblia",
+      "kategoria": "biblia"
+    },
+    {
+      "id": "poj-040",
+      "termin": "teocentryzm",
+      "definicja": "Bóg w centrum świata i myślenia człowieka.",
+      "przyklad": "średniowiecze",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-041",
+      "termin": "memento mori",
+      "definicja": "„Pamiętaj o śmierci”: przypomnienie, że każdy umrze.",
+      "przyklad": "Rozmowa Mistrza Polikarpa ze Śmiercią",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-042",
+      "termin": "danse macabre (taniec śmierci)",
+      "definicja": "Motyw Śmierci, która porywa do tańca ludzi wszystkich stanów; wszyscy są równi wobec śmierci.",
+      "przyklad": "Rozmowa Mistrza Polikarpa, chocholi taniec w Weselu",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-043",
+      "termin": "asceza",
+      "definicja": "Wyrzeczenie się przyjemności ciała dla zbawienia duszy.",
+      "przyklad": "Legenda o św. Aleksym",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-044",
+      "termin": "etos rycerski",
+      "definicja": "Zbiór zasad rycerza: wierność Bogu, władcy i ojczyźnie, odwaga, honor.",
+      "przyklad": "Pieśń o Rolandzie",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-045",
+      "termin": "Stabat Mater Dolorosa",
+      "definicja": "Motyw Matki Bolesnej stojącej pod krzyżem.",
+      "przyklad": "Lament świętokrzyski",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-046",
+      "termin": "deesis",
+      "definicja": "Przedstawienie Matki Boskiej i Jana Chrzciciela wstawiających się u Chrystusa za ludźmi.",
+      "przyklad": "Bogurodzica",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-047",
+      "termin": "hagiografia",
+      "definicja": "Literatura opisująca życie świętych.",
+      "przyklad": "Legenda o św. Aleksym",
+      "epoka": "pol-03",
+      "epoka_nazwa": "Średniowiecze",
+      "kategoria": "sredniowiecze"
+    },
+    {
+      "id": "poj-048",
+      "termin": "humanizm",
+      "definicja": "Zainteresowanie człowiekiem, jego rozumem i godnością; powrót do antyku.",
+      "przyklad": "Kochanowski",
+      "epoka": "pol-04",
+      "epoka_nazwa": "Renesans",
+      "kategoria": "renesans"
+    },
+    {
+      "id": "poj-049",
+      "termin": "antropocentryzm",
+      "definicja": "Człowiek w centrum zainteresowania.",
+      "przyklad": "renesans",
+      "epoka": "pol-04",
+      "epoka_nazwa": "Renesans",
+      "kategoria": "renesans"
+    },
+    {
+      "id": "poj-050",
+      "termin": "tren",
+      "definicja": "Utwór żałobny po śmierci bliskiej osoby.",
+      "przyklad": "Treny Kochanowskiego",
+      "epoka": "pol-04",
+      "epoka_nazwa": "Renesans",
+      "kategoria": "renesans"
+    },
+    {
+      "id": "poj-051",
+      "termin": "theatrum mundi",
+      "definicja": "Świat jako teatr, ludzie jako aktorzy grający role.",
+      "przyklad": "Makbet: „Życie jest tylko przechodnim półcieniem”",
+      "epoka": "pol-04",
+      "epoka_nazwa": "Renesans",
+      "kategoria": "renesans"
+    },
+    {
+      "id": "poj-052",
+      "termin": "makiawelizm",
+      "definicja": "Zdobywanie i utrzymywanie władzy bez względu na moralność (od Machiavellego).",
+      "przyklad": "Makbet",
+      "epoka": "pol-04",
+      "epoka_nazwa": "Renesans",
+      "kategoria": "renesans"
+    },
+    {
+      "id": "poj-053",
+      "termin": "konceptyzm",
+      "definicja": "Zaskakujące, wyszukane połączenia słów i obrazów w poezji barokowej.",
+      "przyklad": "Morsztyn",
+      "epoka": "pol-05",
+      "epoka_nazwa": "Barok",
+      "kategoria": "barok"
+    },
+    {
+      "id": "poj-054",
+      "termin": "sarmatyzm",
+      "definicja": "Ideologia szlachty polskiej: przekonanie o wyjątkowości stanu szlacheckiego, przywiązanie do tradycji.",
+      "przyklad": "Pamiętniki Paska",
+      "epoka": "pol-05",
+      "epoka_nazwa": "Barok",
+      "kategoria": "barok"
+    },
+    {
+      "id": "poj-055",
+      "termin": "komedia charakterów",
+      "definicja": "Komedia, której źródłem jest wada głównego bohatera.",
+      "przyklad": "Skąpiec Moliera",
+      "epoka": "pol-05",
+      "epoka_nazwa": "Barok",
+      "kategoria": "barok"
+    },
+    {
+      "id": "poj-056",
+      "termin": "racjonalizm",
+      "definicja": "Rozum jako główne źródło poznania.",
+      "przyklad": "oświecenie",
+      "epoka": "pol-06",
+      "epoka_nazwa": "Oświecenie",
+      "kategoria": "oswiecenie"
+    },
+    {
+      "id": "poj-057",
+      "termin": "dydaktyzm",
+      "definicja": "Nastawienie utworu na pouczanie odbiorcy.",
+      "przyklad": "bajki i satyry Krasickiego",
+      "epoka": "pol-06",
+      "epoka_nazwa": "Oświecenie",
+      "kategoria": "oswiecenie"
+    },
+    {
+      "id": "poj-058",
+      "termin": "klasycyzm",
+      "definicja": "Nurt oparty na wzorach antycznych: ład, umiar, jasność.",
+      "przyklad": "Krasicki",
+      "epoka": "pol-06",
+      "epoka_nazwa": "Oświecenie",
+      "kategoria": "oswiecenie"
+    },
+    {
+      "id": "poj-059",
+      "termin": "sentymentalizm",
+      "definicja": "Nurt ceniący uczucia, naturę i prostego człowieka.",
+      "przyklad": "oświecenie, zapowiedź romantyzmu",
+      "epoka": "pol-06",
+      "epoka_nazwa": "Oświecenie",
+      "kategoria": "oswiecenie"
+    },
+    {
+      "id": "poj-060",
+      "termin": "irracjonalizm",
+      "definicja": "Przekonanie, że uczucie i wiara poznają prawdę lepiej niż rozum.",
+      "przyklad": "Romantyczność: „Czucie i wiara silniej mówi do mnie”",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-061",
+      "termin": "ludowość",
+      "definicja": "Zainteresowanie kulturą, wierzeniami i moralnością ludu.",
+      "przyklad": "ballady Mickiewicza",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-062",
+      "termin": "bohater romantyczny",
+      "definicja": "Samotny, zbuntowany indywidualista, nieszczęśliwie zakochany, skłócony ze światem.",
+      "przyklad": "Konrad z Dziadów cz. III",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-063",
+      "termin": "mesjanizm",
+      "definicja": "Przekonanie, że naród przez cierpienie odkupi inne narody (Polska jako Chrystus narodów).",
+      "przyklad": "Widzenie księdza Piotra w Dziadach cz. III",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-064",
+      "termin": "prometeizm",
+      "definicja": "Bunt przeciw Bogu w imię szczęścia ludzi, z gotowością na poświęcenie.",
+      "przyklad": "Wielka Improwizacja",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-065",
+      "termin": "wallenrodyzm",
+      "definicja": "Walka podstępem, zdrada wroga za cenę własnej moralności i szczęścia.",
+      "przyklad": "Konrad Wallenrod",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-066",
+      "termin": "dramat romantyczny",
+      "definicja": "Dramat łamiący zasady klasyczne: luźna kompozycja, świat realny i fantastyczny, mieszanie gatunków.",
+      "przyklad": "Dziady cz. III",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-067",
+      "termin": "ballada",
+      "definicja": "Gatunek łączący epikę, lirykę i dramat; fabuła z elementami fantastyki i ludowości.",
+      "przyklad": "Romantyczność, Świtezianka",
+      "epoka": "pol-07",
+      "epoka_nazwa": "Romantyzm",
+      "kategoria": "romantyzm"
+    },
+    {
+      "id": "poj-068",
+      "termin": "praca organiczna",
+      "definicja": "Program wzmacniania społeczeństwa przez rozwój gospodarki, oświaty i instytucji.",
+      "przyklad": "Lalka",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-069",
+      "termin": "praca u podstaw",
+      "definicja": "Program edukacji i poprawy bytu najniższych warstw.",
+      "przyklad": "pozytywizm",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-070",
+      "termin": "scjentyzm",
+      "definicja": "Wiara w naukę jako źródło prawdy i postępu.",
+      "przyklad": "Ochocki w Lalce",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-071",
+      "termin": "realizm",
+      "definicja": "Prawdopodobne, wiarygodne przedstawienie świata i ludzi.",
+      "przyklad": "Lalka",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-072",
+      "termin": "powieść polifoniczna",
+      "definicja": "Powieść, w której równorzędnie brzmi wiele głosów i racji (Bachtin o Dostojewskim).",
+      "przyklad": "Zbrodnia i kara",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-073",
+      "termin": "ku pokrzepieniu serc",
+      "definicja": "Cel Trylogii Sienkiewicza: podtrzymać ducha narodu pod zaborami.",
+      "przyklad": "Potop",
+      "epoka": "pol-08",
+      "epoka_nazwa": "Pozytywizm",
+      "kategoria": "pozytywizm"
+    },
+    {
+      "id": "poj-074",
+      "termin": "dekadentyzm",
+      "definicja": "Poczucie schyłku, kryzysu wartości, pesymizm i zniechęcenie.",
+      "przyklad": "przełom XIX i XX w.",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-075",
+      "termin": "symbolizm",
+      "definicja": "Nurt wyrażający treści nieuchwytne przez symbole.",
+      "przyklad": "Wesele",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-076",
+      "termin": "chłopomania",
+      "definicja": "Fascynacja inteligencji wsią i kulturą chłopską.",
+      "przyklad": "Wesele",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-077",
+      "termin": "naturalizm",
+      "definicja": "Przedstawienie człowieka jako istoty zależnej od biologii i środowiska.",
+      "przyklad": "Chłopi (elementy)",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-078",
+      "termin": "impresjonizm",
+      "definicja": "Oddawanie ulotnych wrażeń, światła, nastroju chwili.",
+      "przyklad": "opisy przyrody w Chłopach",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-079",
+      "termin": "chocholi taniec",
+      "definicja": "Symbol marazmu i niemocy społeczeństwa, które nie potrafi podjąć czynu.",
+      "przyklad": "finał Wesela",
+      "epoka": "pol-09",
+      "epoka_nazwa": "Młoda Polska",
+      "kategoria": "mloda-polska"
+    },
+    {
+      "id": "poj-080",
+      "termin": "powieść z tezą",
+      "definicja": "Powieść, w której fabuła ma udowodnić określony pogląd autora.",
+      "przyklad": "Przedwiośnie (szklane domy)",
+      "epoka": "pol-10",
+      "epoka_nazwa": "Dwudziestolecie",
+      "kategoria": "dwudziestolecie"
+    },
+    {
+      "id": "poj-081",
+      "termin": "mit szklanych domów",
+      "definicja": "Utopijna wizja nowoczesnej Polski, rozbita przez rzeczywistość.",
+      "przyklad": "Przedwiośnie",
+      "epoka": "pol-10",
+      "epoka_nazwa": "Dwudziestolecie",
+      "kategoria": "dwudziestolecie"
+    },
+    {
+      "id": "poj-082",
+      "termin": "forma (u Gombrowicza)",
+      "definicja": "Narzucone przez innych sposoby zachowania, z których człowiek nie potrafi się wyrwać.",
+      "przyklad": "Ferdydurke",
+      "epoka": "pol-10",
+      "epoka_nazwa": "Dwudziestolecie",
+      "kategoria": "dwudziestolecie"
+    },
+    {
+      "id": "poj-083",
+      "termin": "gęba, pupa, łydka",
+      "definicja": "Gombrowiczowskie metafory narzucania komuś obrazu (gęba), upupiania (infantylizacja) i nowoczesności (łydka).",
+      "przyklad": "Ferdydurke",
+      "epoka": "pol-10",
+      "epoka_nazwa": "Dwudziestolecie",
+      "kategoria": "dwudziestolecie"
+    },
+    {
+      "id": "poj-084",
+      "termin": "katastrofizm",
+      "definicja": "Przeczucie zagłady cywilizacji.",
+      "przyklad": "literatura lat 30.",
+      "epoka": "pol-10",
+      "epoka_nazwa": "Dwudziestolecie",
+      "kategoria": "dwudziestolecie"
+    },
+    {
+      "id": "poj-085",
+      "termin": "człowiek zlagrowany",
+      "definicja": "Człowiek zniszczony przez obóz, który przyjął jego zasady, by przetrwać.",
+      "przyklad": "Proszę państwa do gazu",
+      "epoka": "pol-11",
+      "epoka_nazwa": "Wojna i okupacja",
+      "kategoria": "wojna"
+    },
+    {
+      "id": "poj-086",
+      "termin": "behawioryzm (w literaturze)",
+      "definicja": "Narracja opisująca tylko zachowania, bez komentarza i oceny narratora.",
+      "przyklad": "Borowski",
+      "epoka": "pol-11",
+      "epoka_nazwa": "Wojna i okupacja",
+      "kategoria": "wojna"
+    },
+    {
+      "id": "poj-087",
+      "termin": "literatura faktu",
+      "definicja": "Teksty oparte na prawdziwych wydarzeniach: reportaż, wywiad, wspomnienia.",
+      "przyklad": "Zdążyć przed Panem Bogiem, Inny świat",
+      "epoka": "pol-11",
+      "epoka_nazwa": "Wojna i okupacja",
+      "kategoria": "wojna"
+    },
+    {
+      "id": "poj-088",
+      "termin": "łagier",
+      "definicja": "Sowiecki obóz pracy przymusowej.",
+      "przyklad": "Inny świat",
+      "epoka": "pol-11",
+      "epoka_nazwa": "Wojna i okupacja",
+      "kategoria": "wojna"
+    },
+    {
+      "id": "poj-089",
+      "termin": "etyka sytuacyjna",
+      "definicja": "Ocena czynu zależna od skrajnych warunków, w których człowiek działał.",
+      "przyklad": "Borowski, Herling-Grudziński",
+      "epoka": "pol-11",
+      "epoka_nazwa": "Wojna i okupacja",
+      "kategoria": "wojna"
+    },
+    {
+      "id": "poj-090",
+      "termin": "egzystencjalizm",
+      "definicja": "Filozofia, według której człowiek sam nadaje sens życiu i odpowiada za swoje wybory.",
+      "przyklad": "Dżuma Camusa",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-091",
+      "termin": "absurd",
+      "definicja": "Poczucie braku sensu świata, z którym człowiek musi się zmierzyć (Camus).",
+      "przyklad": "Dżuma, Mit Syzyfa",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-092",
+      "termin": "totalitaryzm",
+      "definicja": "System, w którym państwo kontroluje wszystkie dziedziny życia, także myśli.",
+      "przyklad": "Rok 1984",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-093",
+      "termin": "nowomowa",
+      "definicja": "Język propagandy, który zubaża myślenie i uniemożliwia sprzeciw.",
+      "przyklad": "Rok 1984",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-094",
+      "termin": "dwójmyślenie",
+      "definicja": "Umiejętność wierzenia w dwie sprzeczne rzeczy jednocześnie.",
+      "przyklad": "Rok 1984",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-095",
+      "termin": "teatr absurdu",
+      "definicja": "Dramat pokazujący bezsens świata przez nielogiczne sytuacje i dialogi.",
+      "przyklad": "Tango (elementy)",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-096",
+      "termin": "chamstwo (Edek)",
+      "definicja": "Władza prymitywnej siły, która wypełnia pustkę po upadku wartości.",
+      "przyklad": "Tango, Górą „Edek”",
+      "epoka": "pol-12",
+      "epoka_nazwa": "Po 1945",
+      "kategoria": "powojenna"
+    },
+    {
+      "id": "poj-097",
+      "termin": "mała ojczyzna",
+      "definicja": "Miejsce bliskie człowiekowi, związane z jego tożsamością i pamięcią.",
+      "przyklad": "Miejsce Stasiuka",
+      "epoka": "pol-13",
+      "epoka_nazwa": "Po 1989",
+      "kategoria": "wspolczesna"
+    }
+  ]
+}

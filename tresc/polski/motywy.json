@@ -1,0 +1,363 @@
+{
+  "wersja": "0.1",
+  "uwaga": "Powiązania dla lektur antycznych są sprawdzone w kartach; pozostałe to szkic [Z] do potwierdzenia przy pisaniu kart.",
+  "motywy": [
+    {
+      "id": "prawo-boskie-ludzkie",
+      "nazwa": "Prawo boskie a prawo ludzkie",
+      "lektury": [
+        "lek-antygona",
+        "lek-1984",
+        "lek-dziady3"
+      ]
+    },
+    {
+      "id": "wladza",
+      "nazwa": "Władza",
+      "lektury": [
+        "lek-antygona",
+        "lek-makbet",
+        "lek-1984",
+        "lek-tango",
+        "lek-dziady3"
+      ]
+    },
+    {
+      "id": "los-fatum",
+      "nazwa": "Los, przeznaczenie",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-iliada",
+        "lek-makbet"
+      ]
+    },
+    {
+      "id": "rodzina",
+      "nazwa": "Rodzina",
+      "lektury": [
+        "lek-antygona",
+        "lek-skapiec",
+        "lek-tango",
+        "lek-chlopi"
+      ]
+    },
+    {
+      "id": "bunt",
+      "nazwa": "Bunt",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-dziady3",
+        "lek-tango",
+        "lek-przedwiosnie"
+      ]
+    },
+    {
+      "id": "wina-i-kara",
+      "nazwa": "Wina i kara",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-makbet",
+        "lek-zbrodnia",
+        "lek-ballady"
+      ]
+    },
+    {
+      "id": "poswiecenie",
+      "nazwa": "Poświęcenie",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-dzuma",
+        "lek-krall",
+        "lek-zbrodnia"
+      ]
+    },
+    {
+      "id": "milosc",
+      "nazwa": "Miłość",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-lalka",
+        "lek-ballady",
+        "lek-potop"
+      ]
+    },
+    {
+      "id": "smierc",
+      "nazwa": "Śmierć",
+      "lektury": [
+        "lek-antygona",
+        "lek-iliada",
+        "lek-mitologia",
+        "lek-polikarp",
+        "lek-borowski"
+      ]
+    },
+    {
+      "id": "przemiana",
+      "nazwa": "Przemiana bohatera",
+      "lektury": [
+        "lek-antygona",
+        "lek-iliada",
+        "lek-zbrodnia",
+        "lek-potop",
+        "lek-przedwiosnie"
+      ]
+    },
+    {
+      "id": "pycha",
+      "nazwa": "Pycha (hybris)",
+      "lektury": [
+        "lek-antygona",
+        "lek-mitologia",
+        "lek-makbet",
+        "lek-zbrodnia"
+      ]
+    },
+    {
+      "id": "heroizm",
+      "nazwa": "Heroizm",
+      "lektury": [
+        "lek-iliada",
+        "lek-roland",
+        "lek-potop",
+        "lek-krall",
+        "lek-dzuma"
+      ]
+    },
+    {
+      "id": "wojna",
+      "nazwa": "Wojna",
+      "lektury": [
+        "lek-iliada",
+        "lek-potop",
+        "lek-borowski",
+        "lek-przedwiosnie",
+        "lek-krall"
+      ]
+    },
+    {
+      "id": "honor",
+      "nazwa": "Honor",
+      "lektury": [
+        "lek-iliada",
+        "lek-roland",
+        "lek-potop"
+      ]
+    },
+    {
+      "id": "przyjazn",
+      "nazwa": "Przyjaźń",
+      "lektury": [
+        "lek-iliada",
+        "lek-dzuma",
+        "lek-roland"
+      ]
+    },
+    {
+      "id": "ojcostwo",
+      "nazwa": "Ojciec i dziecko",
+      "lektury": [
+        "lek-iliada",
+        "lek-mitologia",
+        "lek-skapiec",
+        "lek-tango"
+      ]
+    },
+    {
+      "id": "matka",
+      "nazwa": "Matka",
+      "lektury": [
+        "lek-mitologia",
+        "lek-lament"
+      ]
+    },
+    {
+      "id": "cierpienie",
+      "nazwa": "Cierpienie",
+      "lektury": [
+        "lek-biblia",
+        "lek-mitologia",
+        "lek-lament",
+        "lek-dzuma",
+        "lek-inny-swiat"
+      ]
+    },
+    {
+      "id": "nadzieja",
+      "nazwa": "Nadzieja",
+      "lektury": [
+        "lek-mitologia",
+        "lek-dzuma",
+        "lek-krall"
+      ]
+    },
+    {
+      "id": "praca",
+      "nazwa": "Praca",
+      "lektury": [
+        "lek-mitologia",
+        "lek-lalka",
+        "lek-chlopi"
+      ]
+    },
+    {
+      "id": "wolnosc",
+      "nazwa": "Wolność",
+      "lektury": [
+        "lek-mitologia",
+        "lek-dziady3",
+        "lek-1984",
+        "lek-inny-swiat"
+      ]
+    },
+    {
+      "id": "marzenia-rzeczywistosc",
+      "nazwa": "Marzenia a rzeczywistość",
+      "lektury": [
+        "lek-mitologia",
+        "lek-lalka",
+        "lek-przedwiosnie"
+      ]
+    },
+    {
+      "id": "taniec",
+      "nazwa": "Taniec (śmierci, chocholi)",
+      "lektury": [
+        "lek-polikarp",
+        "lek-wesele"
+      ]
+    },
+    {
+      "id": "totalitaryzm",
+      "nazwa": "Człowiek w systemie totalitarnym",
+      "lektury": [
+        "lek-1984",
+        "lek-inny-swiat",
+        "lek-borowski"
+      ]
+    },
+    {
+      "id": "propaganda",
+      "nazwa": "Propaganda i język",
+      "lektury": [
+        "lek-1984",
+        "lek-ferdydurke"
+      ]
+    },
+    {
+      "id": "miasto",
+      "nazwa": "Miasto",
+      "lektury": [
+        "lek-lalka",
+        "lek-dzuma",
+        "lek-tokarczuk"
+      ]
+    },
+    {
+      "id": "ojczyzna",
+      "nazwa": "Ojczyzna i naród",
+      "lektury": [
+        "lek-dziady3",
+        "lek-wesele",
+        "lek-przedwiosnie",
+        "lek-potop"
+      ]
+    },
+    {
+      "id": "konflikt-pokolen",
+      "nazwa": "Konflikt pokoleń",
+      "lektury": [
+        "lek-tango",
+        "lek-skapiec",
+        "lek-ferdydurke"
+      ]
+    },
+    {
+      "id": "godnosc",
+      "nazwa": "Godność w sytuacjach skrajnych",
+      "lektury": [
+        "lek-krall",
+        "lek-inny-swiat",
+        "lek-borowski"
+      ]
+    },
+    {
+      "id": "pamiec",
+      "nazwa": "Pamięć i wspomnienia",
+      "lektury": [
+        "lek-lalka",
+        "lek-miejsce",
+        "lek-krall"
+      ]
+    },
+    {
+      "id": "podroz",
+      "nazwa": "Podróż",
+      "lektury": [
+        "lek-kapuscinski",
+        "lek-tokarczuk"
+      ]
+    },
+    {
+      "id": "pieniadz",
+      "nazwa": "Pieniądz i majątek",
+      "lektury": [
+        "lek-skapiec",
+        "lek-lalka"
+      ]
+    },
+    {
+      "id": "sen-wizja",
+      "nazwa": "Sen i widzenie",
+      "lektury": [
+        "lek-dziady3",
+        "lek-wesele"
+      ]
+    },
+    {
+      "id": "groteska",
+      "nazwa": "Groteska",
+      "lektury": [
+        "lek-ferdydurke",
+        "lek-tango",
+        "lek-edek"
+      ]
+    },
+    {
+      "id": "rycerz",
+      "nazwa": "Wzorzec rycerza",
+      "lektury": [
+        "lek-roland",
+        "lek-potop"
+      ]
+    },
+    {
+      "id": "przemijanie",
+      "nazwa": "Przemijanie i marność",
+      "lektury": [
+        "lek-biblia",
+        "lek-polikarp"
+      ]
+    },
+    {
+      "id": "apokalipsa",
+      "nazwa": "Koniec świata",
+      "lektury": [
+        "lek-biblia"
+      ]
+    },
+    {
+      "id": "miejsce",
+      "nazwa": "Miejsca ważne dla człowieka",
+      "lektury": [
+        "lek-miejsce",
+        "lek-lalka"
+      ]
+    }
+  ]
+}
