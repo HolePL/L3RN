@@ -1,0 +1,983 @@
+{
+  "id": "ang-05-slownictwo",
+  "modul": "ang-05",
+  "obszar": "życie prywatne",
+  "hasla": [
+    {
+      "id": "ang-05-v01",
+      "en": "relative / relation",
+      "pl": "krewny",
+      "przyklad": "All our relatives came to the wedding.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v02",
+      "en": "immediate family / extended family",
+      "pl": "najbliższa rodzina / dalsza rodzina",
+      "przyklad": "Only my immediate family knows.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v03",
+      "en": "parents / grandparents",
+      "pl": "rodzice / dziadkowie",
+      "przyklad": "My grandparents live in the country.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v04",
+      "en": "sibling",
+      "pl": "rodzeństwo (brat lub siostra)",
+      "przyklad": "Have you got any siblings?",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v05",
+      "en": "only child",
+      "pl": "jedynak, jedynaczka",
+      "przyklad": "As an only child, I often felt lonely.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v06",
+      "en": "twin",
+      "pl": "bliźniak",
+      "przyklad": "My twin sister is ten minutes older.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v07",
+      "en": "aunt / uncle",
+      "pl": "ciocia / wujek",
+      "przyklad": "My uncle taught me to fish.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v08",
+      "en": "cousin",
+      "pl": "kuzyn, kuzynka",
+      "przyklad": "My cousin is the same age as me.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v09",
+      "en": "niece / nephew",
+      "pl": "siostrzenica, bratanica / siostrzeniec, bratanek",
+      "przyklad": "I babysit my nephew on Saturdays.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v10",
+      "en": "stepfather / stepmother",
+      "pl": "ojczym / macocha",
+      "przyklad": "My stepfather is really kind.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v11",
+      "en": "stepbrother / half-sister",
+      "pl": "przyrodni brat (bez wspólnego rodzica) / przyrodnia siostra (jeden wspólny rodzic)",
+      "przyklad": "My half-sister was born last year.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v12",
+      "en": "in-laws",
+      "pl": "teściowie",
+      "przyklad": "We spend Christmas with my in-laws.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v13",
+      "en": "mother-in-law / father-in-law",
+      "pl": "teściowa / teść",
+      "przyklad": "Her mother-in-law is a great cook.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v14",
+      "en": "son-in-law / daughter-in-law",
+      "pl": "zięć / synowa",
+      "przyklad": "They get on well with their son-in-law.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v15",
+      "en": "great-grandmother",
+      "pl": "prababcia",
+      "przyklad": "My great-grandmother is 95.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v16",
+      "en": "ancestor",
+      "pl": "przodek",
+      "przyklad": "Our ancestors came from Lithuania.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v17",
+      "en": "generation",
+      "pl": "pokolenie",
+      "przyklad": "Three generations live in this house.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v18",
+      "en": "single parent",
+      "pl": "samotny rodzic",
+      "przyklad": "She's a single parent of two.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v19",
+      "en": "foster family",
+      "pl": "rodzina zastępcza",
+      "przyklad": "He grew up in a foster family.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v20",
+      "en": "adopt",
+      "pl": "adoptować",
+      "przyklad": "They adopted a baby girl.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v21",
+      "en": "bring up / raise",
+      "pl": "wychowywać",
+      "przyklad": "She was brought up by her grandmother.",
+      "poziom": "PP",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v22",
+      "en": "upbringing",
+      "pl": "wychowanie",
+      "przyklad": "He had a strict upbringing.",
+      "poziom": "PR",
+      "grupa": "rodzina"
+    },
+    {
+      "id": "ang-05-v23",
+      "en": "be single",
+      "pl": "być singlem, być wolnym",
+      "przyklad": "He's been single for a year.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v24",
+      "en": "go out with sb",
+      "pl": "chodzić z kimś",
+      "przyklad": "How long have you been going out with Kuba?",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v25",
+      "en": "boyfriend / girlfriend",
+      "pl": "chłopak / dziewczyna",
+      "przyklad": "Her boyfriend plays in a band.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v26",
+      "en": "partner",
+      "pl": "partner, partnerka",
+      "przyklad": "She lives with her partner.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v27",
+      "en": "fall in love (with)",
+      "pl": "zakochać się (w)",
+      "przyklad": "They fell in love at university.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v28",
+      "en": "get engaged",
+      "pl": "zaręczyć się",
+      "przyklad": "They got engaged on holiday.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v29",
+      "en": "fiancé / fiancée",
+      "pl": "narzeczony / narzeczona",
+      "przyklad": "Let me introduce my fiancée.",
+      "poziom": "PR",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v30",
+      "en": "get married (to sb)",
+      "pl": "wziąć ślub (z kimś)",
+      "przyklad": "My sister got married last summer.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v31",
+      "en": "husband / wife",
+      "pl": "mąż / żona",
+      "przyklad": "Her husband works abroad.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v32",
+      "en": "spouse",
+      "pl": "małżonek, małżonka",
+      "przyklad": "Spouses are invited too.",
+      "poziom": "PR",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v33",
+      "en": "married couple",
+      "pl": "małżeństwo (para)",
+      "przyklad": "A young married couple moved in next door.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v34",
+      "en": "marriage",
+      "pl": "małżeństwo (związek)",
+      "przyklad": "Their marriage lasted fifty years.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v35",
+      "en": "split up / break up (with sb)",
+      "pl": "rozstać się (z kimś)",
+      "przyklad": "They split up after two years.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v36",
+      "en": "get divorced",
+      "pl": "rozwieść się",
+      "przyklad": "My parents got divorced when I was six.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v37",
+      "en": "divorce",
+      "pl": "rozwód",
+      "przyklad": "Divorce is hard for children.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v38",
+      "en": "separated",
+      "pl": "w separacji",
+      "przyklad": "They're separated but not divorced.",
+      "poziom": "PR",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v39",
+      "en": "widow / widower",
+      "pl": "wdowa / wdowiec",
+      "przyklad": "My grandma has been a widow for years.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v40",
+      "en": "ex (ex-boyfriend, ex-wife)",
+      "pl": "były, była",
+      "przyklad": "I bumped into my ex at the shop.",
+      "poziom": "PP",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v41",
+      "en": "propose (to sb)",
+      "pl": "oświadczyć się (komuś)",
+      "przyklad": "He proposed to her on the beach.",
+      "poziom": "PR",
+      "grupa": "zwiazki"
+    },
+    {
+      "id": "ang-05-v42",
+      "en": "close friend",
+      "pl": "bliski przyjaciel",
+      "przyklad": "Ania is my closest friend.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v43",
+      "en": "acquaintance",
+      "pl": "znajomy (dalszy)",
+      "przyklad": "He's just an acquaintance, not a friend.",
+      "poziom": "PR",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v44",
+      "en": "get on (well) with sb",
+      "pl": "dogadywać się z kimś",
+      "przyklad": "I get on well with my brother.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v45",
+      "en": "make friends (with)",
+      "pl": "zaprzyjaźnić się (z)",
+      "przyklad": "It's easy to make friends at camp.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v46",
+      "en": "keep in touch (with)",
+      "pl": "utrzymywać kontakt (z)",
+      "przyklad": "We keep in touch online.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v47",
+      "en": "lose touch (with)",
+      "pl": "stracić kontakt (z)",
+      "przyklad": "I lost touch with my school friends.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v48",
+      "en": "rely on / count on sb",
+      "pl": "polegać na kimś",
+      "przyklad": "You can always count on me.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v49",
+      "en": "trust",
+      "pl": "ufać; zaufanie",
+      "przyklad": "Trust is the basis of friendship.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v50",
+      "en": "look up to sb",
+      "pl": "podziwiać kogoś, wzorować się na kimś",
+      "przyklad": "I've always looked up to my older sister.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v51",
+      "en": "have a lot in common",
+      "pl": "mieć ze sobą dużo wspólnego",
+      "przyklad": "We have a lot in common.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v52",
+      "en": "support",
+      "pl": "wspierać; wsparcie",
+      "przyklad": "My family always supports me.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v53",
+      "en": "peer pressure",
+      "pl": "presja rówieśników",
+      "przyklad": "Peer pressure made him start smoking.",
+      "poziom": "PR",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v54",
+      "en": "generation gap",
+      "pl": "przepaść pokoleniowa",
+      "przyklad": "There's a big generation gap in my family.",
+      "poziom": "PR",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v55",
+      "en": "socialise",
+      "pl": "spotykać się towarzysko",
+      "przyklad": "I don't socialise much during exams.",
+      "poziom": "PR",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v56",
+      "en": "hang out (with)",
+      "pl": "spędzać czas (z), bywać",
+      "przyklad": "We usually hang out at the mall.",
+      "poziom": "PP",
+      "grupa": "relacje"
+    },
+    {
+      "id": "ang-05-v57",
+      "en": "argue / have an argument",
+      "pl": "kłócić się / pokłócić się",
+      "przyklad": "They argue about money.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v58",
+      "en": "quarrel",
+      "pl": "kłótnia; kłócić się",
+      "przyklad": "It was just a silly quarrel.",
+      "poziom": "PR",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v59",
+      "en": "fall out (with sb)",
+      "pl": "pokłócić się (z kimś), poróżnić",
+      "przyklad": "I fell out with my best friend.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v60",
+      "en": "make up (with sb)",
+      "pl": "pogodzić się (z kimś)",
+      "przyklad": "They made up the next day.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v61",
+      "en": "apologise (to sb for sth)",
+      "pl": "przeprosić (kogoś za coś)",
+      "przyklad": "I apologised to her for being late.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v62",
+      "en": "forgive",
+      "pl": "wybaczyć",
+      "przyklad": "Can you forgive me?",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v63",
+      "en": "let sb down",
+      "pl": "zawieść kogoś",
+      "przyklad": "I won't let you down.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v64",
+      "en": "tell sb off",
+      "pl": "zbesztać kogoś",
+      "przyklad": "Mum told me off for coming home late.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v65",
+      "en": "ground (a child)",
+      "pl": "dać szlaban",
+      "przyklad": "I was grounded for a week.",
+      "poziom": "PR",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v66",
+      "en": "jealous (of)",
+      "pl": "zazdrosny (o)",
+      "przyklad": "He's jealous of his brother's success.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v67",
+      "en": "misunderstanding",
+      "pl": "nieporozumienie",
+      "przyklad": "It was all a misunderstanding.",
+      "poziom": "PP",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v68",
+      "en": "compromise",
+      "pl": "kompromis; pójść na kompromis",
+      "przyklad": "We reached a compromise.",
+      "poziom": "PR",
+      "grupa": "konflikty"
+    },
+    {
+      "id": "ang-05-v69",
+      "en": "daily routine",
+      "pl": "codzienny plan dnia, rutyna",
+      "przyklad": "My daily routine is quite boring.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v70",
+      "en": "wake up / get up",
+      "pl": "obudzić się / wstać",
+      "przyklad": "I wake up at 6 but get up at 6:30.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v71",
+      "en": "oversleep",
+      "pl": "zaspać",
+      "przyklad": "I overslept and missed the bus.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v72",
+      "en": "get dressed / get changed",
+      "pl": "ubrać się / przebrać się",
+      "przyklad": "I got changed after school.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v73",
+      "en": "have a shower / have a bath",
+      "pl": "wziąć prysznic / kąpiel",
+      "przyklad": "I usually have a shower in the morning.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v74",
+      "en": "brush one's teeth",
+      "pl": "myć zęby",
+      "przyklad": "Don't forget to brush your teeth.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v75",
+      "en": "do the shopping",
+      "pl": "robić zakupy",
+      "przyklad": "We do the shopping on Saturdays.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v76",
+      "en": "do the housework / chores",
+      "pl": "wykonywać prace domowe",
+      "przyklad": "Everyone in our family helps with the chores.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v77",
+      "en": "walk the dog",
+      "pl": "wyprowadzić psa",
+      "przyklad": "It's my turn to walk the dog.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v78",
+      "en": "have a nap",
+      "pl": "uciąć sobie drzemkę",
+      "przyklad": "Grandpa has a nap after lunch.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v79",
+      "en": "go to bed / fall asleep",
+      "pl": "iść spać / zasnąć",
+      "przyklad": "I fell asleep during the film.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v80",
+      "en": "stay up late",
+      "pl": "nie kłaść się długo",
+      "przyklad": "I stayed up late to finish the book.",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v81",
+      "en": "lie in",
+      "pl": "poleżeć dłużej w łóżku",
+      "przyklad": "I love lying in on Sundays.",
+      "poziom": "PR",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v82",
+      "en": "spare time / free time",
+      "pl": "czas wolny",
+      "przyklad": "What do you do in your spare time?",
+      "poziom": "PP",
+      "grupa": "codziennosc"
+    },
+    {
+      "id": "ang-05-v83",
+      "en": "lifestyle",
+      "pl": "styl życia",
+      "przyklad": "She leads a healthy lifestyle.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v84",
+      "en": "be busy / be in a hurry",
+      "pl": "być zajętym / spieszyć się",
+      "przyklad": "Sorry, I'm in a hurry.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v85",
+      "en": "relax / unwind",
+      "pl": "odpoczywać / odprężyć się",
+      "przyklad": "I unwind by listening to music.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v86",
+      "en": "pocket money",
+      "pl": "kieszonkowe",
+      "przyklad": "I save my pocket money.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v87",
+      "en": "household",
+      "pl": "gospodarstwo domowe",
+      "przyklad": "There are four people in our household.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v88",
+      "en": "move out / move in",
+      "pl": "wyprowadzić się / wprowadzić się",
+      "przyklad": "I want to move out when I'm 19.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v89",
+      "en": "settle down",
+      "pl": "ustatkować się",
+      "przyklad": "He's not ready to settle down yet.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v90",
+      "en": "independent",
+      "pl": "niezależny, samodzielny",
+      "przyklad": "Students want to be independent.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-05-v91",
+      "en": "celebrate",
+      "pl": "świętować",
+      "przyklad": "How do you celebrate Easter?",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v92",
+      "en": "celebration",
+      "pl": "uroczystość, świętowanie",
+      "przyklad": "The celebration lasted all night.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v93",
+      "en": "wedding / wedding reception",
+      "pl": "ślub / wesele (przyjęcie)",
+      "przyklad": "The wedding reception was in a hotel.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v94",
+      "en": "bride / groom",
+      "pl": "panna młoda / pan młody",
+      "przyklad": "The bride looked beautiful.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v95",
+      "en": "best man / bridesmaid",
+      "pl": "drużba / druhna",
+      "przyklad": "I was a bridesmaid at my aunt's wedding.",
+      "poziom": "PR",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v96",
+      "en": "anniversary",
+      "pl": "rocznica",
+      "przyklad": "It's my parents' 25th wedding anniversary.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v97",
+      "en": "christening",
+      "pl": "chrzciny",
+      "przyklad": "We're going to my cousin's christening.",
+      "poziom": "PR",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v98",
+      "en": "funeral",
+      "pl": "pogrzeb",
+      "przyklad": "The funeral is on Friday.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v99",
+      "en": "name day",
+      "pl": "imieniny",
+      "przyklad": "In Poland we celebrate name days.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v100",
+      "en": "Christmas Eve",
+      "pl": "Wigilia",
+      "przyklad": "We open presents on Christmas Eve.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v101",
+      "en": "New Year's Eve",
+      "pl": "sylwester",
+      "przyklad": "We had a party on New Year's Eve.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v102",
+      "en": "Easter",
+      "pl": "Wielkanoc",
+      "przyklad": "We paint eggs at Easter.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v103",
+      "en": "All Saints' Day",
+      "pl": "Wszystkich Świętych",
+      "przyklad": "On All Saints' Day we visit cemeteries.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v104",
+      "en": "bank holiday / public holiday",
+      "pl": "dzień ustawowo wolny",
+      "przyklad": "Monday is a bank holiday.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v105",
+      "en": "throw a party",
+      "pl": "urządzić imprezę",
+      "przyklad": "We threw a surprise party for Ola.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v106",
+      "en": "invite / invitation",
+      "pl": "zaprosić / zaproszenie",
+      "przyklad": "Thanks for the invitation!",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v107",
+      "en": "guest / host",
+      "pl": "gość / gospodarz",
+      "przyklad": "The host welcomed all the guests.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v108",
+      "en": "decorate / decorations",
+      "pl": "ozdabiać / ozdoby",
+      "przyklad": "We decorated the tree together.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v109",
+      "en": "wrap a present",
+      "pl": "zapakować prezent",
+      "przyklad": "I'm terrible at wrapping presents.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v110",
+      "en": "make a toast",
+      "pl": "wznieść toast",
+      "przyklad": "Dad made a toast to the newlyweds.",
+      "poziom": "PR",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v111",
+      "en": "tradition / custom",
+      "pl": "tradycja / zwyczaj",
+      "przyklad": "It's a family tradition.",
+      "poziom": "PP",
+      "grupa": "swieta"
+    },
+    {
+      "id": "ang-05-v112",
+      "en": "take after sb",
+      "pl": "być podobnym do (rodzica)",
+      "przyklad": "I take after my dad.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-05-v113",
+      "en": "get together",
+      "pl": "spotkać się, zebrać się",
+      "przyklad": "The whole family gets together at Christmas.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-05-v114",
+      "en": "drop in (on sb)",
+      "pl": "wpaść (do kogoś)",
+      "przyklad": "Drop in whenever you like.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-05-v115",
+      "en": "run in the family",
+      "pl": "być rodzinną cechą",
+      "przyklad": "Musical talent runs in our family.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-05-v116",
+      "en": "be like two peas in a pod",
+      "pl": "być jak dwie krople wody",
+      "przyklad": "The twins are like two peas in a pod.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-05-v117",
+      "en": "marry → marriage, married",
+      "pl": "rodzina wyrazu: poślubić",
+      "przyklad": "Their marriage is very happy.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-05-v118",
+      "en": "friend → friendship, friendly, unfriendly",
+      "pl": "rodzina wyrazu: przyjaciel",
+      "przyklad": "Friendship means a lot to me.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-05-v119",
+      "en": "relate → relationship, relative, related",
+      "pl": "rodzina wyrazu: odnosić się",
+      "przyklad": "They have a close relationship.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-05-v120",
+      "en": "celebrate → celebration, celebrity",
+      "pl": "rodzina wyrazu: świętować",
+      "przyklad": "The celebration was amazing.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-05-v121",
+      "en": "depend → dependent, independent, independence",
+      "pl": "rodzina wyrazu: zależeć",
+      "przyklad": "Teenagers want independence.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-05-v122",
+      "en": "agree → agreement, disagree, disagreement",
+      "pl": "rodzina wyrazu: zgadzać się",
+      "przyklad": "We had a disagreement about it.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}

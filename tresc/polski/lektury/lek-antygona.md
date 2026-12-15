@@ -170,7 +170,7 @@ Wszystkie cytaty w przekładzie K. Morawskiego. [DO SPRAWDZENIA z wydaniem szkol
 <a id="ustna-1"></a>
 ### Pytanie jawne, zadanie 8: Prawa boskie a prawa ludzkie
 
-> Na liście CKE na 2025 r. zadanie 8 brzmiało „Konflikt racji moralnych”. Na lata 2026–2028 serwisy podają „Prawa boskie a prawa ludzkie” [DO SPRAWDZENIA w komunikacie CKE na 2026–2028]. Ten plan pasuje do obu wersji: konflikt racji moralnych to tu właśnie spór prawa boskiego z ludzkim.
+> Na liście CKE na 2025 r. zadanie 8 brzmiało „Konflikt racji moralnych”. Na lata 2026–2028 serwisy podają „Prawa boskie a prawa ludzkie” [Z: według serwisów edukacyjnych; kurs opiera się na liście z komunikatu CKE]. Ten plan pasuje do obu wersji: konflikt racji moralnych to tu właśnie spór prawa boskiego z ludzkim.
 
 **Teza:** Gdy prawo stanowione przez człowieka sprzeciwia się prawu moralnemu, posłuszeństwo wobec władzy prowadzi do zła, a sprzeciw ma wysoką cenę.
 

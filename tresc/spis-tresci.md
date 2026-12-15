@@ -1,31 +1,31 @@
 # Spis treści bazy wiedzy L3RN
 
-Wersja 0.3, 14 grudnia 2026, sprawdzona z informatorami CKE od 2024/2025. Cel: matura 2027 (formuła 2023). ★ = moduł wzorcowy, gotowy do oceny. 🎞 = zaplanowana wizualizacja (opis obok).
+Wersja 0.4, 14 grudnia 2026, sprawdzona z informatorami CKE od 2024/2025. Cel: matura 2027 (formuła 2023). ★ = moduł wzorcowy, ✓ = moduł gotowy. 🎞 = zaplanowana wizualizacja (opis obok).
 
 ## Matematyka (podstawowy)
 
 _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zadań, próg 30%, karta wzorów CKE i prosty kalkulator_
 
 ### mat-01 Liczby rzeczywiste
-- `mat-01-01` Zbiory liczbowe i przedziały
+- `mat-01-01` Zbiory liczbowe i przedziały ✓
   - 🎞 Oś liczbowa: przeciągane końce przedziału, suma i część wspólna dwóch przedziałów zmieniają się na żywo
-- `mat-01-02` Podzielność i reszty z dzielenia, proste dowody (I.2)
-- `mat-01-03` Potęgi i pierwiastki, także stopnia nieparzystego z liczb ujemnych (I.3–I.5)
+- `mat-01-02` Podzielność i reszty z dzielenia, proste dowody (I.2) ✓
+- `mat-01-03` Potęgi i pierwiastki, także stopnia nieparzystego z liczb ujemnych (I.3–I.5) ✓
   - 🎞 Wykres y = aˣ dla kilku podstaw: monotoniczność potęgowania dla a > 1 i 0 < a < 1
-- `mat-01-04` Logarytmy: związek z potęgą, logarytm iloczynu, ilorazu i potęgi (I.9)
-- `mat-01-05` Procenty, procent składany, lokaty i kredyty (I.8)
-- `mat-01-06` Wartość bezwzględna i odległość na osi
+- `mat-01-04` Logarytmy: związek z potęgą, logarytm iloczynu, ilorazu i potęgi (I.9) ✓
+- `mat-01-05` Procenty, procent składany, lokaty i kredyty (I.8) ✓
+- `mat-01-06` Wartość bezwzględna i odległość na osi ✓
   - 🎞 Odległość |x − a| jako odcinek na osi; zbiór rozwiązań |x − a| < r podświetla się przy zmianie a i r
 
 ### mat-02 Wyrażenia algebraiczne
-- `mat-02-01` Wzory skróconego mnożenia: (a + b)², (a − b)², a² − b² (II.1)
+- `mat-02-01` Wzory skróconego mnożenia: (a + b)², (a − b)², a² − b² (II.1) ✓
   - 🎞 Kwadrat (a + b)² rozcięty na cztery prostokąty: pokazuje, skąd bierze się 2ab
-- `mat-02-02` Działania na wielomianach, wyłączanie przed nawias (II.2–II.3)
-- `mat-02-03` Mnożenie i dzielenie wyrażeń wymiernych (II.4)
-- `mat-02-04` Przekształcanie wzorów
+- `mat-02-02` Działania na wielomianach, wyłączanie przed nawias (II.2–II.3) ✓
+- `mat-02-03` Mnożenie i dzielenie wyrażeń wymiernych (II.4) ✓
+- `mat-02-04` Przekształcanie wzorów ✓
 
 ### mat-03 Równania i nierówności
-- `mat-03-01` Równania i nierówności liniowe, także sprzeczne i tożsamościowe (III.1–III.3)
+- `mat-03-01` Równania i nierówności liniowe, także sprzeczne i tożsamościowe (III.1–III.3) ✓
 - `mat-03-02` Równania kwadratowe
 - `mat-03-03` Nierówności kwadratowe
   - 🎞 Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań
@@ -175,23 +175,23 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test historycznoliteracki 15, wypracowanie 35), próg 30%. Ustny: maj 2027, zadanie jawne + niejawne, 30 pkt, lista 76 pytań jawnych na lata 2026–2028_
 
 ### pol-00 Warsztat maturalny (przed epokami)
-- `pol-00-01` Jak wygląda matura z polskiego 2027 i jak ją punktują
-- `pol-00-02` Rodzaje i gatunki literackie
-- `pol-00-03` Środki stylistyczne z przykładami
-- `pol-00-04` Wypracowanie: teza, argument, przykład, kontekst, kompozycja
-- `pol-00-05` Konteksty: jakie są i jak je wpleść
-- `pol-00-06` Język polski w użyciu: czytanie tekstów nieliterackich
-- `pol-00-07` Notatka syntetyzująca (60–90 wyrazów)
+- `pol-00-01` Jak wygląda matura z polskiego 2027 i jak ją punktują ✓
+- `pol-00-02` Rodzaje i gatunki literackie ✓
+- `pol-00-03` Środki stylistyczne z przykładami ✓
+- `pol-00-04` Wypracowanie: teza, argument, przykład, kontekst, kompozycja ✓
+- `pol-00-05` Konteksty: jakie są i jak je wpleść ✓
+- `pol-00-06` Język polski w użyciu: czytanie tekstów nieliterackich ✓
+- `pol-00-07` Notatka syntetyzująca (60–90 wyrazów) ✓
 - `pol-00-08` Funkcje języka, perswazja i manipulacja, norma i błędy
 - `pol-00-09` Ortografia 2026: stare i nowe zasady
   - Egzaminatorzy uznają obie wersje w latach 2026–2030
-- `pol-00-10` Matura ustna: jak zbudować 10-minutową wypowiedź
-- `pol-00-11` Oś czasu epok
+- `pol-00-10` Matura ustna: jak zbudować 10-minutową wypowiedź ✓
+- `pol-00-11` Oś czasu epok ✓
   - 🎞 Oś czasu epok z lekturami, wydarzeniami historycznymi i nakładaniem się epok; kliknięcie otwiera epokę
 - `pol-00-12` Lektury ze szkoły podstawowej w teście: bajki Krasickiego, Dziady cz. II, Pan Tadeusz (księgi I, II, IV, X, XI, XII), Zemsta, Balladyna
 
 ### pol-01 Biblia
-- `lek-biblia` _Biblia_ (Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana)
+- `lek-biblia` _Biblia_ ✓ (Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana)
 
 ### pol-02 Antyk ★
 - `lek-mitologia` Jan Parandowski, _Mitologia, cz. I Grecja_ ★
@@ -199,10 +199,10 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - `lek-antygona` Sofokles, _Antygona_ ★
 - ✚ Warto znać (spoza wymagań): Sofokles, Król Edyp; Horacy, wybrane pieśni (carpe diem, Exegi monumentum); Platon, mit jaskini (z Państwa)
 
-### pol-03 Średniowiecze
-- `lek-lament` _Lament świętokrzyski (fragmenty)_
-- `lek-polikarp` _Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)_
-- `lek-roland` _Pieśń o Rolandzie (fragmenty)_
+### pol-03 Średniowiecze ✓
+- `lek-lament` _Lament świętokrzyski (fragmenty)_ ✓
+- `lek-polikarp` _Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)_ ✓
+- `lek-roland` _Pieśń o Rolandzie (fragmenty)_ ✓
 - Wiersze z podstawy, które mogą być w teście: Bogurodzica
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Legenda o św. Aleksym (fragmenty); Kwiatki świętego Franciszka z Asyżu (fragmenty); Gall Anonim, Kronika polska (fragmenty)
 - ✚ Warto znać (spoza wymagań): Dante, Boska komedia (fragmenty Piekła)
@@ -340,11 +340,11 @@ _Egzamin: PP: 6 maja 2027, 120 min, 60 pkt (słuchanie 15, czytanie 20, środki 
 Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagadnieniem gramatycznym, a osobna ścieżka uczy typów zadań egzaminacyjnych. Treści tylko na rozszerzenie są oznaczone PR. Poziom podstawowy: B1/B1+, rozszerzony: B2/B2+
 
 ### ang-A Moduły tematyczne (słownictwo + gramatyka)
-- `ang-01` Człowiek + czasy teraźniejsze (Present Simple, Continuous, stative verbs)
-- `ang-02` Miejsce zamieszkania + czasy przeszłe (Past Simple, Continuous, used to, would)
-- `ang-03` Edukacja + Present Perfect Simple i Continuous
+- `ang-01` Człowiek + czasy teraźniejsze (Present Simple, Continuous, stative verbs) ✓
+- `ang-02` Miejsce zamieszkania + czasy przeszłe (Past Simple, Continuous, used to, would) ✓
+- `ang-03` Edukacja + Present Perfect Simple i Continuous ✓
 - `ang-04` Praca + okresy warunkowe 0–III i wishes (PR: okresy mieszane, inwersja) ★
-- `ang-05` Życie prywatne + Past Perfect i narracja
+- `ang-05` Życie prywatne + Past Perfect i narracja ✓
 - `ang-06` Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne
 - `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania
 - `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect)
@@ -356,11 +356,11 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-14` Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags
 
 ### ang-B Umiejętności egzaminacyjne
-- `ang-B1` Rozumienie ze słuchu: typy zadań i strategie
-- `ang-B2` Rozumienie tekstów pisanych: typy zadań i strategie
-- `ang-B3` Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów
+- `ang-B1` Rozumienie ze słuchu: typy zadań i strategie ✓
+- `ang-B2` Rozumienie tekstów pisanych: typy zadań i strategie ✓
+- `ang-B3` Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów ✓
 - `ang-B4` Słowotwórstwo: przedrostki i przyrostki (PR)
-- `ang-B5` E-mail / wpis na blogu lub forum (PP, 100–150 słów)
+- `ang-B5` E-mail / wpis na blogu lub forum (PP, 100–150 słów) ✓
 - `ang-B6` List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)
 - `ang-B7` Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału
 - `ang-B8` Phrasal verbs i kolokacje najczęstsze na maturze

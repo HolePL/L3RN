@@ -1,0 +1,1143 @@
+{
+  "id": "ang-01-slownictwo",
+  "modul": "ang-01",
+  "obszar": "czlowiek",
+  "hasla": [
+    {
+      "id": "ang-01-v01",
+      "en": "first name / surname (last name)",
+      "pl": "imię / nazwisko",
+      "przyklad": "Could you spell your surname, please?",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v02",
+      "en": "date of birth",
+      "pl": "data urodzenia",
+      "przyklad": "Please write your date of birth on the form.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v03",
+      "en": "place of birth",
+      "pl": "miejsce urodzenia",
+      "przyklad": "My place of birth is Gdańsk.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v04",
+      "en": "nationality",
+      "pl": "narodowość, obywatelstwo",
+      "przyklad": "What's your nationality? – I'm Polish.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v05",
+      "en": "marital status",
+      "pl": "stan cywilny",
+      "przyklad": "Marital status: single.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v06",
+      "en": "single / married / divorced / widowed",
+      "pl": "wolny / żonaty, zamężna / rozwiedziony / owdowiały",
+      "przyklad": "My aunt has been divorced for years.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v07",
+      "en": "be born",
+      "pl": "urodzić się",
+      "przyklad": "I was born in 2008.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v08",
+      "en": "grow up",
+      "pl": "dorastać",
+      "przyklad": "She grew up in a small village.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v09",
+      "en": "be named after",
+      "pl": "dostać imię po kimś",
+      "przyklad": "I was named after my grandmother.",
+      "poziom": "PR",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v10",
+      "en": "nickname",
+      "pl": "przezwisko, ksywka",
+      "przyklad": "His nickname at school was 'Prof'.",
+      "poziom": "PP",
+      "grupa": "dane"
+    },
+    {
+      "id": "ang-01-v11",
+      "en": "baby / infant",
+      "pl": "niemowlę",
+      "przyklad": "The baby is only three months old.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v12",
+      "en": "toddler",
+      "pl": "małe dziecko (1–3 lata)",
+      "przyklad": "Toddlers need a lot of attention.",
+      "poziom": "PR",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v13",
+      "en": "childhood",
+      "pl": "dzieciństwo",
+      "przyklad": "I had a happy childhood.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v14",
+      "en": "teenager / adolescence",
+      "pl": "nastolatek / okres dojrzewania",
+      "przyklad": "Adolescence is a difficult time for many people.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v15",
+      "en": "adult / adulthood",
+      "pl": "dorosły / dorosłość",
+      "przyklad": "You become an adult at 18 in Poland.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v16",
+      "en": "middle-aged",
+      "pl": "w średnim wieku",
+      "przyklad": "A middle-aged man asked me for directions.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v17",
+      "en": "elderly / senior citizen",
+      "pl": "starszy / senior",
+      "przyklad": "The elderly often feel lonely.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v18",
+      "en": "old age",
+      "pl": "starość",
+      "przyklad": "She stayed active in her old age.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v19",
+      "en": "in his/her twenties",
+      "pl": "po dwudziestce (20–29 lat)",
+      "przyklad": "My brother is in his twenties.",
+      "poziom": "PP",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v20",
+      "en": "in his/her early / late thirties",
+      "pl": "trochę / dobrze po trzydziestce",
+      "przyklad": "She's in her late thirties.",
+      "poziom": "PR",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v21",
+      "en": "come of age",
+      "pl": "osiągnąć pełnoletność",
+      "przyklad": "He came of age last month.",
+      "poziom": "PR",
+      "grupa": "okresy-zycia"
+    },
+    {
+      "id": "ang-01-v22",
+      "en": "look like",
+      "pl": "wyglądać jak (podobieństwo)",
+      "przyklad": "You look like your dad.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v23",
+      "en": "What does she look like?",
+      "pl": "Jak ona wygląda?",
+      "przyklad": "What does she look like? – She's tall and slim.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v24",
+      "en": "tall / short",
+      "pl": "wysoki / niski",
+      "przyklad": "He's quite short for a basketball player.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v25",
+      "en": "of medium height",
+      "pl": "średniego wzrostu",
+      "przyklad": "The thief was of medium height.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v26",
+      "en": "slim / thin / skinny",
+      "pl": "szczupły / chudy / wychudzony",
+      "przyklad": "She's slim and athletic.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v27",
+      "en": "overweight / plump",
+      "pl": "z nadwagą / pulchny",
+      "przyklad": "The doctor said I was slightly overweight.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v28",
+      "en": "well-built / muscular",
+      "pl": "dobrze zbudowany / umięśniony",
+      "przyklad": "He's well-built because he goes to the gym.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v29",
+      "en": "good-looking / attractive",
+      "pl": "przystojny, ładny / atrakcyjny",
+      "przyklad": "Her brother is very good-looking.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v30",
+      "en": "handsome / pretty / beautiful",
+      "pl": "przystojny (mężczyzna) / ładna / piękna",
+      "przyklad": "He was a handsome young man.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v31",
+      "en": "ugly / plain",
+      "pl": "brzydki / nieciekawej urody",
+      "przyklad": "The character is described as plain but kind.",
+      "poziom": "PP",
+      "grupa": "wyglad"
+    },
+    {
+      "id": "ang-01-v32",
+      "en": "straight / wavy / curly hair",
+      "pl": "proste / falowane / kręcone włosy",
+      "przyklad": "She has long curly hair.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v33",
+      "en": "fair / dark / blonde / ginger hair",
+      "pl": "jasne / ciemne / blond / rude włosy",
+      "przyklad": "He has short ginger hair.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v34",
+      "en": "shoulder-length hair",
+      "pl": "włosy do ramion",
+      "przyklad": "My sister has shoulder-length hair.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v35",
+      "en": "bald",
+      "pl": "łysy",
+      "przyklad": "My grandfather went bald at forty.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v36",
+      "en": "ponytail / plait (BrE) / braid (AmE)",
+      "pl": "kucyk / warkocz",
+      "przyklad": "She usually wears her hair in a ponytail.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v37",
+      "en": "beard / moustache",
+      "pl": "broda / wąsy",
+      "przyklad": "He's growing a beard.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v38",
+      "en": "freckles / wrinkles",
+      "pl": "piegi / zmarszczki",
+      "przyklad": "She has freckles on her nose.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v39",
+      "en": "pale / tanned complexion",
+      "pl": "blada / opalona cera",
+      "przyklad": "You look pale. Are you OK?",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v40",
+      "en": "round / oval face",
+      "pl": "okrągła / owalna twarz",
+      "przyklad": "He has a round face and big brown eyes.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v41",
+      "en": "scar / tattoo",
+      "pl": "blizna / tatuaż",
+      "przyklad": "He has a scar on his forehead.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v42",
+      "en": "dye your hair",
+      "pl": "farbować włosy",
+      "przyklad": "She dyed her hair purple.",
+      "poziom": "PP",
+      "grupa": "twarz-wlosy"
+    },
+    {
+      "id": "ang-01-v43",
+      "en": "wear / be dressed in",
+      "pl": "mieć na sobie / być ubranym w",
+      "przyklad": "She was dressed in black.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v44",
+      "en": "put on / take off",
+      "pl": "założyć / zdjąć",
+      "przyklad": "Take off your shoes, please.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v45",
+      "en": "try on",
+      "pl": "przymierzyć",
+      "przyklad": "Can I try on these jeans?",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v46",
+      "en": "suit / fit / match",
+      "pl": "pasować (do kogoś) / pasować (rozmiarem) / pasować (do siebie)",
+      "przyklad": "That colour really suits you.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v47",
+      "en": "casual / smart / formal",
+      "pl": "codzienny / elegancki / oficjalny",
+      "przyklad": "Wear something smart for the interview.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v48",
+      "en": "fashionable / trendy / old-fashioned",
+      "pl": "modny / modny (pot.) / staromodny",
+      "przyklad": "His clothes are a bit old-fashioned.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v49",
+      "en": "striped / checked / plain",
+      "pl": "w paski / w kratę / gładki",
+      "przyklad": "He was wearing a checked shirt.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v50",
+      "en": "loose / tight",
+      "pl": "luźny / obcisły",
+      "przyklad": "These trousers are too tight.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v51",
+      "en": "hoodie / sweatshirt / jumper",
+      "pl": "bluza z kapturem / bluza / sweter",
+      "przyklad": "I always wear a hoodie at home.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v52",
+      "en": "accessories / jewellery",
+      "pl": "dodatki / biżuteria",
+      "przyklad": "She doesn't wear much jewellery.",
+      "poziom": "PP",
+      "grupa": "styl"
+    },
+    {
+      "id": "ang-01-v53",
+      "en": "friendly / kind",
+      "pl": "przyjazny / życzliwy",
+      "przyklad": "Our neighbours are very kind.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v54",
+      "en": "honest",
+      "pl": "uczciwy, szczery",
+      "przyklad": "Be honest: what do you think?",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v55",
+      "en": "generous",
+      "pl": "hojny",
+      "przyklad": "It was generous of you to pay for dinner.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v56",
+      "en": "patient",
+      "pl": "cierpliwy",
+      "przyklad": "A good teacher has to be patient.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v57",
+      "en": "reliable / trustworthy",
+      "pl": "solidny / godny zaufania",
+      "przyklad": "You can count on Kasia – she's very reliable.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v58",
+      "en": "sociable / outgoing",
+      "pl": "towarzyski / otwarty",
+      "przyklad": "He's outgoing and makes friends easily.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v59",
+      "en": "easy-going / laid-back",
+      "pl": "wyluzowany, bezproblemowy",
+      "przyklad": "My parents are quite easy-going.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v60",
+      "en": "confident / self-confident",
+      "pl": "pewny siebie",
+      "przyklad": "She seems confident when she speaks in public.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v61",
+      "en": "hard-working",
+      "pl": "pracowity",
+      "przyklad": "He's the most hard-working student in our class.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v62",
+      "en": "cheerful",
+      "pl": "pogodny, radosny",
+      "przyklad": "She's always cheerful in the morning.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v63",
+      "en": "sensible",
+      "pl": "rozsądny",
+      "przyklad": "That's a sensible decision.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v64",
+      "en": "sensitive",
+      "pl": "wrażliwy",
+      "przyklad": "He's very sensitive to criticism.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v65",
+      "en": "considerate / thoughtful",
+      "pl": "taktowny, liczący się z innymi",
+      "przyklad": "It was thoughtful of you to call.",
+      "poziom": "PR",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v66",
+      "en": "open-minded",
+      "pl": "otwarty na nowe",
+      "przyklad": "Travelling makes people more open-minded.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v67",
+      "en": "determined",
+      "pl": "zdeterminowany",
+      "przyklad": "She's determined to pass the exam.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v68",
+      "en": "modest",
+      "pl": "skromny",
+      "przyklad": "He's very modest about his success.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v69",
+      "en": "brave",
+      "pl": "odważny",
+      "przyklad": "It was brave of her to say no.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v70",
+      "en": "creative / imaginative",
+      "pl": "kreatywny / z wyobraźnią",
+      "przyklad": "My little sister is very imaginative.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v71",
+      "en": "responsible",
+      "pl": "odpowiedzialny",
+      "przyklad": "You need to be responsible to look after a dog.",
+      "poziom": "PP",
+      "grupa": "charakter-plus"
+    },
+    {
+      "id": "ang-01-v72",
+      "en": "selfish",
+      "pl": "samolubny",
+      "przyklad": "Don't be so selfish – share with your brother.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v73",
+      "en": "rude / impolite",
+      "pl": "niegrzeczny",
+      "przyklad": "It's rude to interrupt people.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v74",
+      "en": "lazy",
+      "pl": "leniwy",
+      "przyklad": "He's too lazy to do his homework.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v75",
+      "en": "mean",
+      "pl": "skąpy (BrE); złośliwy (AmE)",
+      "przyklad": "He's so mean he never buys anyone a drink.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v76",
+      "en": "bossy",
+      "pl": "apodyktyczny, rządzący się",
+      "przyklad": "My older sister is really bossy.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v77",
+      "en": "big-headed / arrogant",
+      "pl": "zarozumiały / arogancki",
+      "przyklad": "Since he won, he's become a bit big-headed.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v78",
+      "en": "moody",
+      "pl": "humorzasty",
+      "przyklad": "Teenagers are often described as moody.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v79",
+      "en": "stubborn",
+      "pl": "uparty",
+      "przyklad": "He's too stubborn to admit he was wrong.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v80",
+      "en": "shy",
+      "pl": "nieśmiały",
+      "przyklad": "She's shy at first, but very funny when you know her.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v81",
+      "en": "unreliable",
+      "pl": "niesolidny",
+      "przyklad": "Don't rely on Tom – he's totally unreliable.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v82",
+      "en": "impatient",
+      "pl": "niecierpliwy",
+      "przyklad": "Don't be so impatient!",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v83",
+      "en": "dishonest",
+      "pl": "nieuczciwy",
+      "przyklad": "It would be dishonest to copy someone's work.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v84",
+      "en": "jealous / envious",
+      "pl": "zazdrosny (o kogoś) / zawistny (czegoś)",
+      "przyklad": "He gets jealous when she talks to other boys.",
+      "poziom": "PP",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v85",
+      "en": "narrow-minded",
+      "pl": "o ciasnych poglądach",
+      "przyklad": "His grandfather is a bit narrow-minded.",
+      "poziom": "PR",
+      "grupa": "charakter-minus"
+    },
+    {
+      "id": "ang-01-v86",
+      "en": "happy / glad / delighted",
+      "pl": "szczęśliwy / zadowolony / zachwycony",
+      "przyklad": "I'm delighted with my results.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v87",
+      "en": "sad / upset / depressed",
+      "pl": "smutny / zdenerwowany, przykro mu / przygnębiony",
+      "przyklad": "She was upset because nobody called.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v88",
+      "en": "angry / annoyed / furious",
+      "pl": "zły / poirytowany / wściekły",
+      "przyklad": "Dad was furious when he saw the car.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v89",
+      "en": "scared / frightened / terrified",
+      "pl": "przestraszony / wystraszony / przerażony",
+      "przyklad": "I'm terrified of spiders.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v90",
+      "en": "worried / anxious",
+      "pl": "zmartwiony / niespokojny",
+      "przyklad": "I'm worried about the exam.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v91",
+      "en": "nervous",
+      "pl": "zdenerwowany (przed czymś), podenerwowany",
+      "przyklad": "I always feel nervous before a test.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v92",
+      "en": "stressed (out)",
+      "pl": "zestresowany",
+      "przyklad": "She's stressed out because of school.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v93",
+      "en": "bored / boring",
+      "pl": "znudzony / nudny",
+      "przyklad": "I'm bored – this film is boring.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v94",
+      "en": "interested / interesting",
+      "pl": "zainteresowany / interesujący",
+      "przyklad": "I'm interested in history.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v95",
+      "en": "excited / exciting",
+      "pl": "podekscytowany / ekscytujący",
+      "przyklad": "We're excited about the trip.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v96",
+      "en": "embarrassed / embarrassing",
+      "pl": "zakłopotany / żenujący",
+      "przyklad": "I was so embarrassed when I fell over.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v97",
+      "en": "disappointed",
+      "pl": "rozczarowany",
+      "przyklad": "She was disappointed with her mark.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v98",
+      "en": "surprised / amazed",
+      "pl": "zaskoczony / zdumiony",
+      "przyklad": "I was surprised to see him there.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v99",
+      "en": "lonely",
+      "pl": "samotny (poczucie)",
+      "przyklad": "He felt lonely after moving to a new city.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v100",
+      "en": "proud of",
+      "pl": "dumny z",
+      "przyklad": "My parents are proud of me.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v101",
+      "en": "ashamed of",
+      "pl": "zawstydzony czymś",
+      "przyklad": "He was ashamed of what he had said.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v102",
+      "en": "grateful",
+      "pl": "wdzięczny",
+      "przyklad": "I'm grateful for your help.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v103",
+      "en": "relieved",
+      "pl": "odczuwający ulgę",
+      "przyklad": "I was relieved when the exam was over.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v104",
+      "en": "lose your temper",
+      "pl": "stracić panowanie nad sobą",
+      "przyklad": "He lost his temper and shouted.",
+      "poziom": "PR",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v105",
+      "en": "cheer up",
+      "pl": "rozchmurzyć się, pocieszyć",
+      "przyklad": "Cheer up! It's not the end of the world.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v106",
+      "en": "calm down",
+      "pl": "uspokoić się",
+      "przyklad": "Calm down and tell me what happened.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v107",
+      "en": "over the moon",
+      "pl": "w siódmym niebie",
+      "przyklad": "She was over the moon about the news.",
+      "poziom": "PR",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v108",
+      "en": "fed up with",
+      "pl": "mający czegoś dość",
+      "przyklad": "I'm fed up with this weather.",
+      "poziom": "PP",
+      "grupa": "emocje"
+    },
+    {
+      "id": "ang-01-v109",
+      "en": "be good at / bad at",
+      "pl": "być dobrym / słabym w",
+      "przyklad": "I'm good at maths but bad at drawing.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v110",
+      "en": "be interested in",
+      "pl": "interesować się",
+      "przyklad": "He's interested in astronomy.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v111",
+      "en": "be keen on / be into",
+      "pl": "przepadać za / kręcić się wokół (pot.)",
+      "przyklad": "I'm really into photography.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v112",
+      "en": "be fond of",
+      "pl": "lubić (coś, kogoś)",
+      "przyklad": "She's fond of animals.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v113",
+      "en": "take up a hobby",
+      "pl": "zacząć hobby",
+      "przyklad": "I took up climbing last year.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v114",
+      "en": "give up",
+      "pl": "rzucić, zrezygnować",
+      "przyklad": "He gave up playing the guitar.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v115",
+      "en": "spend time + -ing",
+      "pl": "spędzać czas na",
+      "przyklad": "I spend a lot of time reading.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v116",
+      "en": "talent / talented",
+      "pl": "talent / utalentowany",
+      "przyklad": "She's a talented singer.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v117",
+      "en": "skill / skilled",
+      "pl": "umiejętność / wykwalifikowany",
+      "przyklad": "Communication skills are important.",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v118",
+      "en": "free time / spare time",
+      "pl": "czas wolny",
+      "przyklad": "What do you do in your spare time?",
+      "poziom": "PP",
+      "grupa": "zainteresowania"
+    },
+    {
+      "id": "ang-01-v119",
+      "en": "role model",
+      "pl": "wzór do naśladowania",
+      "przyklad": "My grandmother is my role model.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v120",
+      "en": "look up to",
+      "pl": "podziwiać, szanować (kogoś)",
+      "przyklad": "I've always looked up to my older brother.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v121",
+      "en": "admire",
+      "pl": "podziwiać",
+      "przyklad": "I admire people who help others.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v122",
+      "en": "respect",
+      "pl": "szacunek; szanować",
+      "przyklad": "Everyone deserves respect.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v123",
+      "en": "values / beliefs",
+      "pl": "wartości / przekonania",
+      "przyklad": "Family values are important to me.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v124",
+      "en": "in my opinion / I believe",
+      "pl": "moim zdaniem / uważam",
+      "przyklad": "In my opinion, honesty is the most important.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v125",
+      "en": "agree / disagree with",
+      "pl": "zgadzać się / nie zgadzać się z",
+      "przyklad": "I don't agree with you.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v126",
+      "en": "tolerant / tolerance",
+      "pl": "tolerancyjny / tolerancja",
+      "przyklad": "We should be tolerant of other opinions.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-01-v127",
+      "en": "get on (well) with",
+      "pl": "dogadywać się z",
+      "przyklad": "I get on well with my sister.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v128",
+      "en": "take after",
+      "pl": "być podobnym do (rodzica)",
+      "przyklad": "She takes after her mother.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v129",
+      "en": "fall out with",
+      "pl": "pokłócić się z",
+      "przyklad": "I fell out with my best friend.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v130",
+      "en": "make up (with)",
+      "pl": "pogodzić się (z)",
+      "przyklad": "They argued but made up the next day.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v131",
+      "en": "show off",
+      "pl": "popisywać się",
+      "przyklad": "Stop showing off!",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v132",
+      "en": "put up with",
+      "pl": "znosić, tolerować",
+      "przyklad": "I can't put up with his behaviour any longer.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v133",
+      "en": "let somebody down",
+      "pl": "zawieść kogoś",
+      "przyklad": "I won't let you down.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v134",
+      "en": "count on / rely on",
+      "pl": "liczyć na",
+      "przyklad": "You can always count on me.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v135",
+      "en": "bring up",
+      "pl": "wychowywać",
+      "przyklad": "She was brought up by her grandparents.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-01-v136",
+      "en": "patient → impatient, patience",
+      "pl": "rodzina wyrazu: cierpliwy",
+      "przyklad": "Patience is a virtue.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v137",
+      "en": "honest → dishonest, honesty",
+      "pl": "rodzina wyrazu: uczciwy",
+      "przyklad": "Honesty is the best policy.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v138",
+      "en": "friend → friendly, unfriendly, friendship",
+      "pl": "rodzina wyrazu: przyjaciel",
+      "przyklad": "Our friendship started at school.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v139",
+      "en": "responsible → irresponsible, responsibility",
+      "pl": "rodzina wyrazu: odpowiedzialny",
+      "przyklad": "It was irresponsible to leave the door open.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v140",
+      "en": "confident → confidence, self-confidence",
+      "pl": "rodzina wyrazu: pewny siebie",
+      "przyklad": "She lacks confidence.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v141",
+      "en": "emotion → emotional, emotionally",
+      "pl": "rodzina wyrazu: emocja",
+      "przyklad": "It was an emotional moment.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-01-v142",
+      "en": "child → childhood, childish, childless",
+      "pl": "rodzina wyrazu: dziecko",
+      "przyklad": "Don't be so childish!",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}
