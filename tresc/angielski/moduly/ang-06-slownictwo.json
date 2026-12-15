@@ -1,0 +1,1023 @@
+{
+  "id": "ang-06-slownictwo",
+  "modul": "ang-06",
+  "obszar": "żywienie",
+  "hasla": [
+    {
+      "id": "ang-06-v01",
+      "en": "dairy products",
+      "pl": "nabiał",
+      "przyklad": "I try to eat less dairy.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v02",
+      "en": "cheese / butter / yoghurt",
+      "pl": "ser / masło / jogurt",
+      "przyklad": "Could you pass the butter?",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v03",
+      "en": "cottage cheese",
+      "pl": "twarożek, serek wiejski",
+      "przyklad": "I have cottage cheese for breakfast.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v04",
+      "en": "cream / sour cream",
+      "pl": "śmietanka / śmietana",
+      "przyklad": "Add some sour cream to the soup.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v05",
+      "en": "flour / sugar / salt",
+      "pl": "mąka / cukier / sól",
+      "przyklad": "We've run out of flour.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v06",
+      "en": "pasta / rice / cereal",
+      "pl": "makaron / ryż / płatki",
+      "przyklad": "I had cereal with milk.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v07",
+      "en": "loaf of bread / roll",
+      "pl": "bochenek chleba / bułka",
+      "przyklad": "Buy a loaf of bread, please.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v08",
+      "en": "wholemeal bread",
+      "pl": "chleb pełnoziarnisty",
+      "przyklad": "Wholemeal bread is healthier.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v09",
+      "en": "poultry",
+      "pl": "drób",
+      "przyklad": "Poultry is cheaper than beef.",
+      "poziom": "PR",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v10",
+      "en": "beef / pork / lamb",
+      "pl": "wołowina / wieprzowina / jagnięcina",
+      "przyklad": "I don't eat pork.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v11",
+      "en": "minced meat",
+      "pl": "mięso mielone",
+      "przyklad": "Minced meat for the burgers.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v12",
+      "en": "sausage / ham",
+      "pl": "kiełbasa / szynka",
+      "przyklad": "A ham sandwich, please.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v13",
+      "en": "seafood / prawns",
+      "pl": "owoce morza / krewetki",
+      "przyklad": "I'm allergic to seafood.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v14",
+      "en": "tuna / salmon / cod",
+      "pl": "tuńczyk / łosoś / dorsz",
+      "przyklad": "Grilled salmon with vegetables.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v15",
+      "en": "cabbage / cauliflower / broccoli",
+      "pl": "kapusta / kalafior / brokuł",
+      "przyklad": "My gran makes great cabbage rolls.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v16",
+      "en": "cucumber / pepper / onion / garlic",
+      "pl": "ogórek / papryka / cebula / czosnek",
+      "przyklad": "Chop the onion and garlic.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v17",
+      "en": "mushrooms",
+      "pl": "grzyby, pieczarki",
+      "przyklad": "We picked mushrooms in the forest.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v18",
+      "en": "beans / peas / lentils",
+      "pl": "fasola / groszek / soczewica",
+      "przyklad": "Lentils are full of protein.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v19",
+      "en": "pear / plum / cherry / raspberry",
+      "pl": "gruszka / śliwka / wiśnia, czereśnia / malina",
+      "przyklad": "Raspberry jam is my favourite.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v20",
+      "en": "nuts / seeds",
+      "pl": "orzechy / pestki, nasiona",
+      "przyklad": "A handful of nuts is a good snack.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v21",
+      "en": "herbs / spices",
+      "pl": "zioła / przyprawy",
+      "przyklad": "Indian food uses a lot of spices.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v22",
+      "en": "oil / vinegar",
+      "pl": "olej / ocet",
+      "przyklad": "Fry it in a little oil.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v23",
+      "en": "tinned / canned food",
+      "pl": "konserwy",
+      "przyklad": "Tinned food lasts for years.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v24",
+      "en": "frozen food",
+      "pl": "mrożonki",
+      "przyklad": "Frozen vegetables are quick to cook.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v25",
+      "en": "ready meal",
+      "pl": "danie gotowe",
+      "przyklad": "Ready meals are often full of salt.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v26",
+      "en": "soft drink / fizzy drink",
+      "pl": "napój bezalkoholowy / gazowany",
+      "przyklad": "Fizzy drinks contain a lot of sugar.",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v27",
+      "en": "still / sparkling water",
+      "pl": "woda niegazowana / gazowana",
+      "przyklad": "Still or sparkling?",
+      "poziom": "PP",
+      "grupa": "produkty"
+    },
+    {
+      "id": "ang-06-v28",
+      "en": "a bottle of / a can of",
+      "pl": "butelka / puszka czegoś",
+      "przyklad": "A can of cola, please.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v29",
+      "en": "a carton of milk / juice",
+      "pl": "karton mleka / soku",
+      "przyklad": "Get a carton of orange juice.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v30",
+      "en": "a jar of jam / honey",
+      "pl": "słoik dżemu / miodu",
+      "przyklad": "A jar of honey costs 30 zł.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v31",
+      "en": "a packet of / a bag of",
+      "pl": "paczka / torebka czegoś",
+      "przyklad": "A packet of crisps and a bag of sweets.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v32",
+      "en": "a bar of chocolate",
+      "pl": "tabliczka czekolady",
+      "przyklad": "I ate a whole bar of chocolate.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v33",
+      "en": "a slice of / a piece of",
+      "pl": "plaster, kromka / kawałek",
+      "przyklad": "Two slices of bread.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v34",
+      "en": "a kilo of / half a kilo of",
+      "pl": "kilogram / pół kilo czegoś",
+      "przyklad": "Half a kilo of tomatoes.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v35",
+      "en": "a pinch of salt",
+      "pl": "szczypta soli",
+      "przyklad": "Add a pinch of salt.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v36",
+      "en": "a teaspoon / tablespoon of",
+      "pl": "łyżeczka / łyżka czegoś",
+      "przyklad": "Two tablespoons of sugar.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v37",
+      "en": "a dozen eggs",
+      "pl": "tuzin jajek",
+      "przyklad": "We need a dozen eggs for the cake.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v38",
+      "en": "a bunch of bananas / grapes",
+      "pl": "kiść bananów / winogron",
+      "przyklad": "A bunch of grapes.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v39",
+      "en": "a portion / serving",
+      "pl": "porcja",
+      "przyklad": "The portions are huge.",
+      "poziom": "PP",
+      "grupa": "ilosci"
+    },
+    {
+      "id": "ang-06-v40",
+      "en": "recipe",
+      "pl": "przepis",
+      "przyklad": "Can you give me the recipe?",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v41",
+      "en": "ingredients",
+      "pl": "składniki",
+      "przyklad": "You need only four ingredients.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v42",
+      "en": "boil / fry / bake / roast / grill",
+      "pl": "gotować / smażyć / piec / piec (mięso) / grillować",
+      "przyklad": "Bake it for 40 minutes.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v43",
+      "en": "steam",
+      "pl": "gotować na parze",
+      "przyklad": "Steamed vegetables keep their vitamins.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v44",
+      "en": "stew",
+      "pl": "dusić; gulasz",
+      "przyklad": "Beef stew with potatoes.",
+      "poziom": "PR",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v45",
+      "en": "chop / slice / grate / peel",
+      "pl": "siekać / kroić w plastry / trzeć / obierać",
+      "przyklad": "Peel and grate the carrots.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v46",
+      "en": "mix / stir / whisk",
+      "pl": "mieszać / mieszać (łyżką) / ubijać",
+      "przyklad": "Stir the soup from time to time.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v47",
+      "en": "pour / add / sprinkle",
+      "pl": "nalać / dodać / posypać",
+      "przyklad": "Sprinkle with cheese.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v48",
+      "en": "melt / heat / cool down",
+      "pl": "roztopić / podgrzać / ostudzić",
+      "przyklad": "Melt the chocolate.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v49",
+      "en": "season (with)",
+      "pl": "doprawić (czymś)",
+      "przyklad": "Season with salt and pepper.",
+      "poziom": "PR",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v50",
+      "en": "oven / hob / microwave",
+      "pl": "piekarnik / płyta kuchenna / mikrofalówka",
+      "przyklad": "Preheat the oven to 180 degrees.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v51",
+      "en": "frying pan / saucepan",
+      "pl": "patelnia / rondel",
+      "przyklad": "Heat the oil in a frying pan.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v52",
+      "en": "chopping board / grater",
+      "pl": "deska do krojenia / tarka",
+      "przyklad": "Wash the chopping board.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v53",
+      "en": "burn / overcook",
+      "pl": "przypalić / rozgotować",
+      "przyklad": "I burnt the toast again.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v54",
+      "en": "leftovers",
+      "pl": "resztki (jedzenia)",
+      "przyklad": "We had leftovers for lunch.",
+      "poziom": "PP",
+      "grupa": "gotowanie"
+    },
+    {
+      "id": "ang-06-v55",
+      "en": "starter / main course / dessert",
+      "pl": "przystawka / danie główne / deser",
+      "przyklad": "For dessert I'll have ice cream.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v56",
+      "en": "snack",
+      "pl": "przekąska",
+      "przyklad": "Fruit is a healthy snack.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v57",
+      "en": "takeaway",
+      "pl": "jedzenie na wynos",
+      "przyklad": "Let's get a takeaway tonight.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v58",
+      "en": "fast food",
+      "pl": "fast food",
+      "przyklad": "Fast food is cheap but unhealthy.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v59",
+      "en": "menu / waiter / waitress",
+      "pl": "karta dań / kelner / kelnerka",
+      "przyklad": "Could we see the menu?",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v60",
+      "en": "book / reserve a table",
+      "pl": "zarezerwować stolik",
+      "przyklad": "I've booked a table for four.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v61",
+      "en": "order",
+      "pl": "zamówić; zamówienie",
+      "przyklad": "Are you ready to order?",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v62",
+      "en": "the bill (BrE) / the check (AmE)",
+      "pl": "rachunek",
+      "przyklad": "Can we have the bill, please?",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v63",
+      "en": "tip",
+      "pl": "napiwek",
+      "przyklad": "We left a 10% tip.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v64",
+      "en": "self-service",
+      "pl": "samoobsługa",
+      "przyklad": "It's a self-service restaurant.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v65",
+      "en": "dish / dish of the day",
+      "pl": "danie / danie dnia",
+      "przyklad": "What's the dish of the day?",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v66",
+      "en": "help yourself",
+      "pl": "częstuj się",
+      "przyklad": "Help yourself to some cake.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v67",
+      "en": "go out for a meal",
+      "pl": "wyjść coś zjeść",
+      "przyklad": "We went out for a meal on Friday.",
+      "poziom": "PP",
+      "grupa": "posilki"
+    },
+    {
+      "id": "ang-06-v68",
+      "en": "tasty / delicious",
+      "pl": "smaczny / pyszny",
+      "przyklad": "The soup was delicious.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v69",
+      "en": "tasteless / bland",
+      "pl": "bez smaku / mdły",
+      "przyklad": "Hospital food is often bland.",
+      "poziom": "PR",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v70",
+      "en": "sweet / sour / bitter / salty",
+      "pl": "słodki / kwaśny / gorzki / słony",
+      "przyklad": "Dark chocolate is a bit bitter.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v71",
+      "en": "spicy / hot",
+      "pl": "ostry, pikantny",
+      "przyklad": "Is this curry very spicy?",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v72",
+      "en": "fresh / stale / off",
+      "pl": "świeży / czerstwy / zepsuty",
+      "przyklad": "The milk has gone off.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v73",
+      "en": "raw / rare / well-done",
+      "pl": "surowy / krwisty / wysmażony",
+      "przyklad": "I like my steak well-done.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v74",
+      "en": "crispy / crunchy",
+      "pl": "chrupiący",
+      "przyklad": "The chips were nice and crispy.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v75",
+      "en": "greasy / fatty",
+      "pl": "tłusty",
+      "przyklad": "This pizza is too greasy.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v76",
+      "en": "filling",
+      "pl": "sycący",
+      "przyklad": "Porridge is very filling.",
+      "poziom": "PR",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v77",
+      "en": "mouth-watering",
+      "pl": "apetyczny, aż ślinka cieknie",
+      "przyklad": "The smell was mouth-watering.",
+      "poziom": "PR",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v78",
+      "en": "homemade",
+      "pl": "domowy, domowej roboty",
+      "przyklad": "Homemade pierogi are the best.",
+      "poziom": "PP",
+      "grupa": "smak"
+    },
+    {
+      "id": "ang-06-v79",
+      "en": "diet",
+      "pl": "dieta; sposób odżywiania",
+      "przyklad": "A balanced diet is important.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v80",
+      "en": "be on a diet / go on a diet",
+      "pl": "być / przejść na dietę",
+      "przyklad": "I'm on a diet before the prom.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v81",
+      "en": "balanced diet",
+      "pl": "zbilansowana dieta",
+      "przyklad": "Eat a balanced diet.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v82",
+      "en": "vegetarian / vegan",
+      "pl": "wegetarianin / weganin",
+      "przyklad": "My sister went vegan last year.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v83",
+      "en": "nutrition / nutritious",
+      "pl": "odżywianie / pożywny",
+      "przyklad": "Nuts are very nutritious.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v84",
+      "en": "vitamins / minerals / protein",
+      "pl": "witaminy / minerały / białko",
+      "przyklad": "Eggs are a good source of protein.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v85",
+      "en": "fibre",
+      "pl": "błonnik",
+      "przyklad": "Wholemeal bread is high in fibre.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v86",
+      "en": "carbohydrates (carbs)",
+      "pl": "węglowodany",
+      "przyklad": "Pasta is full of carbs.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v87",
+      "en": "calories / low-calorie",
+      "pl": "kalorie / niskokaloryczny",
+      "przyklad": "A low-calorie snack.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v88",
+      "en": "additives / preservatives",
+      "pl": "dodatki / konserwanty",
+      "przyklad": "This juice has no preservatives.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v89",
+      "en": "organic food",
+      "pl": "żywność ekologiczna",
+      "przyklad": "Organic food is more expensive.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v90",
+      "en": "junk food",
+      "pl": "niezdrowe jedzenie",
+      "przyklad": "Cut down on junk food.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v91",
+      "en": "allergic (to) / allergy",
+      "pl": "uczulony (na) / alergia",
+      "przyklad": "He's allergic to peanuts.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v92",
+      "en": "gluten-free / lactose-free",
+      "pl": "bezglutenowy / bez laktozy",
+      "przyklad": "Do you have gluten-free bread?",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v93",
+      "en": "lose / put on weight",
+      "pl": "schudnąć / przytyć",
+      "przyklad": "I've put on weight over Christmas.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v94",
+      "en": "overweight / obese",
+      "pl": "z nadwagą / otyły",
+      "przyklad": "Obesity is a growing problem.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v95",
+      "en": "eating disorder",
+      "pl": "zaburzenie odżywiania",
+      "przyklad": "Anorexia is an eating disorder.",
+      "poziom": "PR",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v96",
+      "en": "skip a meal",
+      "pl": "opuścić posiłek",
+      "przyklad": "Don't skip breakfast.",
+      "poziom": "PP",
+      "grupa": "dieta"
+    },
+    {
+      "id": "ang-06-v97",
+      "en": "greengrocer's / butcher's / baker's",
+      "pl": "warzywniak / mięsny / piekarnia",
+      "przyklad": "I bought apples at the greengrocer's.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v98",
+      "en": "checkout / queue",
+      "pl": "kasa / kolejka",
+      "przyklad": "There was a long queue at the checkout.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v99",
+      "en": "best-before date / expiry date",
+      "pl": "data minimalnej trwałości / data ważności",
+      "przyklad": "Check the expiry date.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v100",
+      "en": "on special offer",
+      "pl": "w promocji",
+      "przyklad": "Cheese is on special offer this week.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v101",
+      "en": "food waste",
+      "pl": "marnowanie jedzenia",
+      "przyklad": "Food waste is a big problem.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v102",
+      "en": "shopping list",
+      "pl": "lista zakupów",
+      "przyklad": "Don't forget the shopping list.",
+      "poziom": "PP",
+      "grupa": "zakupy"
+    },
+    {
+      "id": "ang-06-v103",
+      "en": "crisps (BrE) / chips (AmE)",
+      "pl": "chipsy",
+      "przyklad": "A packet of crisps.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v104",
+      "en": "chips (BrE) / French fries (AmE)",
+      "pl": "frytki",
+      "przyklad": "Fish and chips is a British classic.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v105",
+      "en": "porridge",
+      "pl": "owsianka",
+      "przyklad": "Porridge with fruit for breakfast.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v106",
+      "en": "pancakes",
+      "pl": "naleśniki, placki",
+      "przyklad": "We made pancakes on Sunday.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v107",
+      "en": "scrambled / boiled / fried eggs",
+      "pl": "jajecznica / jajka gotowane / sadzone",
+      "przyklad": "Scrambled eggs on toast.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v108",
+      "en": "sauce / dressing",
+      "pl": "sos / sos do sałatki",
+      "przyklad": "Pasta with tomato sauce.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v109",
+      "en": "dumplings",
+      "pl": "pierogi, kluski",
+      "przyklad": "Dumplings are popular in many countries.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v110",
+      "en": "roast chicken",
+      "pl": "pieczony kurczak",
+      "przyklad": "Roast chicken with potatoes.",
+      "poziom": "PP",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v111",
+      "en": "stuffed peppers",
+      "pl": "faszerowana papryka",
+      "przyklad": "Mum makes stuffed peppers.",
+      "poziom": "PR",
+      "grupa": "potrawy"
+    },
+    {
+      "id": "ang-06-v112",
+      "en": "cut down on",
+      "pl": "ograniczyć",
+      "przyklad": "I'm trying to cut down on sugar.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v113",
+      "en": "eat out",
+      "pl": "jeść na mieście",
+      "przyklad": "We rarely eat out.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v114",
+      "en": "run out of",
+      "pl": "skończyć się (zapas)",
+      "przyklad": "We've run out of milk.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v115",
+      "en": "go off",
+      "pl": "zepsuć się (o jedzeniu)",
+      "przyklad": "The meat has gone off.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v116",
+      "en": "warm up / heat up",
+      "pl": "podgrzać",
+      "przyklad": "Warm up the soup in the microwave.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v117",
+      "en": "have a sweet tooth",
+      "pl": "lubić słodycze",
+      "przyklad": "I have a real sweet tooth.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v118",
+      "en": "not my cup of tea",
+      "pl": "nie w moim guście",
+      "przyklad": "Sushi isn't my cup of tea.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v119",
+      "en": "a piece of cake",
+      "pl": "bułka z masłem (łatwizna)",
+      "przyklad": "The test was a piece of cake.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v120",
+      "en": "eat like a horse / a bird",
+      "pl": "jeść jak koń / jak ptaszek",
+      "przyklad": "My brother eats like a horse.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-06-v121",
+      "en": "taste → tasty, tasteless, tasteful",
+      "pl": "rodzina wyrazu: smak",
+      "przyklad": "The food was tasteless.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v122",
+      "en": "health → healthy, unhealthy, healthily",
+      "pl": "rodzina wyrazu: zdrowie",
+      "przyklad": "Try to eat healthily.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v123",
+      "en": "nutrition → nutritious, nutritional",
+      "pl": "rodzina wyrazu: odżywianie",
+      "przyklad": "Nutritional value.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v124",
+      "en": "prepare → preparation",
+      "pl": "rodzina wyrazu: przygotować",
+      "przyklad": "Preparation time: 20 minutes.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v125",
+      "en": "vegetable → vegetarian, vegetarianism",
+      "pl": "rodzina wyrazu: warzywo",
+      "przyklad": "Vegetarianism is popular.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v126",
+      "en": "weigh → weight, overweight, underweight",
+      "pl": "rodzina wyrazu: ważyć",
+      "przyklad": "He's slightly underweight.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-06-v127",
+      "en": "appetite → appetising",
+      "pl": "rodzina wyrazu: apetyt",
+      "przyklad": "It looks really appetising.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}
