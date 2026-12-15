@@ -20,6 +20,7 @@ baza-wiedzy/
   matematyka/moduly/        jeden plik .md na moduł (lekcję)
   polski/epoki/             jeden plik .md na epokę
   polski/lektury/           jeden plik .md na lekturę
+  polski/warsztat/          moduły działu „Warsztat maturalny” (pol-00-NN)
   polski/motywy.json        rejestr motywów i powiązań między lekturami
   polski/pojecia.json       fiszki z pojęciami (vanitas, katharsis...), zakładka Polski → Pojęcia
   kurs.json                 cała baza w jednym pliku dla aplikacji (budowany: node narzedzia/zbuduj.mjs)
@@ -89,6 +90,9 @@ Wzór jest zapisany zwykłymi znakami (x², x₁, √Δ, ≤, −), więc da si�
 - **Ułamek** to ukośnik ze spacjami: `A / B`. Licznik i mianownik to jedna „cegiełka” (`2a`, `−b`, `x₁`) albo grupa w nawiasie, który znika pod kreską: `(−b − √Δ) / (2a)` daje ułamek z −b − √Δ nad kreską i 2a pod nią.
 - Gdy licznik ma spację (np. `sin α`), bierzemy go w nawias: `(sin α) / (cos α)`.
 - Ukośnik bez spacji zostaje ukośnikiem (`km/h`).
+- Pierwiastki wyższych stopni: `∛8`, `∜16`, `ⁿ√a`. Potęga o wykładniku złożonym: `a^(m / n)`. Logarytm: `log₂ 8`, `logₐ b`.
+- Wartość bezwzględna w **tabeli** Markdown: kreski w kodzie trzeba poprzedzić ukośnikiem, `\|a\|`, bo inaczej dzielą komórki. `wzory.mjs` traktuje `\|` jak `|`.
+- Znak procentu `%` jest zamieniany na `\%`.
 - Test: `node narzedzia/wzory.mjs` (przykłady wzorcowe). Sprawdzenie modułu: każdy wzór przechodzi przez KaTeX bez błędu.
 
 ## Zasady redakcyjne

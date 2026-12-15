@@ -8,6 +8,8 @@ wersja: 0.3
 
 ## Decyzje Kamila (14.12.2026)
 
+- Informator CKE na obecne lata jest taki sam jak na 2024 r. (Kamil, 14.12). Kurs opiera się na informatorach od 2024/2025 i na liście pytań jawnych z komunikatu CKE (2025); nie czekamy na nowe pliki CKE. Zgodność z 2024 r. pochodzi od Kamila, nie z mojej weryfikacji.
+
 - Format Markdown + YAML zostaje.
 - Polski: układ epokami + dział „Warsztat maturalny” + lektury dodatkowe przy każdej epoce.
 - Angielski: wybór układu zostawiony mnie. Wybrałem moduły łączące obszar słownictwa z jednym zagadnieniem gramatycznym oraz osobną ścieżkę typów zadań egzaminacyjnych. Powód: na maturze gramatyka i słownictwo występują razem w tych samych zadaniach, a jeden moduł na sesję jest prostszy do zaplanowania.
@@ -40,7 +42,7 @@ wersja: 0.3
 
 ## Nadal do potwierdzenia
 
-- Komunikat CKE z listą zadań jawnych **na lata 2026–2028** (ten na 2025 r. już mam) i informator z angielskiego (cke.gov.pl jest u mnie zablokowany; Kamil może je pobrać i wgrać albo dodać cke.gov.pl do dozwolonych hostów).
+- ~~Komunikat na 2026–2028 i informator z angielskiego~~: zamknięte decyzją Kamila (informator bez zmian od 2024). Angielski: struktura egzaminu i kryteria wypowiedzi pisemnej z przykładowych zadań i zasad oceniania CKE (formuła 2023).
 - Mediana w wymaganiach z matematyki (w informatorze wymaganie XII.2 jest skrócone).
 - Tematy wypracowań z maja 2026 (z relacji prasowych w dniu egzaminu).
 - Mity w części I *Mitologii* (Arachne, Alkestis, Filemon i Baucis) i cytaty z lektur – z wydaniem szkolnym.

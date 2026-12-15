@@ -1,10 +1,11 @@
 {
-  "wersja": "0.3",
+  "wersja": "0.4",
   "data": "2026-12-14",
   "cel": "matura 2027, formuła 2023",
   "sciezka_opis": "Każdy przedmiot ma jedną kolejność nauki (pole sciezka). Ekran główny pokazuje pierwszy nieukończony element ścieżki każdego przedmiotu. Powtórki i fiszki działają osobno i obejmują tylko to, co uczeń już przerobił.",
   "legenda_status": {
     "wzorcowy": "gotowy wzór do akceptacji",
+    "gotowy": "pełna treść gotowa do aplikacji",
     "planowany": "jest w spisie, treść do napisania"
   },
   "przedmioty": [
@@ -21,29 +22,34 @@
             {
               "id": "mat-01-01",
               "tytul": "Zbiory liczbowe i przedziały",
-              "status": "planowany",
-              "wizualizacja": "Oś liczbowa: przeciągane końce przedziału, suma i część wspólna dwóch przedziałów zmieniają się na żywo"
+              "status": "gotowy",
+              "wizualizacja": "Oś liczbowa: przeciągane końce przedziału, suma i część wspólna dwóch przedziałów zmieniają się na żywo",
+              "plik": "matematyka/moduly/mat-01-01-zbiory-i-przedzialy.md"
             },
             {
               "id": "mat-01-02",
               "tytul": "Podzielność i reszty z dzielenia, proste dowody (I.2)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-01-02-podzielnosc-i-reszty.md"
             },
             {
               "id": "mat-01-03",
               "tytul": "Potęgi i pierwiastki, także stopnia nieparzystego z liczb ujemnych (I.3–I.5)",
-              "status": "planowany",
-              "wizualizacja": "Wykres y = aˣ dla kilku podstaw: monotoniczność potęgowania dla a > 1 i 0 < a < 1"
+              "status": "gotowy",
+              "wizualizacja": "Wykres y = aˣ dla kilku podstaw: monotoniczność potęgowania dla a > 1 i 0 < a < 1",
+              "plik": "matematyka/moduly/mat-01-03-potegi-i-pierwiastki.md"
             },
             {
               "id": "mat-01-04",
               "tytul": "Logarytmy: związek z potęgą, logarytm iloczynu, ilorazu i potęgi (I.9)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-01-04-logarytmy.md"
             },
             {
               "id": "mat-01-05",
               "tytul": "Procenty, procent składany, lokaty i kredyty (I.8)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-01-05-procenty.md"
             },
             {
               "id": "mat-01-06",
@@ -469,27 +475,32 @@
             {
               "id": "pol-00-01",
               "tytul": "Jak wygląda matura z polskiego 2027 i jak ją punktują",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-01-jak-wyglada-matura.md"
             },
             {
               "id": "pol-00-02",
               "tytul": "Rodzaje i gatunki literackie",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-02-rodzaje-i-gatunki.md"
             },
             {
               "id": "pol-00-03",
               "tytul": "Środki stylistyczne z przykładami",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-03-srodki-stylistyczne.md"
             },
             {
               "id": "pol-00-04",
               "tytul": "Wypracowanie: teza, argument, przykład, kontekst, kompozycja",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-04-wypracowanie.md"
             },
             {
               "id": "pol-00-05",
               "tytul": "Konteksty: jakie są i jak je wpleść",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-05-konteksty.md"
             },
             {
               "id": "pol-00-06",
@@ -520,8 +531,9 @@
             {
               "id": "pol-00-11",
               "tytul": "Oś czasu epok",
-              "status": "planowany",
-              "wizualizacja": "Oś czasu epok z lekturami, wydarzeniami historycznymi i nakładaniem się epok; kliknięcie otwiera epokę"
+              "status": "gotowy",
+              "wizualizacja": "Oś czasu epok z lekturami, wydarzeniami historycznymi i nakładaniem się epok; kliknięcie otwiera epokę",
+              "plik": "polski/warsztat/pol-00-11-os-czasu-epok.md"
             },
             {
               "id": "pol-00-12",
@@ -537,7 +549,9 @@
             {
               "id": "lek-biblia",
               "tytul": "Biblia",
-              "fragmenty": "Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana"
+              "fragmenty": "Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana",
+              "plik": "polski/lektury/lek-biblia.md",
+              "status": "gotowy"
             }
           ]
         },
@@ -955,12 +969,16 @@
             {
               "id": "ang-01",
               "tytul": "Człowiek + czasy teraźniejsze (Present Simple, Continuous, stative verbs)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-01-czlowiek-czasy-terazniejsze.md",
+              "slownictwo": "angielski/moduly/ang-01-slownictwo.json"
             },
             {
               "id": "ang-02",
               "tytul": "Miejsce zamieszkania + czasy przeszłe (Past Simple, Continuous, used to, would)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-02-miejsce-czasy-przeszle.md",
+              "slownictwo": "angielski/moduly/ang-02-slownictwo.json"
             },
             {
               "id": "ang-03",
@@ -1033,7 +1051,8 @@
             {
               "id": "ang-B1",
               "tytul": "Rozumienie ze słuchu: typy zadań i strategie",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B1-sluchanie.md"
             },
             {
               "id": "ang-B2",
@@ -1053,7 +1072,8 @@
             {
               "id": "ang-B5",
               "tytul": "E-mail / wpis na blogu lub forum (PP, 100–150 słów)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B5-email-wpis.md"
             },
             {
               "id": "ang-B6",
