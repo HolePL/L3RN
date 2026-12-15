@@ -88,7 +88,7 @@ function sqrt(s) {
 }
 
 export function toLatex(src) {
-  let s = src.trim().replace(/\\\|/g, '|').replace(/ⁿ√/g, '⋔').replace(/ \\ /g, ' ∖ ').replace(/ {2,}/g, ' ⁂ ');
+  let s = src.trim().replace(/\\\|/g, '|').replace(/ⁿ√/g, '⋔').replace(/ \\ /g, ' ∖ ').replace(/ {2,}/g, ' ⁂ ').replace(/\{/g, '⦃').replace(/\}/g, '⦄');
   s = fractions(s);
   s = sqrt(s);
   let out = '';
@@ -105,6 +105,8 @@ export function toLatex(src) {
       out += s[k + 1] === '{' ? ROOT[c] : (c === '√' ? '\\surd ' : ROOT[c] + '{\\phantom{x}}'); // sam znak pierwiastka, np. w tabeli
     }
     else if (c === '^' && s[k + 1] === '(') { const j = matchParen(s, k + 1, 1); if (j > 0) s = s.slice(0, k + 1) + '{' + s.slice(k + 2, j) + '}' + s.slice(j + 1); out += '^'; }
+    else if (c === '⦃') out += '\\{';
+    else if (c === '⦄') out += '\\}';
     else if (c === '∕') out += '/';
     else if (c === '⁂') out += '\\quad ';
     else if (c in SYM) out += SYM[c];
@@ -127,6 +129,7 @@ export function toLatex(src) {
 if (typeof process !== "undefined" && import.meta.url === `file://${process.argv[1]}`) {
   const cases = [
     ['p = −b / (2a)', 'p = \\frac{-b}{2a}'],
+    ['x ∈ ℝ \\ {−3, 3}', 'x \\in \\mathbb{R} \\setminus \\{-3, 3\\}'],
     ['q = −Δ / (4a)', 'q = \\frac{-\\Delta }{4a}'],
     ['x₁ = (−b − √Δ) / (2a)', 'x_{1} = \\frac{-b - \\sqrt{\\Delta }}{2a}'],
     ['x₁ + x₂ = −b / a', 'x_{1} + x_{2} = \\frac{-b}{a}'],

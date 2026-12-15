@@ -1,0 +1,1023 @@
+{
+  "id": "ang-03-slownictwo",
+  "modul": "ang-03",
+  "obszar": "edukacja",
+  "hasla": [
+    {
+      "id": "ang-03-v01",
+      "en": "primary school",
+      "pl": "szkoła podstawowa",
+      "przyklad": "I went to primary school in my village.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v02",
+      "en": "secondary school / high school",
+      "pl": "szkoła średnia",
+      "przyklad": "She's in her last year of secondary school.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v03",
+      "en": "state school / private school",
+      "pl": "szkoła publiczna / prywatna",
+      "przyklad": "Most children go to state schools.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v04",
+      "en": "boarding school",
+      "pl": "szkoła z internatem",
+      "przyklad": "He was sent to a boarding school at 13.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v05",
+      "en": "vocational school",
+      "pl": "szkoła zawodowa",
+      "przyklad": "Vocational schools teach practical skills.",
+      "poziom": "PR",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v06",
+      "en": "university / college",
+      "pl": "uniwersytet / szkoła wyższa, college",
+      "przyklad": "I want to go to university in Wrocław.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v07",
+      "en": "kindergarten / nursery school",
+      "pl": "przedszkole",
+      "przyklad": "My little brother goes to nursery school.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v08",
+      "en": "term / semester",
+      "pl": "semestr (trymestr) / semestr",
+      "przyklad": "The summer term ends in June.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v09",
+      "en": "school year / academic year",
+      "pl": "rok szkolny / akademicki",
+      "przyklad": "The school year starts in September.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v10",
+      "en": "timetable",
+      "pl": "plan lekcji",
+      "przyklad": "We've got maths twice on Monday's timetable.",
+      "poziom": "PP",
+      "grupa": "szkoly"
+    },
+    {
+      "id": "ang-03-v11",
+      "en": "pupil / student",
+      "pl": "uczeń / uczeń, student",
+      "przyklad": "There are 30 students in my class.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v12",
+      "en": "classmate",
+      "pl": "kolega z klasy",
+      "przyklad": "My classmates helped me catch up.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v13",
+      "en": "head teacher (BrE) / principal (AmE)",
+      "pl": "dyrektor szkoły",
+      "przyklad": "The head teacher gave a speech.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v14",
+      "en": "tutor",
+      "pl": "korepetytor; opiekun",
+      "przyklad": "I have a maths tutor twice a week.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v15",
+      "en": "lecturer / professor",
+      "pl": "wykładowca / profesor",
+      "przyklad": "The lecturer explained the theory.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v16",
+      "en": "graduate",
+      "pl": "absolwent",
+      "przyklad": "She's a graduate of Warsaw University.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v17",
+      "en": "freshman / fresher",
+      "pl": "student pierwszego roku",
+      "przyklad": "Freshers often feel lost at first.",
+      "poziom": "PR",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v18",
+      "en": "subject",
+      "pl": "przedmiot",
+      "przyklad": "What's your favourite subject?",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v19",
+      "en": "compulsory / optional subject",
+      "pl": "przedmiot obowiązkowy / do wyboru",
+      "przyklad": "Maths is compulsory in the matura.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v20",
+      "en": "PE (physical education)",
+      "pl": "WF",
+      "przyklad": "We have PE on Tuesdays.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v21",
+      "en": "IT / computer science",
+      "pl": "informatyka",
+      "przyklad": "I'm good at IT.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v22",
+      "en": "biology / chemistry / physics",
+      "pl": "biologia / chemia / fizyka",
+      "przyklad": "Physics is my weakest subject.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v23",
+      "en": "history / geography",
+      "pl": "historia / geografia",
+      "przyklad": "We're learning about the Middle Ages in history.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v24",
+      "en": "extracurricular activities",
+      "pl": "zajęcia pozalekcyjne",
+      "przyklad": "The school offers many extracurricular activities.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v25",
+      "en": "school trip",
+      "pl": "wycieczka szkolna",
+      "przyklad": "Our school trip to Kraków was great.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v26",
+      "en": "break / lunch break",
+      "pl": "przerwa / przerwa obiadowa",
+      "przyklad": "We play football during the break.",
+      "poziom": "PP",
+      "grupa": "przedmioty"
+    },
+    {
+      "id": "ang-03-v27",
+      "en": "learn / study",
+      "pl": "uczyć się (czegoś; nabywać) / uczyć się (pilnie), studiować",
+      "przyklad": "I'm studying for my exams.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v28",
+      "en": "revise (BrE) / review (AmE)",
+      "pl": "powtarzać materiał",
+      "przyklad": "I need to revise for the test.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v29",
+      "en": "learn by heart",
+      "pl": "uczyć się na pamięć",
+      "przyklad": "We had to learn the poem by heart.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v30",
+      "en": "homework (uncountable)",
+      "pl": "praca domowa",
+      "przyklad": "I've got a lot of homework today.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v31",
+      "en": "assignment / project",
+      "pl": "zadanie, praca zaliczeniowa / projekt",
+      "przyklad": "The assignment is due on Friday.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v32",
+      "en": "essay",
+      "pl": "wypracowanie, esej",
+      "przyklad": "Write an essay of 250 words.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v33",
+      "en": "mark (BrE) / grade (AmE)",
+      "pl": "ocena",
+      "przyklad": "I got a good mark in English.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v34",
+      "en": "report (BrE) / report card (AmE)",
+      "pl": "świadectwo",
+      "przyklad": "My report was better this year.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v35",
+      "en": "make progress",
+      "pl": "robić postępy",
+      "przyklad": "You've made a lot of progress.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v36",
+      "en": "make a mistake",
+      "pl": "zrobić błąd",
+      "przyklad": "Everyone makes mistakes.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v37",
+      "en": "pay attention",
+      "pl": "uważać, zwracać uwagę",
+      "przyklad": "Pay attention to the instructions.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v38",
+      "en": "take notes",
+      "pl": "robić notatki",
+      "przyklad": "I always take notes in class.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v39",
+      "en": "knowledge (uncountable)",
+      "pl": "wiedza",
+      "przyklad": "He has a good knowledge of history.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v40",
+      "en": "skill",
+      "pl": "umiejętność",
+      "przyklad": "Writing is an important skill.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v41",
+      "en": "look something up",
+      "pl": "sprawdzić (w słowniku, internecie)",
+      "przyklad": "Look the word up in a dictionary.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v42",
+      "en": "catch up (with)",
+      "pl": "nadrobić zaległości",
+      "przyklad": "I was ill, so I need to catch up.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v43",
+      "en": "fall behind",
+      "pl": "zostać w tyle",
+      "przyklad": "If you skip classes, you'll fall behind.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v44",
+      "en": "hand in",
+      "pl": "oddać (pracę)",
+      "przyklad": "Hand in your essays by Monday.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v45",
+      "en": "work out",
+      "pl": "wymyślić, rozwiązać",
+      "przyklad": "I can't work out this problem.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v46",
+      "en": "swot (BrE, inf.)",
+      "pl": "kujon; wkuwać",
+      "przyklad": "He's swotting for his exams.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v47",
+      "en": "take / sit an exam",
+      "pl": "zdawać egzamin (przystąpić)",
+      "przyklad": "I'm taking my matura in May.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v48",
+      "en": "pass / fail an exam",
+      "pl": "zdać / oblać egzamin",
+      "przyklad": "She passed all her exams.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v49",
+      "en": "retake / resit",
+      "pl": "poprawiać (egzamin)",
+      "przyklad": "He has to retake the maths exam.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v50",
+      "en": "cheat / copy",
+      "pl": "ściągać / odpisywać",
+      "przyklad": "Students who cheat will be disqualified.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v51",
+      "en": "results",
+      "pl": "wyniki",
+      "przyklad": "The results will be published in July.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v52",
+      "en": "certificate / diploma / degree",
+      "pl": "świadectwo, certyfikat / dyplom / stopień naukowy",
+      "przyklad": "She has a degree in economics.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v53",
+      "en": "oral / written exam",
+      "pl": "egzamin ustny / pisemny",
+      "przyklad": "The oral exam lasts 15 minutes.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v54",
+      "en": "mock exam",
+      "pl": "egzamin próbny",
+      "przyklad": "We had a mock exam in December.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v55",
+      "en": "do well / badly",
+      "pl": "dobrze / źle wypaść",
+      "przyklad": "I did well in the test.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v56",
+      "en": "get a scholarship",
+      "pl": "dostać stypendium",
+      "przyklad": "She got a scholarship to study in Oxford.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v57",
+      "en": "apply to university",
+      "pl": "złożyć papiery na studia",
+      "przyklad": "I'm applying to three universities.",
+      "poziom": "PP",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v58",
+      "en": "entrance exam",
+      "pl": "egzamin wstępny",
+      "przyklad": "There's an entrance exam for the art school.",
+      "poziom": "PR",
+      "grupa": "egzaminy"
+    },
+    {
+      "id": "ang-03-v59",
+      "en": "graduate (from)",
+      "pl": "ukończyć (szkołę, studia)",
+      "przyklad": "He graduated from university in 2020.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v60",
+      "en": "tuition fees",
+      "pl": "czesne",
+      "przyklad": "Tuition fees in the UK are high.",
+      "poziom": "PR",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v61",
+      "en": "lecture / seminar",
+      "pl": "wykład / seminarium, ćwiczenia",
+      "przyklad": "I've got a lecture at 9.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v62",
+      "en": "course / degree course",
+      "pl": "kurs / kierunek studiów",
+      "przyklad": "What course are you doing?",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v63",
+      "en": "gap year",
+      "pl": "rok przerwy (między szkołą a studiami)",
+      "przyklad": "I'm taking a gap year to travel.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v64",
+      "en": "student loan",
+      "pl": "kredyt studencki",
+      "przyklad": "Many students take out loans.",
+      "poziom": "PR",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v65",
+      "en": "distance learning / online course",
+      "pl": "nauka zdalna / kurs online",
+      "przyklad": "Distance learning became popular.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v66",
+      "en": "exchange programme",
+      "pl": "wymiana (uczniowska, studencka)",
+      "przyklad": "I spent a term in Spain on an exchange programme.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v67",
+      "en": "skip / miss classes",
+      "pl": "opuszczać lekcje",
+      "przyklad": "He often skips PE.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v68",
+      "en": "play truant (BrE)",
+      "pl": "wagarować",
+      "przyklad": "They were caught playing truant.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v69",
+      "en": "bully / bullying",
+      "pl": "dręczyciel / znęcanie się, przemoc szkolna",
+      "przyklad": "The school has a strict anti-bullying policy.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v70",
+      "en": "detention",
+      "pl": "kara pozostania po lekcjach",
+      "przyklad": "He got detention for being rude.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v71",
+      "en": "be expelled",
+      "pl": "zostać wyrzuconym ze szkoły",
+      "przyklad": "She was expelled for cheating.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v72",
+      "en": "discipline / strict",
+      "pl": "dyscyplina / surowy",
+      "przyklad": "Our teacher is strict but fair.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v73",
+      "en": "pressure / stress",
+      "pl": "presja / stres",
+      "przyklad": "There's a lot of pressure to get good marks.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v74",
+      "en": "uniform",
+      "pl": "mundurek",
+      "przyklad": "Pupils in the UK usually wear uniforms.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v75",
+      "en": "textbook / coursebook",
+      "pl": "podręcznik",
+      "przyklad": "Open your textbooks at page 20.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v76",
+      "en": "exercise book / notebook",
+      "pl": "zeszyt / notes",
+      "przyklad": "Write it in your exercise book.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v77",
+      "en": "pencil case / ruler / rubber (BrE) / eraser (AmE)",
+      "pl": "piórnik / linijka / gumka",
+      "przyklad": "Can I borrow your rubber?",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v78",
+      "en": "calculator",
+      "pl": "kalkulator",
+      "przyklad": "You can use a calculator in the maths exam.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v79",
+      "en": "interactive whiteboard",
+      "pl": "tablica interaktywna",
+      "przyklad": "The teacher wrote it on the interactive whiteboard.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v80",
+      "en": "locker",
+      "pl": "szafka szkolna",
+      "przyklad": "I keep my books in my locker.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v81",
+      "en": "canteen",
+      "pl": "stołówka",
+      "przyklad": "We have lunch in the canteen.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v82",
+      "en": "gym / sports hall",
+      "pl": "sala gimnastyczna",
+      "przyklad": "PE lessons are in the gym.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v83",
+      "en": "library",
+      "pl": "biblioteka",
+      "przyklad": "I borrowed this book from the school library.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v84",
+      "en": "do / take a course",
+      "pl": "chodzić na kurs, robić kurs",
+      "przyklad": "I'm doing a course in photography.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v85",
+      "en": "attend classes / school",
+      "pl": "uczęszczać na zajęcia / do szkoły",
+      "przyklad": "You must attend at least 80% of classes.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v86",
+      "en": "give a presentation",
+      "pl": "wygłosić prezentację",
+      "przyklad": "I have to give a presentation in biology.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v87",
+      "en": "get / have good results",
+      "pl": "mieć dobre wyniki",
+      "przyklad": "Our school gets good results.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v88",
+      "en": "set homework",
+      "pl": "zadać pracę domową",
+      "przyklad": "Our teacher sets a lot of homework.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v89",
+      "en": "raise your hand",
+      "pl": "podnieść rękę",
+      "przyklad": "Raise your hand if you know the answer.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v90",
+      "en": "teacher's pet",
+      "pl": "pupilek nauczyciela",
+      "przyklad": "Nobody likes the teacher's pet.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v91",
+      "en": "learn the hard way",
+      "pl": "nauczyć się na własnych błędach",
+      "przyklad": "I learnt the hard way that cramming doesn't work.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v92",
+      "en": "pass with flying colours",
+      "pl": "zdać śpiewająco",
+      "przyklad": "She passed her driving test with flying colours.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v93",
+      "en": "cram (for an exam)",
+      "pl": "wkuwać w ostatniej chwili",
+      "przyklad": "I crammed all night before the test.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v94",
+      "en": "rack your brains",
+      "pl": "łamać sobie głowę",
+      "przyklad": "I racked my brains, but I couldn't remember.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v95",
+      "en": "challenging / demanding",
+      "pl": "wymagający",
+      "przyklad": "The course is challenging but interesting.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v96",
+      "en": "well-organised / disorganised",
+      "pl": "dobrze zorganizowany / chaotyczny",
+      "przyklad": "Our lessons are well-organised.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v97",
+      "en": "supportive",
+      "pl": "wspierający",
+      "przyklad": "My form teacher is very supportive.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v98",
+      "en": "fair / unfair",
+      "pl": "sprawiedliwy / niesprawiedliwy",
+      "przyklad": "The test was unfair.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v99",
+      "en": "hard-working / lazy",
+      "pl": "pracowity / leniwy",
+      "przyklad": "Hard-working students usually do well.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v100",
+      "en": "gifted / talented",
+      "pl": "uzdolniony / utalentowany",
+      "przyklad": "There's a special class for gifted students.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v101",
+      "en": "well-educated",
+      "pl": "wykształcony",
+      "przyklad": "Her parents are well-educated.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v102",
+      "en": "useful / useless",
+      "pl": "przydatny / bezużyteczny",
+      "przyklad": "Some subjects seem useless, but they're not.",
+      "poziom": "PP",
+      "grupa": "opis"
+    },
+    {
+      "id": "ang-03-v103",
+      "en": "form teacher (BrE) / homeroom teacher (AmE)",
+      "pl": "wychowawca",
+      "przyklad": "Our form teacher organised the trip.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v104",
+      "en": "headmaster / headmistress",
+      "pl": "dyrektor / dyrektorka",
+      "przyklad": "The headmistress welcomed the new pupils.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v105",
+      "en": "tutoring / private lessons",
+      "pl": "korepetycje",
+      "przyklad": "Many students have private lessons before the matura.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v106",
+      "en": "memorise",
+      "pl": "zapamiętać, nauczyć się na pamięć",
+      "przyklad": "I memorised all the formulas.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v107",
+      "en": "concentrate on",
+      "pl": "skupić się na",
+      "przyklad": "I can't concentrate on my homework.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v108",
+      "en": "get the hang of",
+      "pl": "załapać, nauczyć się (czegoś)",
+      "przyklad": "I'm getting the hang of logarithms.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-03-v109",
+      "en": "brush up (on)",
+      "pl": "odświeżyć (wiedzę)",
+      "przyklad": "I need to brush up on my French.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-03-v110",
+      "en": "drop out (of)",
+      "pl": "rzucić szkołę, studia",
+      "przyklad": "He dropped out of university.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-03-v111",
+      "en": "enrol (on / in)",
+      "pl": "zapisać się (na kurs)",
+      "przyklad": "I've enrolled on an English course.",
+      "poziom": "PR",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v112",
+      "en": "major in (AmE)",
+      "pl": "specjalizować się (na studiach)",
+      "przyklad": "She's majoring in psychology.",
+      "poziom": "PR",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v113",
+      "en": "dormitory / hall of residence",
+      "pl": "akademik",
+      "przyklad": "First-year students live in halls of residence.",
+      "poziom": "PP",
+      "grupa": "studia"
+    },
+    {
+      "id": "ang-03-v114",
+      "en": "canteen food",
+      "pl": "jedzenie w stołówce",
+      "przyklad": "The canteen food has improved.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v115",
+      "en": "staff room",
+      "pl": "pokój nauczycielski",
+      "przyklad": "Students can't go into the staff room.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v116",
+      "en": "laboratory (lab)",
+      "pl": "laboratorium, pracownia",
+      "przyklad": "We did an experiment in the chemistry lab.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v117",
+      "en": "whiteboard marker / chalk",
+      "pl": "marker / kreda",
+      "przyklad": "The teacher ran out of chalk.",
+      "poziom": "PP",
+      "grupa": "przybory"
+    },
+    {
+      "id": "ang-03-v118",
+      "en": "school leaver",
+      "pl": "absolwent szkoły średniej",
+      "przyklad": "Many school leavers go straight to work.",
+      "poziom": "PR",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-03-v119",
+      "en": "educate → education, educational, educated",
+      "pl": "rodzina wyrazu: kształcić",
+      "przyklad": "It's an educational programme.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v120",
+      "en": "know → knowledge, knowledgeable",
+      "pl": "rodzina wyrazu: wiedzieć",
+      "przyklad": "He's very knowledgeable about history.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v121",
+      "en": "attend → attendance",
+      "pl": "rodzina wyrazu: uczęszczać",
+      "przyklad": "Attendance is checked every lesson.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v122",
+      "en": "explain → explanation",
+      "pl": "rodzina wyrazu: wyjaśniać",
+      "przyklad": "Thanks for the clear explanation.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v123",
+      "en": "fail → failure",
+      "pl": "rodzina wyrazu: nie zdać, ponieść porażkę",
+      "przyklad": "Failure is part of learning.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v124",
+      "en": "science → scientist, scientific",
+      "pl": "rodzina wyrazu: nauka (ścisła)",
+      "przyklad": "Scientific research takes time.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v125",
+      "en": "able → ability, unable, disability",
+      "pl": "rodzina wyrazu: zdolny",
+      "przyklad": "She has the ability to learn fast.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v126",
+      "en": "success → successful, unsuccessful, succeed",
+      "pl": "rodzina wyrazu: sukces",
+      "przyklad": "He succeeded in passing the exam.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-03-v127",
+      "en": "qualify → qualification",
+      "pl": "rodzina wyrazu: kwalifikować się",
+      "przyklad": "You need the right qualifications.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}

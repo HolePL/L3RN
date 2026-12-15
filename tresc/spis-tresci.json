@@ -54,8 +54,9 @@
             {
               "id": "mat-01-06",
               "tytul": "Wartość bezwzględna i odległość na osi",
-              "status": "planowany",
-              "wizualizacja": "Odległość |x − a| jako odcinek na osi; zbiór rozwiązań |x − a| < r podświetla się przy zmianie a i r"
+              "status": "gotowy",
+              "wizualizacja": "Odległość |x − a| jako odcinek na osi; zbiór rozwiązań |x − a| < r podświetla się przy zmianie a i r",
+              "plik": "matematyka/moduly/mat-01-06-wartosc-bezwzgledna.md"
             }
           ]
         },
@@ -66,23 +67,27 @@
             {
               "id": "mat-02-01",
               "tytul": "Wzory skróconego mnożenia: (a + b)², (a − b)², a² − b² (II.1)",
-              "status": "planowany",
-              "wizualizacja": "Kwadrat (a + b)² rozcięty na cztery prostokąty: pokazuje, skąd bierze się 2ab"
+              "status": "gotowy",
+              "wizualizacja": "Kwadrat (a + b)² rozcięty na cztery prostokąty: pokazuje, skąd bierze się 2ab",
+              "plik": "matematyka/moduly/mat-02-01-wzory-skroconego-mnozenia.md"
             },
             {
               "id": "mat-02-02",
               "tytul": "Działania na wielomianach, wyłączanie przed nawias (II.2–II.3)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-02-02-wielomiany-dzialania.md"
             },
             {
               "id": "mat-02-03",
               "tytul": "Mnożenie i dzielenie wyrażeń wymiernych (II.4)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-02-03-wyrazenia-wymierne.md"
             },
             {
               "id": "mat-02-04",
               "tytul": "Przekształcanie wzorów",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-02-04-przeksztalcanie-wzorow.md"
             }
           ]
         },
@@ -93,7 +98,8 @@
             {
               "id": "mat-03-01",
               "tytul": "Równania i nierówności liniowe, także sprzeczne i tożsamościowe (III.1–III.3)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-03-01-rownania-nierownosci-liniowe.md"
             },
             {
               "id": "mat-03-02",
@@ -505,12 +511,14 @@
             {
               "id": "pol-00-06",
               "tytul": "Język polski w użyciu: czytanie tekstów nieliterackich",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-06-jezyk-w-uzyciu.md"
             },
             {
               "id": "pol-00-07",
               "tytul": "Notatka syntetyzująca (60–90 wyrazów)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-07-notatka-syntetyzujaca.md"
             },
             {
               "id": "pol-00-08",
@@ -526,7 +534,8 @@
             {
               "id": "pol-00-10",
               "tytul": "Matura ustna: jak zbudować 10-minutową wypowiedź",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-10-matura-ustna.md"
             },
             {
               "id": "pol-00-11",
@@ -595,15 +604,21 @@
           "lektury": [
             {
               "id": "lek-lament",
-              "tytul": "Lament świętokrzyski (fragmenty)"
+              "tytul": "Lament świętokrzyski (fragmenty)",
+              "plik": "polski/lektury/lek-lament.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-polikarp",
-              "tytul": "Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)"
+              "tytul": "Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)",
+              "plik": "polski/lektury/lek-polikarp.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-roland",
-              "tytul": "Pieśń o Rolandzie (fragmenty)"
+              "tytul": "Pieśń o Rolandzie (fragmenty)",
+              "plik": "polski/lektury/lek-roland.md",
+              "status": "gotowy"
             }
           ],
           "wiersze_w_tescie": [
@@ -616,7 +631,9 @@
           ],
           "warto_znac": [
             "Dante, Boska komedia (fragmenty Piekła)"
-          ]
+          ],
+          "plik": "polski/epoki/pol-03-sredniowiecze.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-04",
@@ -983,7 +1000,9 @@
             {
               "id": "ang-03",
               "tytul": "Edukacja + Present Perfect Simple i Continuous",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-03-edukacja-present-perfect.md",
+              "slownictwo": "angielski/moduly/ang-03-slownictwo.json"
             },
             {
               "id": "ang-04",
@@ -995,7 +1014,9 @@
             {
               "id": "ang-05",
               "tytul": "Życie prywatne + Past Perfect i narracja",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-05-zycie-prywatne-past-perfect.md",
+              "slownictwo": "angielski/moduly/ang-05-slownictwo.json"
             },
             {
               "id": "ang-06",
@@ -1057,12 +1078,14 @@
             {
               "id": "ang-B2",
               "tytul": "Rozumienie tekstów pisanych: typy zadań i strategie",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B2-czytanie.md"
             },
             {
               "id": "ang-B3",
               "tytul": "Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B3-srodki-jezykowe.md"
             },
             {
               "id": "ang-B4",

@@ -157,7 +157,7 @@ Do każdej odpowiedzi musisz dodać **kontekst** (np. inny utwór, film, wydarze
 
 **Wynik ustnego nie liczy się przy rekrutacji.** Trzeba go tylko zdać. Ale bez zdanego ustnego nie ma matury.
 
-Jak zbudować 10-minutową wypowiedź, uczysz się w [[pol-00-10]].
+**Za co są punkty:** merytoryka obu wypowiedzi 16 (po 8), kompozycja 4, rozmowa 6, język 4. Jak zbudować 10-minutową wypowiedź, uczysz się w [[pol-00-10]].
 :::
 
 :::pulapka
