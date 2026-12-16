@@ -50,3 +50,11 @@ code{font-family:var(--mono);background:var(--card);padding:1px 5px;border-radiu
  .logo{display:none}.nav a{flex-direction:column;gap:0;font-size:.72rem;padding:6px 8px}.ik{font-size:1.2rem}
  .main{padding:16px 16px 100px}
 }
+.opcje{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.opcja{min-width:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--br);background:var(--bg);color:var(--tx);font:700 1rem var(--font);cursor:pointer}
+.opcja.ok{border:2px solid var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--bg))}
+.opcja.bad{border:2px dashed var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--bg))}
+.blk.zadanie.dobrze{border-color:var(--ok)}.blk.zadanie.zle{border:1px dashed var(--bad)}
+input{font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--br);border-radius:8px;padding:8px}
+.fiszka{min-height:200px;cursor:pointer;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.fiszka h2{border:0;margin:0}

@@ -4,7 +4,8 @@ import { Dzis } from './ui/Dzis';
 import { Kurs } from './ui/Kurs';
 import { Modul } from './ui/Modul';
 import { Ustawienia } from './ui/Ustawienia';
-import { Wkrotce } from './ui/Wkrotce';
+import { Powtorki } from './ui/Powtorki';
+import { Postepy } from './ui/Postepy';
 
 const trasa = signal(location.hash.slice(1) || '/dzis');
 addEventListener('hashchange', () => { trasa.value = location.hash.slice(1) || '/dzis'; window.scrollTo(0, 0); });
@@ -20,8 +21,8 @@ export function App() {
   let ekran;
   if (glowna === 'modul') ekran = <Modul id={arg} />;
   else if (glowna === 'kurs') ekran = <Kurs przedmiot={arg} />;
-  else if (glowna === 'powtorki') ekran = <Wkrotce tytul="Powtórki i fiszki" opis="Fiszki z pojęciami z polskiego, słownictwo i powtórki w odstępach (SM-2) dojdą w styczniu." />;
-  else if (glowna === 'postepy') ekran = <Wkrotce tytul="Postępy i kalendarz" opis="Kalendarz z rozplanowanym materiałem i statystyki dojdą w lutym. Ukończone tematy już się zapisują." />;
+  else if (glowna === 'powtorki') ekran = <Powtorki />;
+  else if (glowna === 'postepy') ekran = <Postepy />;
   else if (glowna === 'ustawienia') ekran = <Ustawienia />;
   else ekran = <Dzis />;
   const aktywna = glowna === 'modul' ? '/kurs' : '/' + (glowna || 'dzis');

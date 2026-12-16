@@ -131,7 +131,8 @@
             {
               "id": "mat-04-01",
               "tytul": "Układy równań liniowych: metody rozwiązywania",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-04-01-uklady-rownan-metody.md"
             },
             {
               "id": "mat-04-02",
@@ -642,7 +643,9 @@
             {
               "id": "lek-makbet",
               "tytul": "Makbet",
-              "autor": "William Szekspir"
+              "autor": "William Szekspir",
+              "plik": "polski/lektury/lek-makbet.md",
+              "status": "gotowy"
             }
           ],
           "wiersze_w_tescie": [
@@ -657,7 +660,9 @@
           ],
           "warto_znac": [
             "Jan Kochanowski, Treny (cały cykl) i wybrane fraszki"
-          ]
+          ],
+          "plik": "polski/epoki/pol-04-renesans.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-05",
@@ -1021,7 +1026,9 @@
             {
               "id": "ang-06",
               "tytul": "Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-06-zywienie-przedimki.md",
+              "slownictwo": "angielski/moduly/ang-06-slownictwo.json"
             },
             {
               "id": "ang-07",

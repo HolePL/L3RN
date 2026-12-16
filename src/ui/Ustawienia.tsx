@@ -14,7 +14,7 @@ export function Ustawienia() {
         <label class="wiersz">Czcionka z szeryfami do długiego czytania
           <input type="checkbox" checked={s.literata} onChange={(e) => zmien({ literata: (e.target as HTMLInputElement).checked })} />
         </label>
-        <button class="przycisk cichy" onClick={() => { if (confirm('Usunąć wszystkie postępy?')) zmien({ ukonczone: [] }); }}>Wyzeruj postępy</button>
+        <button class="przycisk cichy" onClick={() => { if (confirm('Usunąć wszystkie postępy?')) zmien({ ukonczone: [], wyniki: {}, fiszki: {} }); }}>Wyzeruj postępy</button>
       </div>
     </>
   );

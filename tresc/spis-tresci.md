@@ -33,7 +33,7 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-03-05` Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1)
 
 ### mat-04 Układy równań
-- `mat-04-01` Układy równań liniowych: metody rozwiązywania
+- `mat-04-01` Układy równań liniowych: metody rozwiązywania ✓
 - `mat-04-02` Interpretacja graficzna układu
   - 🎞 Dwie proste z suwakami współczynników: jeden punkt wspólny, brak (równoległe) lub nieskończenie wiele (pokrywają się)
 - `mat-04-03` Zadania tekstowe prowadzące do układów
@@ -207,8 +207,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Legenda o św. Aleksym (fragmenty); Kwiatki świętego Franciszka z Asyżu (fragmenty); Gall Anonim, Kronika polska (fragmenty)
 - ✚ Warto znać (spoza wymagań): Dante, Boska komedia (fragmenty Piekła)
 
-### pol-04 Renesans
-- `lek-makbet` William Szekspir, _Makbet_
+### pol-04 Renesans ✓
+- `lek-makbet` William Szekspir, _Makbet_ ✓
 - Wiersze z podstawy, które mogą być w teście: Jan Kochanowski, Pieśń IX ks. I; Jan Kochanowski, Pieśń V ks. II; Jan Kochanowski, Treny IX, X, XI
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Jan Kochanowski, Odprawa posłów greckich; William Szekspir, Romeo i Julia; Piotr Skarga, Kazania sejmowe (fragmenty)
 - ✚ Warto znać (spoza wymagań): Jan Kochanowski, Treny (cały cykl) i wybrane fraszki
@@ -345,7 +345,7 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-03` Edukacja + Present Perfect Simple i Continuous ✓
 - `ang-04` Praca + okresy warunkowe 0–III i wishes (PR: okresy mieszane, inwersja) ★
 - `ang-05` Życie prywatne + Past Perfect i narracja ✓
-- `ang-06` Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne
+- `ang-06` Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne ✓
 - `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania
 - `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect)
 - `ang-09` Kultura + strona bierna (passive, have something done)
