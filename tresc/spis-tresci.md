@@ -34,15 +34,15 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 
 ### mat-04 Układy równań
 - `mat-04-01` Układy równań liniowych: metody rozwiązywania ✓
-- `mat-04-02` Interpretacja graficzna układu
+- `mat-04-02` Interpretacja graficzna układu ✓
   - 🎞 Dwie proste z suwakami współczynników: jeden punkt wspólny, brak (równoległe) lub nieskończenie wiele (pokrywają się)
-- `mat-04-03` Zadania tekstowe prowadzące do układów
+- `mat-04-03` Zadania tekstowe prowadzące do układów ✓
 
 ### mat-05 Funkcje
-- `mat-05-01` Pojęcie funkcji, dziedzina, zbiór wartości, odczytywanie z wykresu
-- `mat-05-02` Przesunięcia wykresów: y = f(x − a), y = f(x) + b (V.12)
+- `mat-05-01` Pojęcie funkcji, dziedzina, zbiór wartości, odczytywanie z wykresu ✓
+- `mat-05-02` Przesunięcia wykresów: y = f(x − a), y = f(x) + b (V.12) ✓
   - 🎞 Wykres dowolnej funkcji z suwakami wektora przesunięcia; pod spodem zmienia się wzór
-- `mat-05-03` Funkcja liniowa: współczynniki, wyznaczanie wzoru (V.5–V.6)
+- `mat-05-03` Funkcja liniowa: współczynniki, wyznaczanie wzoru (V.5–V.6) ✓
   - 🎞 Prosta y = ax + b z suwakami a i b: a obraca prostą, b przesuwa ją w pionie
 - `mat-05-04` Funkcja kwadratowa ★
   - 🎞 Parabola z suwakami a, b, c oraz a, p, q (postać kanoniczna); znak Δ i liczba miejsc zerowych na żywo
@@ -182,8 +182,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - `pol-00-05` Konteksty: jakie są i jak je wpleść ✓
 - `pol-00-06` Język polski w użyciu: czytanie tekstów nieliterackich ✓
 - `pol-00-07` Notatka syntetyzująca (60–90 wyrazów) ✓
-- `pol-00-08` Funkcje języka, perswazja i manipulacja, norma i błędy
-- `pol-00-09` Ortografia 2026: stare i nowe zasady
+- `pol-00-08` Funkcje języka, perswazja i manipulacja, norma i błędy ✓
+- `pol-00-09` Ortografia 2026: stare i nowe zasady ✓
   - Egzaminatorzy uznają obie wersje w latach 2026–2030
 - `pol-00-10` Matura ustna: jak zbudować 10-minutową wypowiedź ✓
 - `pol-00-11` Oś czasu epok ✓
@@ -213,14 +213,14 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Jan Kochanowski, Odprawa posłów greckich; William Szekspir, Romeo i Julia; Piotr Skarga, Kazania sejmowe (fragmenty)
 - ✚ Warto znać (spoza wymagań): Jan Kochanowski, Treny (cały cykl) i wybrane fraszki
 
-### pol-05 Barok
-- `lek-skapiec` Molier, _Skąpiec_
+### pol-05 Barok ✓
+- `lek-skapiec` Molier, _Skąpiec_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Jan Chryzostom Pasek, Pamiętniki (fragmenty)
 - ✚ Warto znać (spoza wymagań): Mikołaj Sęp Szarzyński, wybrane sonety; Jan Andrzej Morsztyn, wybrane wiersze
 - Uwaga: Skąpiec (1668) to klasycyzm francuski w czasach baroku; w szkole omawiany przy baroku lub oświeceniu [Z]
 
-### pol-06 Oświecenie
-- `lek-satyra` Ignacy Krasicki, _Wybrana satyra_
+### pol-06 Oświecenie ✓
+- `lek-satyra` Ignacy Krasicki, _Wybrana satyra_ ✓
 - Wiersze z podstawy, które mogą być w teście: Ignacy Krasicki, Hymn do miłości ojczyzny
 - ✚ Warto znać (spoza wymagań): Julian Ursyn Niemcewicz, Powrót posła
 
@@ -346,8 +346,8 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-04` Praca + okresy warunkowe 0–III i wishes (PR: okresy mieszane, inwersja) ★
 - `ang-05` Życie prywatne + Past Perfect i narracja ✓
 - `ang-06` Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne ✓
-- `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania
-- `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect)
+- `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania ✓
+- `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect) ✓
 - `ang-09` Kultura + strona bierna (passive, have something done)
 - `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość)
 - `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns)
@@ -359,10 +359,10 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-B1` Rozumienie ze słuchu: typy zadań i strategie ✓
 - `ang-B2` Rozumienie tekstów pisanych: typy zadań i strategie ✓
 - `ang-B3` Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów ✓
-- `ang-B4` Słowotwórstwo: przedrostki i przyrostki (PR)
+- `ang-B4` Słowotwórstwo: przedrostki i przyrostki (PR) ✓
 - `ang-B5` E-mail / wpis na blogu lub forum (PP, 100–150 słów) ✓
 - `ang-B6` List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)
-- `ang-B7` Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału
+- `ang-B7` Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału ✓
 - `ang-B8` Phrasal verbs i kolokacje najczęstsze na maturze
 
 **Kolejność nauki:**

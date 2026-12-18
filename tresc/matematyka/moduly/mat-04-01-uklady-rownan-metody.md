@@ -5,7 +5,7 @@ poziom: podstawowy
 dzial: mat-04
 tytul: "Układy równań liniowych: metody rozwiązywania"
 wymagania: [IV.1]
-powiazania: [mat-03-01, mat-04-02, mat-04-03, mat-05-02]
+powiazania: [mat-03-01, mat-04-02, mat-04-03, mat-05-03]
 czas_nauki_min: 60
 status: gotowy
 ---

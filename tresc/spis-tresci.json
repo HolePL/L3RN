@@ -137,13 +137,15 @@
             {
               "id": "mat-04-02",
               "tytul": "Interpretacja graficzna układu",
-              "status": "planowany",
-              "wizualizacja": "Dwie proste z suwakami współczynników: jeden punkt wspólny, brak (równoległe) lub nieskończenie wiele (pokrywają się)"
+              "status": "gotowy",
+              "wizualizacja": "Dwie proste z suwakami współczynników: jeden punkt wspólny, brak (równoległe) lub nieskończenie wiele (pokrywają się)",
+              "plik": "matematyka/moduly/mat-04-02-interpretacja-graficzna-ukladu.md"
             },
             {
               "id": "mat-04-03",
               "tytul": "Zadania tekstowe prowadzące do układów",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-04-03-zadania-tekstowe-uklady.md"
             }
           ]
         },
@@ -154,19 +156,22 @@
             {
               "id": "mat-05-01",
               "tytul": "Pojęcie funkcji, dziedzina, zbiór wartości, odczytywanie z wykresu",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-05-01-pojecie-funkcji.md"
             },
             {
               "id": "mat-05-02",
               "tytul": "Przesunięcia wykresów: y = f(x − a), y = f(x) + b (V.12)",
-              "status": "planowany",
-              "wizualizacja": "Wykres dowolnej funkcji z suwakami wektora przesunięcia; pod spodem zmienia się wzór"
+              "status": "gotowy",
+              "wizualizacja": "Wykres dowolnej funkcji z suwakami wektora przesunięcia; pod spodem zmienia się wzór",
+              "plik": "matematyka/moduly/mat-05-02-przesuniecia-wykresow.md"
             },
             {
               "id": "mat-05-03",
               "tytul": "Funkcja liniowa: współczynniki, wyznaczanie wzoru (V.5–V.6)",
-              "status": "planowany",
-              "wizualizacja": "Prosta y = ax + b z suwakami a i b: a obraca prostą, b przesuwa ją w pionie"
+              "status": "gotowy",
+              "wizualizacja": "Prosta y = ax + b z suwakami a i b: a obraca prostą, b przesuwa ją w pionie",
+              "plik": "matematyka/moduly/mat-05-03-funkcja-liniowa.md"
             },
             {
               "id": "mat-05-04",
@@ -524,13 +529,15 @@
             {
               "id": "pol-00-08",
               "tytul": "Funkcje języka, perswazja i manipulacja, norma i błędy",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-08-funkcje-jezyka-norma.md"
             },
             {
               "id": "pol-00-09",
               "tytul": "Ortografia 2026: stare i nowe zasady",
-              "status": "planowany",
-              "uwagi": "Egzaminatorzy uznają obie wersje w latach 2026–2030"
+              "status": "gotowy",
+              "uwagi": "Egzaminatorzy uznają obie wersje w latach 2026–2030",
+              "plik": "polski/warsztat/pol-00-09-ortografia-2026.md"
             },
             {
               "id": "pol-00-10",
@@ -671,7 +678,9 @@
             {
               "id": "lek-skapiec",
               "tytul": "Skąpiec",
-              "autor": "Molier"
+              "autor": "Molier",
+              "plik": "polski/lektury/lek-skapiec.md",
+              "status": "gotowy"
             }
           ],
           "uwagi": "Skąpiec (1668) to klasycyzm francuski w czasach baroku; w szkole omawiany przy baroku lub oświeceniu [Z]",
@@ -681,7 +690,9 @@
           "warto_znac": [
             "Mikołaj Sęp Szarzyński, wybrane sonety",
             "Jan Andrzej Morsztyn, wybrane wiersze"
-          ]
+          ],
+          "plik": "polski/epoki/pol-05-barok.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-06",
@@ -690,7 +701,9 @@
             {
               "id": "lek-satyra",
               "tytul": "Wybrana satyra",
-              "autor": "Ignacy Krasicki"
+              "autor": "Ignacy Krasicki",
+              "plik": "polski/lektury/lek-satyra.md",
+              "status": "gotowy"
             }
           ],
           "wiersze_w_tescie": [
@@ -698,7 +711,9 @@
           ],
           "warto_znac": [
             "Julian Ursyn Niemcewicz, Powrót posła"
-          ]
+          ],
+          "plik": "polski/epoki/pol-06-oswiecenie.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-07",
@@ -1033,12 +1048,16 @@
             {
               "id": "ang-07",
               "tytul": "Zakupy i usługi + stopniowanie przymiotników, porównania",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-07-zakupy-stopniowanie.md",
+              "slownictwo": "angielski/moduly/ang-07-slownictwo.json"
             },
             {
               "id": "ang-08",
               "tytul": "Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-08-podrozowanie-formy-przyszle.md",
+              "slownictwo": "angielski/moduly/ang-08-slownictwo.json"
             },
             {
               "id": "ang-09",
@@ -1097,7 +1116,8 @@
             {
               "id": "ang-B4",
               "tytul": "Słowotwórstwo: przedrostki i przyrostki (PR)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B4-slowotworstwo.md"
             },
             {
               "id": "ang-B5",
@@ -1113,7 +1133,8 @@
             {
               "id": "ang-B7",
               "tytul": "Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B7-matura-ustna.md"
             },
             {
               "id": "ang-B8",
