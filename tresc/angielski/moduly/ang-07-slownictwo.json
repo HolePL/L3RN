@@ -1,0 +1,1007 @@
+{
+  "id": "ang-07-slownictwo",
+  "modul": "ang-07",
+  "obszar": "zakupy i usługi",
+  "hasla": [
+    {
+      "id": "ang-07-v01",
+      "en": "shopping centre (BrE) / mall (AmE)",
+      "pl": "centrum handlowe",
+      "przyklad": "Let's meet at the shopping centre.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v02",
+      "en": "department store",
+      "pl": "dom towarowy",
+      "przyklad": "Harrods is a famous department store.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v03",
+      "en": "chemist's / pharmacy",
+      "pl": "drogeria, apteka / apteka",
+      "przyklad": "I need to go to the chemist's.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v04",
+      "en": "newsagent's",
+      "pl": "kiosk z gazetami",
+      "przyklad": "You can buy stamps at the newsagent's.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v05",
+      "en": "stationer's",
+      "pl": "sklep papierniczy",
+      "przyklad": "I bought a notebook at the stationer's.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v06",
+      "en": "jeweller's",
+      "pl": "jubiler",
+      "przyklad": "He bought the ring at a jeweller's.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v07",
+      "en": "second-hand shop / charity shop",
+      "pl": "sklep z używaną odzieżą / sklep charytatywny",
+      "przyklad": "I found this jacket in a charity shop.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v08",
+      "en": "corner shop / convenience store",
+      "pl": "sklep osiedlowy",
+      "przyklad": "The corner shop is open till midnight.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v09",
+      "en": "market stall",
+      "pl": "stragan",
+      "przyklad": "Fresh fruit from a market stall.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v10",
+      "en": "chain store",
+      "pl": "sieć sklepów, sklep sieciowy",
+      "przyklad": "Chain stores look the same everywhere.",
+      "poziom": "PR",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v11",
+      "en": "boutique",
+      "pl": "butik",
+      "przyklad": "She works in a small boutique.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v12",
+      "en": "shop window",
+      "pl": "witryna sklepowa",
+      "przyklad": "I saw it in the shop window.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v13",
+      "en": "customer / client",
+      "pl": "klient",
+      "przyklad": "The customer is always right.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v14",
+      "en": "changing room / fitting room",
+      "pl": "przymierzalnia",
+      "przyklad": "Where are the changing rooms?",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v15",
+      "en": "trolley / basket",
+      "pl": "wózek / koszyk",
+      "przyklad": "Grab a trolley, we need a lot.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v16",
+      "en": "opening hours",
+      "pl": "godziny otwarcia",
+      "przyklad": "Check the opening hours online.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v17",
+      "en": "fit / suit",
+      "pl": "pasować (rozmiarem) / pasować (wyglądem)",
+      "przyklad": "These jeans don't fit me. That colour suits you.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v18",
+      "en": "size / What size are you?",
+      "pl": "rozmiar / Jaki nosisz rozmiar?",
+      "przyklad": "Have you got this in a smaller size?",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v19",
+      "en": "be out of stock / in stock",
+      "pl": "być niedostępnym / dostępnym w sklepie",
+      "przyklad": "Sorry, it's out of stock.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v20",
+      "en": "browse",
+      "pl": "oglądać, przeglądać (bez zamiaru kupna)",
+      "przyklad": "I'm just browsing, thanks.",
+      "poziom": "PR",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v21",
+      "en": "bargain",
+      "pl": "okazja; targować się",
+      "przyklad": "This coat was a real bargain.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v22",
+      "en": "haggle",
+      "pl": "targować się",
+      "przyklad": "You can haggle at the market.",
+      "poziom": "PR",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v23",
+      "en": "sale / the sales",
+      "pl": "wyprzedaż",
+      "przyklad": "I bought it in the January sales.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v24",
+      "en": "discount",
+      "pl": "zniżka, rabat",
+      "przyklad": "Students get a 10% discount.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v25",
+      "en": "reduced / marked down",
+      "pl": "przeceniony",
+      "przyklad": "Everything is reduced by 50%.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v26",
+      "en": "buy one, get one free",
+      "pl": "drugi produkt gratis",
+      "przyklad": "Buy one, get one free on all T-shirts.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v27",
+      "en": "price tag / label",
+      "pl": "metka z ceną / metka",
+      "przyklad": "Cut off the price tag before you give it.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v28",
+      "en": "expensive / overpriced",
+      "pl": "drogi / za drogi",
+      "przyklad": "Drinks at the airport are overpriced.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v29",
+      "en": "cheap / affordable",
+      "pl": "tani / przystępny cenowo",
+      "przyklad": "Affordable fashion.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v30",
+      "en": "it costs a fortune",
+      "pl": "to kosztuje fortunę",
+      "przyklad": "That bag costs a fortune.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v31",
+      "en": "afford",
+      "pl": "pozwolić sobie (finansowo)",
+      "przyklad": "I can't afford a new phone.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v32",
+      "en": "good value for money",
+      "pl": "warte swojej ceny",
+      "przyklad": "This hotel is good value for money.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v33",
+      "en": "rip-off",
+      "pl": "zdzierstwo",
+      "przyklad": "Twenty pounds for a burger? What a rip-off!",
+      "poziom": "PR",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v34",
+      "en": "impulse buy",
+      "pl": "zakup pod wpływem impulsu",
+      "przyklad": "These shoes were an impulse buy.",
+      "poziom": "PR",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v35",
+      "en": "shopaholic",
+      "pl": "zakupoholik",
+      "przyklad": "My sister is a real shopaholic.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v36",
+      "en": "window-shopping",
+      "pl": "oglądanie wystaw",
+      "przyklad": "We went window-shopping on Saturday.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v37",
+      "en": "pay in cash / by card",
+      "pl": "płacić gotówką / kartą",
+      "przyklad": "Can I pay by card?",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v38",
+      "en": "contactless payment",
+      "pl": "płatność zbliżeniowa",
+      "przyklad": "Contactless payment is quick.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v39",
+      "en": "change",
+      "pl": "reszta; drobne",
+      "przyklad": "Keep the change.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v40",
+      "en": "receipt",
+      "pl": "paragon",
+      "przyklad": "Keep your receipt in case you want to return it.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v41",
+      "en": "cash machine / ATM",
+      "pl": "bankomat",
+      "przyklad": "Is there a cash machine nearby?",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v42",
+      "en": "PIN number",
+      "pl": "PIN",
+      "przyklad": "Enter your PIN number.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v43",
+      "en": "in instalments",
+      "pl": "na raty",
+      "przyklad": "We bought the TV in instalments.",
+      "poziom": "PR",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v44",
+      "en": "credit card / debit card",
+      "pl": "karta kredytowa / debetowa",
+      "przyklad": "I only have a debit card.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v45",
+      "en": "owe",
+      "pl": "być winnym (pieniądze)",
+      "przyklad": "I owe you ten złoty.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v46",
+      "en": "lend / borrow",
+      "pl": "pożyczać komuś / pożyczać od kogoś",
+      "przyklad": "Can you lend me some money?",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v47",
+      "en": "save up (for)",
+      "pl": "oszczędzać (na)",
+      "przyklad": "I'm saving up for a bike.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v48",
+      "en": "waste money on",
+      "pl": "marnować pieniądze na",
+      "przyklad": "Don't waste money on junk.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v49",
+      "en": "be broke",
+      "pl": "być spłukanym",
+      "przyklad": "I can't go out, I'm broke.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v50",
+      "en": "online shopping",
+      "pl": "zakupy przez internet",
+      "przyklad": "Online shopping is very convenient.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v51",
+      "en": "place an order",
+      "pl": "złożyć zamówienie",
+      "przyklad": "I placed an order last week.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v52",
+      "en": "delivery / free delivery",
+      "pl": "dostawa / darmowa dostawa",
+      "przyklad": "Free delivery on orders over 100 zł.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v53",
+      "en": "parcel / package",
+      "pl": "paczka",
+      "przyklad": "The parcel hasn't arrived yet.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v54",
+      "en": "parcel locker",
+      "pl": "paczkomat",
+      "przyklad": "I'll pick it up from the parcel locker.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v55",
+      "en": "track an order",
+      "pl": "śledzić przesyłkę",
+      "przyklad": "You can track your order online.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v56",
+      "en": "customer review",
+      "pl": "opinia klienta",
+      "przyklad": "Read the customer reviews first.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v57",
+      "en": "add to basket / cart",
+      "pl": "dodać do koszyka",
+      "przyklad": "Add it to your basket.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v58",
+      "en": "checkout (online)",
+      "pl": "finalizacja zamówienia",
+      "przyklad": "Proceed to checkout.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v59",
+      "en": "out for delivery",
+      "pl": "w doręczeniu",
+      "przyklad": "Your parcel is out for delivery.",
+      "poziom": "PR",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v60",
+      "en": "complain (about)",
+      "pl": "reklamować, skarżyć się (na)",
+      "przyklad": "I'd like to complain about this phone.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v61",
+      "en": "complaint",
+      "pl": "reklamacja, skarga",
+      "przyklad": "I want to make a complaint.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v62",
+      "en": "faulty / damaged",
+      "pl": "wadliwy / uszkodzony",
+      "przyklad": "The kettle was faulty.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v63",
+      "en": "broken / scratched / torn",
+      "pl": "zepsuty / porysowany / rozdarty",
+      "przyklad": "The screen was scratched.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v64",
+      "en": "return / take back",
+      "pl": "zwrócić / oddać (do sklepu)",
+      "przyklad": "I took the shoes back.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v65",
+      "en": "refund / get a refund",
+      "pl": "zwrot pieniędzy / dostać zwrot",
+      "przyklad": "I'd like a refund, please.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v66",
+      "en": "exchange (for)",
+      "pl": "wymienić (na)",
+      "przyklad": "Can I exchange it for a bigger size?",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v67",
+      "en": "guarantee / warranty",
+      "pl": "gwarancja",
+      "przyklad": "It has a two-year guarantee.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v68",
+      "en": "manager",
+      "pl": "kierownik",
+      "przyklad": "I'd like to speak to the manager.",
+      "poziom": "PP",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v69",
+      "en": "compensation",
+      "pl": "odszkodowanie, rekompensata",
+      "przyklad": "They offered me compensation.",
+      "poziom": "PR",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v70",
+      "en": "consumer rights",
+      "pl": "prawa konsumenta",
+      "przyklad": "You should know your consumer rights.",
+      "poziom": "PR",
+      "grupa": "reklamacje"
+    },
+    {
+      "id": "ang-07-v71",
+      "en": "service",
+      "pl": "usługa; obsługa",
+      "przyklad": "The service was slow.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v72",
+      "en": "post office / send a letter",
+      "pl": "poczta / wysłać list",
+      "przyklad": "I need to go to the post office.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v73",
+      "en": "stamp / envelope",
+      "pl": "znaczek / koperta",
+      "przyklad": "A stamp for Germany, please.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v74",
+      "en": "bank account / open an account",
+      "pl": "konto bankowe / założyć konto",
+      "przyklad": "I opened a bank account at 18.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v75",
+      "en": "withdraw / deposit money",
+      "pl": "wypłacić / wpłacić pieniądze",
+      "przyklad": "I withdrew 200 zł.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v76",
+      "en": "transfer money",
+      "pl": "przelać pieniądze",
+      "przyklad": "I'll transfer the money tonight.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v77",
+      "en": "hairdresser's / barber's",
+      "pl": "fryzjer (damski) / fryzjer męski",
+      "przyklad": "I've got an appointment at the hairdresser's.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v78",
+      "en": "make an appointment",
+      "pl": "umówić się (na wizytę)",
+      "przyklad": "I made an appointment for Friday.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v79",
+      "en": "dry cleaner's",
+      "pl": "pralnia chemiczna",
+      "przyklad": "Take the suit to the dry cleaner's.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v80",
+      "en": "have sth repaired / done",
+      "pl": "oddać coś do naprawy / zlecić",
+      "przyklad": "I had my phone repaired.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v81",
+      "en": "plumber / electrician / mechanic",
+      "pl": "hydraulik / elektryk / mechanik",
+      "przyklad": "We called a plumber.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v82",
+      "en": "estate agent",
+      "pl": "agent nieruchomości",
+      "przyklad": "The estate agent showed us the flat.",
+      "poziom": "PR",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v83",
+      "en": "travel agency",
+      "pl": "biuro podróży",
+      "przyklad": "We booked it through a travel agency.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v84",
+      "en": "insurance",
+      "pl": "ubezpieczenie",
+      "przyklad": "Have you got travel insurance?",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v85",
+      "en": "customer service",
+      "pl": "obsługa klienta",
+      "przyklad": "Customer service was very helpful.",
+      "poziom": "PP",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v86",
+      "en": "helpline",
+      "pl": "infolinia",
+      "przyklad": "Call our free helpline.",
+      "poziom": "PR",
+      "grupa": "uslugi"
+    },
+    {
+      "id": "ang-07-v87",
+      "en": "advertisement / advert / ad",
+      "pl": "reklama (ogłoszenie)",
+      "przyklad": "I saw an advert for it on TV.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v88",
+      "en": "advertising",
+      "pl": "reklama (dziedzina)",
+      "przyklad": "Advertising aimed at children.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v89",
+      "en": "brand / logo",
+      "pl": "marka / logo",
+      "przyklad": "Teenagers care about brands.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v90",
+      "en": "slogan",
+      "pl": "hasło reklamowe",
+      "przyklad": "A catchy slogan.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v91",
+      "en": "commercial",
+      "pl": "reklama (w TV, radiu)",
+      "przyklad": "There are too many commercials.",
+      "poziom": "PR",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v92",
+      "en": "influencer",
+      "pl": "influencer",
+      "przyklad": "Influencers promote products online.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v93",
+      "en": "sponsored post",
+      "pl": "post sponsorowany",
+      "przyklad": "It was a sponsored post.",
+      "poziom": "PR",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v94",
+      "en": "consumer / consumerism",
+      "pl": "konsument / konsumpcjonizm",
+      "przyklad": "Consumerism harms the planet.",
+      "poziom": "PR",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v95",
+      "en": "persuade",
+      "pl": "namówić, przekonać",
+      "przyklad": "Ads persuade us to buy things we don't need.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v96",
+      "en": "loyalty card",
+      "pl": "karta lojalnościowa",
+      "przyklad": "Do you have a loyalty card?",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v97",
+      "en": "free sample",
+      "pl": "darmowa próbka",
+      "przyklad": "They were giving out free samples.",
+      "poziom": "PP",
+      "grupa": "reklama"
+    },
+    {
+      "id": "ang-07-v98",
+      "en": "spend money on",
+      "pl": "wydawać pieniądze na",
+      "przyklad": "I spend most of my money on clothes.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v99",
+      "en": "pricey",
+      "pl": "drogawy",
+      "przyklad": "That café is a bit pricey.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v100",
+      "en": "be worth it",
+      "pl": "być wartym",
+      "przyklad": "It was expensive, but it was worth it.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v101",
+      "en": "half price",
+      "pl": "za pół ceny",
+      "przyklad": "I got these boots half price.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v102",
+      "en": "voucher / gift card",
+      "pl": "bon / karta podarunkowa",
+      "przyklad": "I got a gift card for my birthday.",
+      "poziom": "PP",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v103",
+      "en": "cashback",
+      "pl": "zwrot części kwoty",
+      "przyklad": "This card offers 1% cashback.",
+      "poziom": "PR",
+      "grupa": "platnosci"
+    },
+    {
+      "id": "ang-07-v104",
+      "en": "Black Friday",
+      "pl": "Black Friday (dzień wyprzedaży)",
+      "przyklad": "Shops are crowded on Black Friday.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v105",
+      "en": "second-hand / pre-owned",
+      "pl": "używany",
+      "przyklad": "A second-hand bike is cheaper.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v106",
+      "en": "packaging",
+      "pl": "opakowanie",
+      "przyklad": "Too much plastic packaging.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v107",
+      "en": "subscription / cancel a subscription",
+      "pl": "subskrypcja / anulować subskrypcję",
+      "przyklad": "I cancelled my streaming subscription.",
+      "poziom": "PP",
+      "grupa": "online"
+    },
+    {
+      "id": "ang-07-v108",
+      "en": "go shopping / do the shopping",
+      "pl": "iść na zakupy / robić zakupy (spożywcze)",
+      "przyklad": "Let's go shopping for clothes.",
+      "poziom": "PP",
+      "grupa": "kupowanie"
+    },
+    {
+      "id": "ang-07-v109",
+      "en": "carrier bag / reusable bag",
+      "pl": "torba na zakupy / torba wielokrotnego użytku",
+      "przyklad": "Bring a reusable bag.",
+      "poziom": "PP",
+      "grupa": "sklepy"
+    },
+    {
+      "id": "ang-07-v110",
+      "en": "shop around",
+      "pl": "porównywać ceny w różnych sklepach",
+      "przyklad": "Shop around before you buy a laptop.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v111",
+      "en": "pick up",
+      "pl": "odebrać",
+      "przyklad": "I'll pick up the parcel tomorrow.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v112",
+      "en": "sell out",
+      "pl": "wyprzedać się",
+      "przyklad": "The tickets sold out in minutes.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v113",
+      "en": "splash out (on)",
+      "pl": "zaszaleć (wydając pieniądze)",
+      "przyklad": "I splashed out on new trainers.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v114",
+      "en": "pay back",
+      "pl": "oddać (dług)",
+      "przyklad": "I'll pay you back on Monday.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v115",
+      "en": "put sth on (my card)",
+      "pl": "zapłacić czymś",
+      "przyklad": "Put it on my card.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v116",
+      "en": "cost an arm and a leg",
+      "pl": "kosztować majątek",
+      "przyklad": "The new iPhone costs an arm and a leg.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v117",
+      "en": "shop till you drop",
+      "pl": "kupować do upadłego",
+      "przyklad": "On holiday we shopped till we dropped.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-07-v118",
+      "en": "advertise → advertisement, advertising, advertiser",
+      "pl": "rodzina wyrazu: reklamować",
+      "przyklad": "Advertising is everywhere.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v119",
+      "en": "consume → consumer, consumption",
+      "pl": "rodzina wyrazu: konsumować",
+      "przyklad": "Energy consumption is rising.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v120",
+      "en": "pay → payment, payable",
+      "pl": "rodzina wyrazu: płacić",
+      "przyklad": "Payment by card only.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v121",
+      "en": "deliver → delivery",
+      "pl": "rodzina wyrazu: dostarczyć",
+      "przyklad": "Delivery takes three days.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v122",
+      "en": "satisfy → satisfaction, satisfied, dissatisfied",
+      "pl": "rodzina wyrazu: zadowolić",
+      "przyklad": "I was dissatisfied with the service.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v123",
+      "en": "afford → affordable, unaffordable",
+      "pl": "rodzina wyrazu: stać kogoś",
+      "przyklad": "Housing is unaffordable for many.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v124",
+      "en": "value → valuable, invaluable, valueless",
+      "pl": "rodzina wyrazu: wartość",
+      "przyklad": "Her help was invaluable.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-07-v125",
+      "en": "compare → comparison, comparable",
+      "pl": "rodzina wyrazu: porównać",
+      "przyklad": "Prices are comparable.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}
