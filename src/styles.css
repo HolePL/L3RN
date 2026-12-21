@@ -58,3 +58,8 @@ code{font-family:var(--mono);background:var(--card);padding:1px 5px;border-radiu
 input{font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--br);border-radius:8px;padding:8px}
 .fiszka{min-height:200px;cursor:pointer;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:8px}
 .fiszka h2{border:0;margin:0}
+.kal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;max-width:420px;margin-top:8px}
+.kal div{aspect-ratio:1;border-radius:6px;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.kal div:empty,.kal .mut{background:transparent}
+.kal .a{background:var(--ak);color:#0F1218;font-weight:700}.kal .dz{outline:2px solid var(--tx)}
+.zad{font:800 2.4rem var(--head)!important;margin:.3em 0}

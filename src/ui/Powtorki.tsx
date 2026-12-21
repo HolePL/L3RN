@@ -35,6 +35,7 @@ export function Powtorki() {
             {naDzis.length ? `Zacznij (${Math.min(naDzis.length, LIMIT)})` : 'Na dziś nic'}
           </button>
         </div>
+        <a class="karta" href="#/rachunki"><b>Rachunki</b> · 60 sekund liczenia w pamięci →</a>
         {!wszystkie.length && <p class="mut">Oznacz pierwszy temat jako ukończony, żeby odblokować fiszki.</p>}
       </>
     );
