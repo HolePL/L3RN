@@ -4,6 +4,7 @@ import { Dzis } from './ui/Dzis';
 import { Kurs } from './ui/Kurs';
 import { Modul } from './ui/Modul';
 import { Ustawienia } from './ui/Ustawienia';
+import { Rachunki } from './ui/Rachunki';
 import { Powtorki } from './ui/Powtorki';
 import { Postepy } from './ui/Postepy';
 
@@ -23,9 +24,10 @@ export function App() {
   else if (glowna === 'kurs') ekran = <Kurs przedmiot={arg} />;
   else if (glowna === 'powtorki') ekran = <Powtorki />;
   else if (glowna === 'postepy') ekran = <Postepy />;
+  else if (glowna === 'rachunki') ekran = <Rachunki />;
   else if (glowna === 'ustawienia') ekran = <Ustawienia />;
   else ekran = <Dzis />;
-  const aktywna = glowna === 'modul' ? '/kurs' : '/' + (glowna || 'dzis');
+  const aktywna = glowna === 'modul' ? '/kurs' : glowna === 'rachunki' ? '/powtorki' : '/' + (glowna || 'dzis');
   return (
     <div class="shell">
       <nav class="nav">
