@@ -1,0 +1,967 @@
+{
+  "id": "ang-09-slownictwo",
+  "modul": "ang-09",
+  "obszar": "kultura",
+  "hasla": [
+    {
+      "id": "ang-09-v001",
+      "en": "culture / cultural",
+      "pl": "kultura / kulturalny",
+      "przyklad": "Kraków has a rich cultural life.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v002",
+      "en": "literature",
+      "pl": "literatura",
+      "przyklad": "I love Polish literature.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v003",
+      "en": "visual arts",
+      "pl": "sztuki wizualne",
+      "przyklad": "She studies visual arts.",
+      "poziom": "PR",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v004",
+      "en": "performing arts",
+      "pl": "sztuki sceniczne",
+      "przyklad": "Theatre and dance are performing arts.",
+      "poziom": "PR",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v005",
+      "en": "fine arts",
+      "pl": "sztuki piękne",
+      "przyklad": "He graduated from the Academy of Fine Arts.",
+      "poziom": "PR",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v006",
+      "en": "folk culture / folk music",
+      "pl": "kultura ludowa / muzyka ludowa",
+      "przyklad": "Folk music is popular in the mountains.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v007",
+      "en": "heritage",
+      "pl": "dziedzictwo",
+      "przyklad": "Castles are part of our national heritage.",
+      "poziom": "PR",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v008",
+      "en": "pop culture",
+      "pl": "kultura popularna",
+      "przyklad": "Memes are part of pop culture.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v009",
+      "en": "high culture",
+      "pl": "kultura wysoka",
+      "przyklad": "Opera is often seen as high culture.",
+      "poziom": "PR",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v010",
+      "en": "artist / artistic",
+      "pl": "artysta / artystyczny",
+      "przyklad": "She comes from an artistic family.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v011",
+      "en": "cultural centre",
+      "pl": "dom kultury",
+      "przyklad": "Dance classes are held at the cultural centre.",
+      "poziom": "PP",
+      "grupa": "dziedziny"
+    },
+    {
+      "id": "ang-09-v012",
+      "en": "film director",
+      "pl": "reżyser filmowy",
+      "przyklad": "Wajda was a famous film director.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v013",
+      "en": "cast",
+      "pl": "obsada",
+      "przyklad": "The film has a great cast.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v014",
+      "en": "starring",
+      "pl": "z udziałem (aktorów)",
+      "przyklad": "A new film starring Tom Hanks.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v015",
+      "en": "leading role / supporting role",
+      "pl": "rola główna / drugoplanowa",
+      "przyklad": "She won an Oscar for a supporting role.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v016",
+      "en": "plot",
+      "pl": "fabuła",
+      "przyklad": "The plot was hard to follow.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v017",
+      "en": "scene",
+      "pl": "scena (fragment filmu)",
+      "przyklad": "The final scene made me cry.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v018",
+      "en": "sequel / prequel",
+      "pl": "kontynuacja / prequel",
+      "przyklad": "The sequel was worse than the original.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v019",
+      "en": "remake",
+      "pl": "nowa wersja filmu",
+      "przyklad": "It's a remake of an old classic.",
+      "poziom": "PR",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v020",
+      "en": "subtitles / dubbing",
+      "pl": "napisy / dubbing",
+      "przyklad": "I prefer films with subtitles.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v021",
+      "en": "soundtrack",
+      "pl": "ścieżka dźwiękowa",
+      "przyklad": "The soundtrack is amazing.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v022",
+      "en": "special effects",
+      "pl": "efekty specjalne",
+      "przyklad": "The special effects were stunning.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v023",
+      "en": "box office / box-office hit",
+      "pl": "kasa biletowa / przebój kasowy",
+      "przyklad": "The film was a box-office hit.",
+      "poziom": "PR",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v024",
+      "en": "shoot / film (a scene)",
+      "pl": "kręcić (scenę)",
+      "przyklad": "The film was shot in Gdańsk.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v025",
+      "en": "trailer",
+      "pl": "zwiastun",
+      "przyklad": "Have you seen the trailer?",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v026",
+      "en": "documentary",
+      "pl": "film dokumentalny",
+      "przyklad": "We watched a documentary about whales.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v027",
+      "en": "thriller / horror / comedy / drama",
+      "pl": "thriller / horror / komedia / dramat",
+      "przyklad": "I'm not a fan of horror films.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v028",
+      "en": "animated film / cartoon",
+      "pl": "film animowany / kreskówka",
+      "przyklad": "Animated films aren't just for kids.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v029",
+      "en": "TV series / episode / season",
+      "pl": "serial / odcinek / sezon",
+      "przyklad": "I watched the whole season in a weekend.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v030",
+      "en": "binge-watch",
+      "pl": "oglądać wiele odcinków naraz",
+      "przyklad": "We binge-watched the series.",
+      "poziom": "PR",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v031",
+      "en": "streaming platform",
+      "pl": "platforma streamingowa",
+      "przyklad": "Most people watch films on streaming platforms.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v032",
+      "en": "premiere",
+      "pl": "premiera",
+      "przyklad": "The premiere is on Friday.",
+      "poziom": "PP",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v033",
+      "en": "screenplay / screenwriter",
+      "pl": "scenariusz / scenarzysta",
+      "przyklad": "The screenplay won an award.",
+      "poziom": "PR",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v034",
+      "en": "be set in",
+      "pl": "rozgrywać się (gdzieś)",
+      "przyklad": "The film is set in 1920s Paris.",
+      "poziom": "PR",
+      "grupa": "film"
+    },
+    {
+      "id": "ang-09-v035",
+      "en": "band / lead singer",
+      "pl": "zespół / wokalista",
+      "przyklad": "The lead singer has an amazing voice.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v036",
+      "en": "album / single",
+      "pl": "album / singiel",
+      "przyklad": "Their new single is on the radio.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v037",
+      "en": "release (an album)",
+      "pl": "wydać (album)",
+      "przyklad": "They released their first album in 2020.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v038",
+      "en": "tour / go on tour",
+      "pl": "trasa / wyruszyć w trasę",
+      "przyklad": "The band is going on tour in Europe.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v039",
+      "en": "gig",
+      "pl": "koncert (zwykle w klubie)",
+      "przyklad": "We went to a gig last night.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v040",
+      "en": "lyrics",
+      "pl": "słowa piosenki",
+      "przyklad": "I don't understand the lyrics.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v041",
+      "en": "composer / compose",
+      "pl": "kompozytor / komponować",
+      "przyklad": "Chopin composed over 200 pieces.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v042",
+      "en": "orchestra / conductor",
+      "pl": "orkiestra / dyrygent",
+      "przyklad": "The orchestra was led by a young conductor.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v043",
+      "en": "instrument / play the violin",
+      "pl": "instrument / grać na skrzypcach",
+      "przyklad": "She plays the violin.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v044",
+      "en": "charts / top the charts",
+      "pl": "listy przebojów / być na szczycie list",
+      "przyklad": "The song topped the charts.",
+      "poziom": "PR",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v045",
+      "en": "record label",
+      "pl": "wytwórnia płytowa",
+      "przyklad": "They signed with a big record label.",
+      "poziom": "PR",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v046",
+      "en": "catchy",
+      "pl": "wpadający w ucho",
+      "przyklad": "The chorus is really catchy.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v047",
+      "en": "live / live performance",
+      "pl": "na żywo / występ na żywo",
+      "przyklad": "I love hearing music live.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v048",
+      "en": "music festival",
+      "pl": "festiwal muzyczny",
+      "przyklad": "Open'er is a big music festival.",
+      "poziom": "PP",
+      "grupa": "muzyka"
+    },
+    {
+      "id": "ang-09-v049",
+      "en": "stage / on stage",
+      "pl": "scena (teatr) / na scenie",
+      "przyklad": "She has been on stage since childhood.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v050",
+      "en": "play / playwright",
+      "pl": "sztuka / dramatopisarz",
+      "przyklad": "Shakespeare was a playwright.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v051",
+      "en": "performance / perform",
+      "pl": "występ, przedstawienie / występować",
+      "przyklad": "The performance lasted three hours.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v052",
+      "en": "audience",
+      "pl": "publiczność, widownia",
+      "przyklad": "The audience loved the show.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v053",
+      "en": "rehearsal / rehearse",
+      "pl": "próba / próbować (przed występem)",
+      "przyklad": "We have a rehearsal every evening.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v054",
+      "en": "costume / scenery",
+      "pl": "kostium / scenografia",
+      "przyklad": "The costumes were beautiful.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v055",
+      "en": "interval (BrE)",
+      "pl": "przerwa (w teatrze)",
+      "przyklad": "We had drinks during the interval.",
+      "poziom": "PR",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v056",
+      "en": "standing ovation",
+      "pl": "owacja na stojąco",
+      "przyklad": "The actors got a standing ovation.",
+      "poziom": "PR",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v057",
+      "en": "box / stalls / balcony",
+      "pl": "loża / parter / balkon",
+      "przyklad": "We sat in the stalls.",
+      "poziom": "PR",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v058",
+      "en": "musical",
+      "pl": "musical",
+      "przyklad": "We saw a musical in London.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v059",
+      "en": "ballet / dancer / choreographer",
+      "pl": "balet / tancerz / choreograf",
+      "przyklad": "The choreographer worked with the dancers for months.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v060",
+      "en": "opera / opera house",
+      "pl": "opera / budynek opery",
+      "przyklad": "We went to the opera house in Warsaw.",
+      "poziom": "PP",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v061",
+      "en": "stage fright",
+      "pl": "trema",
+      "przyklad": "I always get stage fright.",
+      "poziom": "PR",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v062",
+      "en": "encore",
+      "pl": "bis",
+      "przyklad": "The audience shouted for an encore.",
+      "poziom": "PR",
+      "grupa": "teatr"
+    },
+    {
+      "id": "ang-09-v063",
+      "en": "novel / novelist",
+      "pl": "powieść / powieściopisarz",
+      "przyklad": "Tokarczuk is a Polish novelist.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v064",
+      "en": "short story",
+      "pl": "opowiadanie",
+      "przyklad": "I prefer short stories to long novels.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v065",
+      "en": "poem / poet / poetry",
+      "pl": "wiersz / poeta / poezja",
+      "przyklad": "Szymborska's poetry is famous worldwide.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v066",
+      "en": "fiction / non-fiction",
+      "pl": "literatura piękna / literatura faktu",
+      "przyklad": "I mostly read non-fiction.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v067",
+      "en": "best-seller",
+      "pl": "bestseller",
+      "przyklad": "Her book became a best-seller.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v068",
+      "en": "publish / publisher",
+      "pl": "wydać / wydawca",
+      "przyklad": "The book was published in 2019.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v069",
+      "en": "author / writer",
+      "pl": "autor / pisarz",
+      "przyklad": "Who is the author of this book?",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v070",
+      "en": "chapter",
+      "pl": "rozdział",
+      "przyklad": "I've read the first chapter.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v071",
+      "en": "character / main character",
+      "pl": "postać / bohater",
+      "przyklad": "The main character is a detective.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v072",
+      "en": "plot twist",
+      "pl": "zwrot akcji",
+      "przyklad": "The plot twist at the end shocked me.",
+      "poziom": "PR",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v073",
+      "en": "page-turner",
+      "pl": "wciągająca książka",
+      "przyklad": "This thriller is a real page-turner.",
+      "poziom": "PR",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v074",
+      "en": "e-book / audiobook",
+      "pl": "e-book / audiobook",
+      "przyklad": "I listen to audiobooks on the bus.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v075",
+      "en": "translate / translation / translator",
+      "pl": "tłumaczyć / tłumaczenie / tłumacz",
+      "przyklad": "It has been translated into 40 languages.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v076",
+      "en": "science fiction / fantasy",
+      "pl": "fantastyka naukowa / fantasy",
+      "przyklad": "The Witcher is a fantasy series.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v077",
+      "en": "biography / autobiography",
+      "pl": "biografia / autobiografia",
+      "przyklad": "I'm reading a biography of Marie Curie.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v078",
+      "en": "bookworm",
+      "pl": "mól książkowy",
+      "przyklad": "My sister is a real bookworm.",
+      "poziom": "PP",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v079",
+      "en": "literary prize",
+      "pl": "nagroda literacka",
+      "przyklad": "She won the Nobel Prize in Literature.",
+      "poziom": "PR",
+      "grupa": "literatura"
+    },
+    {
+      "id": "ang-09-v080",
+      "en": "exhibition / exhibit",
+      "pl": "wystawa / eksponat",
+      "przyklad": "The exhibition opens on Monday.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v081",
+      "en": "art gallery",
+      "pl": "galeria sztuki",
+      "przyklad": "Let's visit the art gallery.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v082",
+      "en": "painting / painter",
+      "pl": "obraz / malarz",
+      "przyklad": "It's my favourite painting.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v083",
+      "en": "sculpture / sculptor",
+      "pl": "rzeźba / rzeźbiarz",
+      "przyklad": "The sculpture is made of marble.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v084",
+      "en": "portrait / landscape / still life",
+      "pl": "portret / pejzaż / martwa natura",
+      "przyklad": "He paints landscapes.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v085",
+      "en": "masterpiece",
+      "pl": "arcydzieło",
+      "przyklad": "The Mona Lisa is a masterpiece.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v086",
+      "en": "work of art",
+      "pl": "dzieło sztuki",
+      "przyklad": "This is a priceless work of art.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v087",
+      "en": "curator",
+      "pl": "kurator (wystawy)",
+      "przyklad": "The curator chose 50 paintings.",
+      "poziom": "PR",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v088",
+      "en": "street art / graffiti",
+      "pl": "sztuka ulicy / graffiti",
+      "przyklad": "Banksy is famous for street art.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v089",
+      "en": "photography / photographer",
+      "pl": "fotografia / fotograf",
+      "przyklad": "She's a talented photographer.",
+      "poziom": "PP",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v090",
+      "en": "abstract / realistic",
+      "pl": "abstrakcyjny / realistyczny",
+      "przyklad": "I don't understand abstract art.",
+      "poziom": "PR",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v091",
+      "en": "canvas / brush",
+      "pl": "płótno / pędzel",
+      "przyklad": "It was painted with a thin brush.",
+      "poziom": "PR",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v092",
+      "en": "admission (fee)",
+      "pl": "wstęp (opłata za wstęp)",
+      "przyklad": "Admission is free on Sundays.",
+      "poziom": "PR",
+      "grupa": "plastyka"
+    },
+    {
+      "id": "ang-09-v093",
+      "en": "book tickets / sold out",
+      "pl": "rezerwować bilety / wyprzedany",
+      "przyklad": "The concert is sold out.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v094",
+      "en": "review / reviewer",
+      "pl": "recenzja / recenzent",
+      "przyklad": "The film got great reviews.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v095",
+      "en": "critic / criticise / criticism",
+      "pl": "krytyk / krytykować / krytyka",
+      "przyklad": "Critics loved the play.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v096",
+      "en": "highly recommended",
+      "pl": "gorąco polecany",
+      "przyklad": "The book is highly recommended.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v097",
+      "en": "entertaining / moving",
+      "pl": "zabawny, rozrywkowy / wzruszający",
+      "przyklad": "It was a moving story.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v098",
+      "en": "overrated / underrated",
+      "pl": "przereklamowany / niedoceniany",
+      "przyklad": "I think that film is overrated.",
+      "poziom": "PR",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v099",
+      "en": "gripping",
+      "pl": "trzymający w napięciu",
+      "przyklad": "A gripping thriller.",
+      "poziom": "PR",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v100",
+      "en": "thought-provoking",
+      "pl": "skłaniający do myślenia",
+      "przyklad": "It's a thought-provoking documentary.",
+      "poziom": "PR",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v101",
+      "en": "fan / fan base",
+      "pl": "fan / grono fanów",
+      "przyklad": "The band has a huge fan base.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v102",
+      "en": "award / award ceremony",
+      "pl": "nagroda / gala wręczenia nagród",
+      "przyklad": "The award ceremony was on TV.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v103",
+      "en": "be held",
+      "pl": "odbywać się (o wydarzeniu)",
+      "przyklad": "The festival is held every July.",
+      "poziom": "PP",
+      "grupa": "odbior"
+    },
+    {
+      "id": "ang-09-v104",
+      "en": "social media",
+      "pl": "media społecznościowe",
+      "przyklad": "I follow many artists on social media.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v105",
+      "en": "content creator / vlogger",
+      "pl": "twórca treści / vloger",
+      "przyklad": "He's a content creator on YouTube.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v106",
+      "en": "go viral",
+      "pl": "stać się viralem",
+      "przyklad": "The video went viral overnight.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v107",
+      "en": "podcast",
+      "pl": "podcast",
+      "przyklad": "I listen to a history podcast.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v108",
+      "en": "followers / subscribers",
+      "pl": "obserwujący / subskrybenci",
+      "przyklad": "She has a million followers.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v109",
+      "en": "post / upload",
+      "pl": "opublikować / wrzucić",
+      "przyklad": "He uploads a new video every week.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v110",
+      "en": "press / the media",
+      "pl": "prasa / media",
+      "przyklad": "The press wrote a lot about the film.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v111",
+      "en": "headline",
+      "pl": "nagłówek",
+      "przyklad": "The scandal made the headlines.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v112",
+      "en": "fake news",
+      "pl": "fałszywe wiadomości",
+      "przyklad": "Be careful with fake news.",
+      "poziom": "PP",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v113",
+      "en": "copyright / piracy",
+      "pl": "prawa autorskie / piractwo",
+      "przyklad": "Downloading films illegally is piracy.",
+      "poziom": "PR",
+      "grupa": "media"
+    },
+    {
+      "id": "ang-09-v114",
+      "en": "perform → performance, performer",
+      "pl": "rodzina wyrazu: występować",
+      "przyklad": "Her performance was outstanding.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v115",
+      "en": "publish → publication, publisher",
+      "pl": "rodzina wyrazu: wydawać",
+      "przyklad": "The publication of the book was delayed.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v116",
+      "en": "art → artist, artistic, artwork",
+      "pl": "rodzina wyrazu: sztuka",
+      "przyklad": "The artwork is on display.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v117",
+      "en": "favour → favourable, unfavourable, favourite",
+      "pl": "rodzina wyrazu: przychylność",
+      "przyklad": "The reviews were unfavourable.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v118",
+      "en": "entertain → entertainment, entertainer",
+      "pl": "rodzina wyrazu: zabawiać",
+      "przyklad": "Entertainment is a big industry.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v119",
+      "en": "imagine → imagination, imaginative, imaginary",
+      "pl": "rodzina wyrazu: wyobrażać sobie",
+      "przyklad": "An imaginative story.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-09-v120",
+      "en": "create → creation, creator, creative",
+      "pl": "rodzina wyrazu: tworzyć",
+      "przyklad": "The creator of the series.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}

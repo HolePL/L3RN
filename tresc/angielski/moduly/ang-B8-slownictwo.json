@@ -1,0 +1,863 @@
+{
+  "id": "ang-B8-slownictwo",
+  "modul": "ang-B8",
+  "obszar": "phrasal verbs i kolokacje",
+  "hasla": [
+    {
+      "id": "ang-B8-v001",
+      "en": "find out",
+      "pl": "dowiedzieć się",
+      "przyklad": "I found out the truth yesterday.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v002",
+      "en": "look for",
+      "pl": "szukać",
+      "przyklad": "I'm looking for my keys.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v003",
+      "en": "look forward to + -ing",
+      "pl": "nie móc się doczekać",
+      "przyklad": "I'm looking forward to hearing from you.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v004",
+      "en": "look up",
+      "pl": "sprawdzić (w słowniku, w sieci)",
+      "przyklad": "Look the word up online.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v005",
+      "en": "come up with",
+      "pl": "wymyślić (pomysł)",
+      "przyklad": "She came up with a great idea.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v006",
+      "en": "put off",
+      "pl": "odłożyć na później",
+      "przyklad": "Don't put off your homework.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v007",
+      "en": "call off",
+      "pl": "odwołać",
+      "przyklad": "The match was called off.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v008",
+      "en": "take up",
+      "pl": "zacząć (uprawiać hobby)",
+      "przyklad": "I've taken up yoga.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v009",
+      "en": "go on",
+      "pl": "kontynuować; dziać się",
+      "przyklad": "What's going on here?",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v010",
+      "en": "carry on",
+      "pl": "kontynuować",
+      "przyklad": "Carry on, I'm listening.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v011",
+      "en": "figure out",
+      "pl": "rozgryźć, zrozumieć",
+      "przyklad": "I can't figure out this problem.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v012",
+      "en": "give in",
+      "pl": "ustąpić",
+      "przyklad": "Her parents finally gave in.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v013",
+      "en": "get over",
+      "pl": "dojść do siebie po czymś",
+      "przyklad": "It took him months to get over the illness.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v014",
+      "en": "come across",
+      "pl": "natknąć się (przypadkiem)",
+      "przyklad": "I came across an old photo.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v015",
+      "en": "run into",
+      "pl": "wpaść na kogoś (spotkać)",
+      "przyklad": "I ran into my teacher at the mall.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v016",
+      "en": "look down on",
+      "pl": "patrzeć z góry na",
+      "przyklad": "Don't look down on people.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v017",
+      "en": "point out",
+      "pl": "zwrócić uwagę, wskazać",
+      "przyklad": "She pointed out my mistake.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v018",
+      "en": "sort out",
+      "pl": "uporządkować, załatwić",
+      "przyklad": "Let's sort out this problem.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v019",
+      "en": "turn out",
+      "pl": "okazać się",
+      "przyklad": "It turned out that he was right.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v020",
+      "en": "go through",
+      "pl": "przejść przez (trudności); przejrzeć",
+      "przyklad": "She went through a difficult time.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v021",
+      "en": "bring about",
+      "pl": "spowodować",
+      "przyklad": "The internet brought about huge changes.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v022",
+      "en": "deal with",
+      "pl": "radzić sobie z, zajmować się",
+      "przyklad": "How do you deal with stress?",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v023",
+      "en": "slow down",
+      "pl": "zwolnić",
+      "przyklad": "Slow down, you're driving too fast.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v024",
+      "en": "speed up",
+      "pl": "przyspieszyć",
+      "przyklad": "We need to speed up.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v025",
+      "en": "write down",
+      "pl": "zapisać",
+      "przyklad": "Write down the address.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v026",
+      "en": "fill up",
+      "pl": "napełnić (do pełna)",
+      "przyklad": "Fill up the tank, please.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v027",
+      "en": "switch on / off",
+      "pl": "włączyć / wyłączyć",
+      "przyklad": "Switch off your phones, please.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v028",
+      "en": "come back / give back",
+      "pl": "wrócić / oddać",
+      "przyklad": "Give me back my pen!",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v029",
+      "en": "call back",
+      "pl": "oddzwonić",
+      "przyklad": "I'll call you back later.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v030",
+      "en": "think over",
+      "pl": "przemyśleć",
+      "przyklad": "Think it over before you decide.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v031",
+      "en": "run away",
+      "pl": "uciec",
+      "przyklad": "The dog ran away.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v032",
+      "en": "give away",
+      "pl": "rozdać; zdradzić (sekret)",
+      "przyklad": "Don't give away the ending!",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v033",
+      "en": "keep up with",
+      "pl": "nadążać za",
+      "przyklad": "It's hard to keep up with technology.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v034",
+      "en": "show up / turn up",
+      "pl": "pojawić się, przyjść",
+      "przyklad": "Only five people turned up.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v035",
+      "en": "stand out",
+      "pl": "wyróżniać się",
+      "przyklad": "Her red coat stood out in the crowd.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v036",
+      "en": "go off",
+      "pl": "zadzwonić (budzik); wybuchnąć",
+      "przyklad": "My alarm went off at six.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v037",
+      "en": "hand out",
+      "pl": "rozdawać",
+      "przyklad": "The teacher handed out the tests.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v038",
+      "en": "look into",
+      "pl": "zbadać, przyjrzeć się",
+      "przyklad": "The police are looking into the case.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v039",
+      "en": "fall behind",
+      "pl": "zostać w tyle",
+      "przyklad": "I fell behind with my homework.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v040",
+      "en": "end up",
+      "pl": "skończyć (gdzieś, jakoś)",
+      "przyklad": "We ended up sleeping in the car.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v041",
+      "en": "get by",
+      "pl": "dawać sobie radę (z trudem)",
+      "przyklad": "I get by on very little money.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v042",
+      "en": "put on (weight)",
+      "pl": "przytyć",
+      "przyklad": "I put on weight over Christmas.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v043",
+      "en": "take off (success)",
+      "pl": "odnieść nagły sukces",
+      "przyklad": "Her career took off after the film.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v044",
+      "en": "set aside",
+      "pl": "odłożyć (czas, pieniądze)",
+      "przyklad": "Set aside an hour a day for revision.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-B8-v045",
+      "en": "make a noise",
+      "pl": "hałasować",
+      "przyklad": "Don't make a noise.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v046",
+      "en": "make money",
+      "pl": "zarabiać pieniądze",
+      "przyklad": "He makes money by selling photos.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v047",
+      "en": "make an effort",
+      "pl": "starać się, podjąć wysiłek",
+      "przyklad": "Make an effort to be polite.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v048",
+      "en": "make an excuse",
+      "pl": "wymyślić wymówkę",
+      "przyklad": "Stop making excuses!",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v049",
+      "en": "make a phone call",
+      "pl": "zadzwonić",
+      "przyklad": "I need to make a phone call.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v050",
+      "en": "make a promise",
+      "pl": "złożyć obietnicę",
+      "przyklad": "Don't make promises you can't keep.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v051",
+      "en": "make a suggestion",
+      "pl": "zaproponować coś",
+      "przyklad": "Can I make a suggestion?",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v052",
+      "en": "make sure",
+      "pl": "upewnić się",
+      "przyklad": "Make sure you lock the door.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v053",
+      "en": "make fun of",
+      "pl": "naśmiewać się z",
+      "przyklad": "Don't make fun of him.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v054",
+      "en": "make up your mind",
+      "pl": "zdecydować się",
+      "przyklad": "Make up your mind!",
+      "poziom": "PR",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v055",
+      "en": "do homework",
+      "pl": "odrabiać zadanie domowe",
+      "przyklad": "I do my homework after dinner.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v056",
+      "en": "do your best",
+      "pl": "zrobić wszystko, co się da",
+      "przyklad": "Just do your best.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v057",
+      "en": "do sb a favour",
+      "pl": "wyświadczyć komuś przysługę",
+      "przyklad": "Can you do me a favour?",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v058",
+      "en": "do damage / harm",
+      "pl": "wyrządzić szkodę",
+      "przyklad": "The storm did a lot of damage.",
+      "poziom": "PP",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v059",
+      "en": "do research",
+      "pl": "prowadzić badania",
+      "przyklad": "Scientists are doing research on it.",
+      "poziom": "PR",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v060",
+      "en": "do business (with)",
+      "pl": "robić interesy (z)",
+      "przyklad": "We do business with China.",
+      "poziom": "PR",
+      "grupa": "make-do"
+    },
+    {
+      "id": "ang-B8-v061",
+      "en": "have a good time",
+      "pl": "dobrze się bawić",
+      "przyklad": "Did you have a good time?",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v062",
+      "en": "have a look",
+      "pl": "zerknąć",
+      "przyklad": "Can I have a look?",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v063",
+      "en": "have a go",
+      "pl": "spróbować",
+      "przyklad": "Let me have a go!",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v064",
+      "en": "have a word with sb",
+      "pl": "zamienić z kimś słowo",
+      "przyklad": "Can I have a word with you?",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v065",
+      "en": "take a photo",
+      "pl": "zrobić zdjęcie",
+      "przyklad": "Can you take a photo of us?",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v066",
+      "en": "take an exam / pass / fail",
+      "pl": "podchodzić do egzaminu / zdać / oblać",
+      "przyklad": "I'm taking my driving test tomorrow.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v067",
+      "en": "take a break",
+      "pl": "zrobić przerwę",
+      "przyklad": "Let's take a break.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v068",
+      "en": "take care of",
+      "pl": "opiekować się, zająć się",
+      "przyklad": "I'll take care of it.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v069",
+      "en": "take part in",
+      "pl": "brać udział",
+      "przyklad": "I took part in a competition.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v070",
+      "en": "take place",
+      "pl": "odbywać się",
+      "przyklad": "The concert takes place in May.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v071",
+      "en": "take advantage of",
+      "pl": "wykorzystać",
+      "przyklad": "Take advantage of the good weather.",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v072",
+      "en": "take into account",
+      "pl": "wziąć pod uwagę",
+      "przyklad": "Take the cost into account.",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v073",
+      "en": "get ready",
+      "pl": "przygotować się",
+      "przyklad": "Get ready, we're leaving.",
+      "poziom": "PP",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v074",
+      "en": "get rid of",
+      "pl": "pozbyć się",
+      "przyklad": "I need to get rid of old clothes.",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v075",
+      "en": "get on sb's nerves",
+      "pl": "działać komuś na nerwy",
+      "przyklad": "His jokes get on my nerves.",
+      "poziom": "PR",
+      "grupa": "have-take-get"
+    },
+    {
+      "id": "ang-B8-v076",
+      "en": "good at",
+      "pl": "dobry z (czegoś)",
+      "przyklad": "She's good at maths.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v077",
+      "en": "interested in",
+      "pl": "zainteresowany",
+      "przyklad": "I'm interested in history.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v078",
+      "en": "afraid / scared of",
+      "pl": "bać się",
+      "przyklad": "He's afraid of spiders.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v079",
+      "en": "keen on",
+      "pl": "zapalony do",
+      "przyklad": "She's keen on photography.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v080",
+      "en": "fond of",
+      "pl": "lubiący",
+      "przyklad": "I'm fond of old films.",
+      "poziom": "PR",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v081",
+      "en": "responsible for",
+      "pl": "odpowiedzialny za",
+      "przyklad": "Who's responsible for this?",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v082",
+      "en": "similar to / different from",
+      "pl": "podobny do / różny od",
+      "przyklad": "My bag is similar to yours.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v083",
+      "en": "famous for",
+      "pl": "słynący z",
+      "przyklad": "Kraków is famous for its old town.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v084",
+      "en": "married to",
+      "pl": "żonaty z, zamężna z",
+      "przyklad": "She's married to a doctor.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v085",
+      "en": "tired of",
+      "pl": "zmęczony czymś, mający dość",
+      "przyklad": "I'm tired of waiting.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v086",
+      "en": "aware of",
+      "pl": "świadomy",
+      "przyklad": "Are you aware of the risks?",
+      "poziom": "PR",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v087",
+      "en": "depend on",
+      "pl": "zależeć od",
+      "przyklad": "It depends on the weather.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v088",
+      "en": "believe in",
+      "pl": "wierzyć w",
+      "przyklad": "Do you believe in ghosts?",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v089",
+      "en": "apologise for",
+      "pl": "przepraszać za",
+      "przyklad": "I apologise for being late.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v090",
+      "en": "agree with sb / on sth",
+      "pl": "zgadzać się z kimś / co do czegoś",
+      "przyklad": "I agree with you.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v091",
+      "en": "succeed in + -ing",
+      "pl": "odnieść sukces w, zdołać",
+      "przyklad": "She succeeded in passing the exam.",
+      "poziom": "PR",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v092",
+      "en": "insist on + -ing",
+      "pl": "nalegać na",
+      "przyklad": "He insisted on paying.",
+      "poziom": "PR",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v093",
+      "en": "suffer from",
+      "pl": "cierpieć na",
+      "przyklad": "Many people suffer from allergies.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v094",
+      "en": "consist of",
+      "pl": "składać się z",
+      "przyklad": "The test consists of five parts.",
+      "poziom": "PR",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v095",
+      "en": "wait for",
+      "pl": "czekać na",
+      "przyklad": "I'm waiting for the bus.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v096",
+      "en": "complain about",
+      "pl": "narzekać na, skarżyć się na",
+      "przyklad": "She complained about the food.",
+      "poziom": "PP",
+      "grupa": "przyimki"
+    },
+    {
+      "id": "ang-B8-v097",
+      "en": "heavy rain / heavy traffic",
+      "pl": "ulewa / duży ruch",
+      "przyklad": "Heavy traffic made us late.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v098",
+      "en": "commit a crime",
+      "pl": "popełnić przestępstwo",
+      "przyklad": "He committed a serious crime.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v099",
+      "en": "give / deliver a speech",
+      "pl": "wygłosić przemówienie",
+      "przyklad": "The head gave a speech.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v100",
+      "en": "tell a lie / the truth",
+      "pl": "skłamać / powiedzieć prawdę",
+      "przyklad": "Always tell the truth.",
+      "poziom": "PP",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v101",
+      "en": "crucial / vital",
+      "pl": "kluczowy / niezbędny",
+      "przyklad": "Sleep is vital for health.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v102",
+      "en": "raise awareness",
+      "pl": "zwiększać świadomość",
+      "przyklad": "The campaign raises awareness of recycling.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v103",
+      "en": "break the ice",
+      "pl": "przełamać lody",
+      "przyklad": "A joke helped break the ice.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v104",
+      "en": "once in a blue moon",
+      "pl": "raz na ruski rok",
+      "przyklad": "I go to the cinema once in a blue moon.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v105",
+      "en": "hit the books",
+      "pl": "wziąć się do nauki",
+      "przyklad": "I have to hit the books tonight.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v106",
+      "en": "under the weather",
+      "pl": "nie najlepiej się czuć",
+      "przyklad": "I'm feeling a bit under the weather.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    },
+    {
+      "id": "ang-B8-v107",
+      "en": "a blessing in disguise",
+      "pl": "szczęście w nieszczęściu",
+      "przyklad": "Missing the bus was a blessing in disguise.",
+      "poziom": "PR",
+      "grupa": "kolokacje"
+    }
+  ]
+}
