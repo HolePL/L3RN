@@ -1,0 +1,1031 @@
+{
+  "id": "ang-08-slownictwo",
+  "modul": "ang-08",
+  "obszar": "podróżowanie i turystyka",
+  "hasla": [
+    {
+      "id": "ang-08-v01",
+      "en": "trip",
+      "pl": "wyjazd, wycieczka (z powrotem)",
+      "przyklad": "We went on a school trip to Kraków.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v02",
+      "en": "journey",
+      "pl": "podróż, droga (z A do B)",
+      "przyklad": "The journey took six hours.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v03",
+      "en": "travel (v) / travelling (n)",
+      "pl": "podróżować / podróżowanie",
+      "przyklad": "I love travelling by train.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v04",
+      "en": "voyage",
+      "pl": "podróż morska lub kosmiczna",
+      "przyklad": "The Titanic sank on its first voyage.",
+      "poziom": "PR",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v05",
+      "en": "excursion",
+      "pl": "wycieczka (zorganizowana)",
+      "przyklad": "The price includes an excursion to the islands.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v06",
+      "en": "sightseeing / go sightseeing",
+      "pl": "zwiedzanie / zwiedzać",
+      "przyklad": "We went sightseeing in Rome.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v07",
+      "en": "package holiday",
+      "pl": "wczasy zorganizowane (z biura podróży)",
+      "przyklad": "A package holiday includes flights and hotel.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v08",
+      "en": "city break",
+      "pl": "krótki wyjazd do miasta",
+      "przyklad": "We had a city break in Vienna.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v09",
+      "en": "backpacking",
+      "pl": "podróżowanie z plecakiem",
+      "przyklad": "He went backpacking around Asia.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v10",
+      "en": "hitchhike",
+      "pl": "jechać autostopem",
+      "przyklad": "It's not safe to hitchhike alone.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v11",
+      "en": "go on holiday (BrE) / vacation (AmE)",
+      "pl": "jechać na wakacje",
+      "przyklad": "We're going on holiday in July.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v12",
+      "en": "abroad / go abroad",
+      "pl": "za granicą / wyjechać za granicę",
+      "przyklad": "Have you ever been abroad?",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v13",
+      "en": "destination",
+      "pl": "cel podróży",
+      "przyklad": "Croatia is a popular destination.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v14",
+      "en": "tourist / tourism",
+      "pl": "turysta / turystyka",
+      "przyklad": "Tourism is important for the economy.",
+      "poziom": "PP",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v15",
+      "en": "sightseer",
+      "pl": "osoba zwiedzająca",
+      "przyklad": "The square was full of sightseers.",
+      "poziom": "PR",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v16",
+      "en": "wanderlust",
+      "pl": "pasja podróżowania",
+      "przyklad": "Her wanderlust took her to 40 countries.",
+      "poziom": "PR",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v17",
+      "en": "round-the-world trip",
+      "pl": "podróż dookoła świata",
+      "przyklad": "They're saving for a round-the-world trip.",
+      "poziom": "PR",
+      "grupa": "podroze"
+    },
+    {
+      "id": "ang-08-v18",
+      "en": "book / make a booking",
+      "pl": "rezerwować / dokonać rezerwacji",
+      "przyklad": "I booked a room for two nights.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v19",
+      "en": "reservation",
+      "pl": "rezerwacja",
+      "przyklad": "I have a reservation under the name Nowak.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v20",
+      "en": "itinerary",
+      "pl": "plan podróży",
+      "przyklad": "Our itinerary includes three cities.",
+      "poziom": "PR",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v21",
+      "en": "single / return ticket (BrE)",
+      "pl": "bilet w jedną stronę / powrotny",
+      "przyklad": "A return ticket to Leeds, please.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v22",
+      "en": "one-way / round-trip ticket (AmE)",
+      "pl": "bilet w jedną stronę / powrotny (AmE)",
+      "przyklad": "A one-way ticket is cheaper.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v23",
+      "en": "fare",
+      "pl": "opłata za przejazd",
+      "przyklad": "Bus fares have gone up.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v24",
+      "en": "fully booked",
+      "pl": "brak wolnych miejsc",
+      "przyklad": "Sorry, we're fully booked.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v25",
+      "en": "vacancy / no vacancies",
+      "pl": "wolny pokój / brak wolnych pokoi",
+      "przyklad": "The sign said 'No vacancies'.",
+      "poziom": "PR",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v26",
+      "en": "cancel / cancellation",
+      "pl": "odwołać / odwołanie",
+      "przyklad": "Our flight was cancelled.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v27",
+      "en": "brochure",
+      "pl": "folder, broszura",
+      "przyklad": "I picked up a brochure about Malta.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v28",
+      "en": "guidebook",
+      "pl": "przewodnik (książka)",
+      "przyklad": "The guidebook recommends this café.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v29",
+      "en": "passport / ID card",
+      "pl": "paszport / dowód osobisty",
+      "przyklad": "You can travel in the EU with an ID card.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v30",
+      "en": "visa",
+      "pl": "wiza",
+      "przyklad": "Do I need a visa to visit the USA?",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v31",
+      "en": "valid / expire",
+      "pl": "ważny / tracić ważność",
+      "przyklad": "My passport expires next month.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v32",
+      "en": "travel insurance",
+      "pl": "ubezpieczenie podróżne",
+      "przyklad": "Don't forget to buy travel insurance.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v33",
+      "en": "currency / exchange money",
+      "pl": "waluta / wymienić pieniądze",
+      "przyklad": "We exchanged money at the airport.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v34",
+      "en": "pack / unpack / luggage",
+      "pl": "pakować / rozpakować / bagaż",
+      "przyklad": "I haven't packed yet.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v35",
+      "en": "last-minute deal",
+      "pl": "oferta last minute",
+      "przyklad": "We got a last-minute deal to Egypt.",
+      "poziom": "PP",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v36",
+      "en": "peak / off-peak season",
+      "pl": "szczyt / poza sezonem",
+      "przyklad": "It's cheaper to travel off-peak.",
+      "poziom": "PR",
+      "grupa": "rezerwacja"
+    },
+    {
+      "id": "ang-08-v37",
+      "en": "check in / check-in desk",
+      "pl": "odprawić się / stanowisko odprawy",
+      "przyklad": "Check in two hours before the flight.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v38",
+      "en": "boarding pass",
+      "pl": "karta pokładowa",
+      "przyklad": "Show your boarding pass at the gate.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v39",
+      "en": "gate",
+      "pl": "wyjście (do samolotu)",
+      "przyklad": "Our flight boards from gate 12.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v40",
+      "en": "departure lounge",
+      "pl": "hala odlotów",
+      "przyklad": "We waited in the departure lounge.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v41",
+      "en": "departures / arrivals",
+      "pl": "odloty / przyloty",
+      "przyklad": "Meet me at arrivals.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v42",
+      "en": "hand luggage / hold luggage",
+      "pl": "bagaż podręczny / rejestrowany",
+      "przyklad": "Liquids aren't allowed in hand luggage.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v43",
+      "en": "baggage reclaim",
+      "pl": "odbiór bagażu",
+      "przyklad": "Our bags never arrived at baggage reclaim.",
+      "poziom": "PR",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v44",
+      "en": "security check",
+      "pl": "kontrola bezpieczeństwa",
+      "przyklad": "The security check took ages.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v45",
+      "en": "customs",
+      "pl": "cło, odprawa celna",
+      "przyklad": "We went through customs quickly.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v46",
+      "en": "passport control",
+      "pl": "kontrola paszportowa",
+      "przyklad": "There was a long queue at passport control.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v47",
+      "en": "board / boarding",
+      "pl": "wsiadać na pokład / wejście na pokład",
+      "przyklad": "Passengers are now boarding.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v48",
+      "en": "take off / land",
+      "pl": "startować / lądować",
+      "przyklad": "The plane took off on time.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v49",
+      "en": "delay / be delayed",
+      "pl": "opóźnienie / być opóźnionym",
+      "przyklad": "The flight was delayed by an hour.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v50",
+      "en": "flight attendant",
+      "pl": "steward, stewardesa",
+      "przyklad": "The flight attendant served drinks.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v51",
+      "en": "aisle / window seat",
+      "pl": "miejsce przy przejściu / przy oknie",
+      "przyklad": "Can I have a window seat?",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v52",
+      "en": "connecting flight",
+      "pl": "lot przesiadkowy",
+      "przyklad": "I nearly missed my connecting flight.",
+      "poziom": "PR",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v53",
+      "en": "budget airline",
+      "pl": "tanie linie lotnicze",
+      "przyklad": "Budget airlines charge for everything.",
+      "poziom": "PP",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v54",
+      "en": "jet lag",
+      "pl": "zmęczenie po zmianie strefy czasowej",
+      "przyklad": "I had terrible jet lag after New York.",
+      "poziom": "PR",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v55",
+      "en": "duty-free",
+      "pl": "strefa bezcłowa; bezcłowy",
+      "przyklad": "She bought perfume in duty-free.",
+      "poziom": "PR",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v56",
+      "en": "turbulence",
+      "pl": "turbulencje",
+      "przyklad": "There was some turbulence over the Alps.",
+      "poziom": "PR",
+      "grupa": "lotnisko"
+    },
+    {
+      "id": "ang-08-v57",
+      "en": "platform",
+      "pl": "peron",
+      "przyklad": "The train leaves from platform 3.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v58",
+      "en": "carriage",
+      "pl": "wagon",
+      "przyklad": "Our seats are in carriage C.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v59",
+      "en": "timetable",
+      "pl": "rozkład jazdy",
+      "przyklad": "Check the timetable online.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v60",
+      "en": "coach",
+      "pl": "autokar",
+      "przyklad": "We went to Berlin by coach.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v61",
+      "en": "catch / miss a train",
+      "pl": "zdążyć na pociąg / spóźnić się na pociąg",
+      "przyklad": "We ran to catch the train.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v62",
+      "en": "get on / get off",
+      "pl": "wsiadać / wysiadać (autobus, pociąg)",
+      "przyklad": "Get off at the next stop.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v63",
+      "en": "get in / get out of a car",
+      "pl": "wsiadać / wysiadać z samochodu",
+      "przyklad": "Get in the car, we're late.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v64",
+      "en": "ferry",
+      "pl": "prom",
+      "przyklad": "We took the ferry to Sweden.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v65",
+      "en": "cruise",
+      "pl": "rejs wycieczkowy",
+      "przyklad": "They went on a Mediterranean cruise.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v66",
+      "en": "traffic jam",
+      "pl": "korek",
+      "przyklad": "We were stuck in a traffic jam for an hour.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v67",
+      "en": "rush hour",
+      "pl": "godziny szczytu",
+      "przyklad": "Avoid driving in rush hour.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v68",
+      "en": "petrol station (BrE) / gas station (AmE)",
+      "pl": "stacja benzynowa",
+      "przyklad": "Let's stop at the next petrol station.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v69",
+      "en": "motorway (BrE) / highway (AmE)",
+      "pl": "autostrada",
+      "przyklad": "Take the motorway to Gdańsk.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v70",
+      "en": "hire / rent a car",
+      "pl": "wynająć samochód",
+      "przyklad": "We hired a car at the airport.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v71",
+      "en": "speed limit",
+      "pl": "ograniczenie prędkości",
+      "przyklad": "The speed limit here is 50.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v72",
+      "en": "pedestrian",
+      "pl": "pieszy",
+      "przyklad": "This street is for pedestrians only.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v73",
+      "en": "route",
+      "pl": "trasa",
+      "przyklad": "We chose the scenic route.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v74",
+      "en": "sat nav / GPS",
+      "pl": "nawigacja samochodowa",
+      "przyklad": "The sat nav sent us the wrong way.",
+      "poziom": "PP",
+      "grupa": "transport"
+    },
+    {
+      "id": "ang-08-v75",
+      "en": "accommodation",
+      "pl": "zakwaterowanie (niepoliczalne w BrE)",
+      "przyklad": "Accommodation in Paris is expensive.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v76",
+      "en": "hostel / youth hostel",
+      "pl": "hostel / schronisko młodzieżowe",
+      "przyklad": "We stayed in a youth hostel.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v77",
+      "en": "guest house / B&B",
+      "pl": "pensjonat",
+      "przyklad": "The B&B served a great breakfast.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v78",
+      "en": "campsite",
+      "pl": "kemping (miejsce)",
+      "przyklad": "The campsite is next to a lake.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v79",
+      "en": "go camping / pitch a tent",
+      "pl": "jechać pod namiot / rozbić namiot",
+      "przyklad": "We pitched our tent by the river.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v80",
+      "en": "single / double / twin room",
+      "pl": "pokój jedno-/dwuosobowy z łóżkiem małżeńskim / z dwoma łóżkami",
+      "przyklad": "I'd like a twin room, please.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v81",
+      "en": "half board / full board",
+      "pl": "dwa posiłki / pełne wyżywienie",
+      "przyklad": "The price includes half board.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v82",
+      "en": "all-inclusive",
+      "pl": "all inclusive (wszystko w cenie)",
+      "przyklad": "We stayed in an all-inclusive resort.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v83",
+      "en": "sea view",
+      "pl": "widok na morze",
+      "przyklad": "Our room had a sea view.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v84",
+      "en": "reception (desk)",
+      "pl": "recepcja",
+      "przyklad": "Leave your key at reception.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v85",
+      "en": "check out (of a hotel)",
+      "pl": "wymeldować się",
+      "przyklad": "We have to check out by 11.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v86",
+      "en": "resort",
+      "pl": "kurort, ośrodek wypoczynkowy",
+      "przyklad": "Zakopane is a popular ski resort.",
+      "poziom": "PP",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v87",
+      "en": "self-catering",
+      "pl": "z własnym wyżywieniem (z aneksem kuchennym)",
+      "przyklad": "A self-catering flat is cheaper.",
+      "poziom": "PR",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v88",
+      "en": "holiday let / holiday rental",
+      "pl": "kwatera wakacyjna do wynajęcia",
+      "przyklad": "We found a holiday rental online.",
+      "poziom": "PR",
+      "grupa": "zakwaterowanie"
+    },
+    {
+      "id": "ang-08-v89",
+      "en": "landmark",
+      "pl": "charakterystyczny obiekt, symbol miejsca",
+      "przyklad": "Big Ben is London's best-known landmark.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v90",
+      "en": "tourist attraction",
+      "pl": "atrakcja turystyczna",
+      "przyklad": "The castle is the main tourist attraction.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v91",
+      "en": "guided tour / tour guide",
+      "pl": "wycieczka z przewodnikiem / przewodnik",
+      "przyklad": "We took a guided tour of the old town.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v92",
+      "en": "souvenir",
+      "pl": "pamiątka",
+      "przyklad": "I bought a magnet as a souvenir.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v93",
+      "en": "tourist trap",
+      "pl": "pułapka na turystów",
+      "przyklad": "That restaurant is a real tourist trap.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v94",
+      "en": "off the beaten track",
+      "pl": "z dala od utartych szlaków",
+      "przyklad": "We found a village off the beaten track.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v95",
+      "en": "breathtaking / stunning",
+      "pl": "zapierający dech / oszałamiający",
+      "przyklad": "The view was breathtaking.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v96",
+      "en": "packed / heaving",
+      "pl": "zatłoczony, pełen ludzi",
+      "przyklad": "The beach was packed with tourists.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v97",
+      "en": "picturesque",
+      "pl": "malowniczy",
+      "przyklad": "It's a picturesque fishing village.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v98",
+      "en": "World Heritage Site",
+      "pl": "obiekt światowego dziedzictwa (UNESCO)",
+      "przyklad": "Wieliczka is a World Heritage Site.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v99",
+      "en": "local / locals",
+      "pl": "miejscowy / miejscowi",
+      "przyklad": "Ask the locals for a good restaurant.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v100",
+      "en": "map / get lost",
+      "pl": "mapa / zgubić się",
+      "przyklad": "We got lost without a map.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v101",
+      "en": "hiking trail",
+      "pl": "szlak turystyczny (pieszy)",
+      "przyklad": "The hiking trail goes to the top.",
+      "poziom": "PP",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v102",
+      "en": "ecotourism / sustainable travel",
+      "pl": "ekoturystyka / zrównoważone podróżowanie",
+      "przyklad": "Ecotourism protects local nature.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v103",
+      "en": "overtourism",
+      "pl": "nadmierna turystyka",
+      "przyklad": "Venice suffers from overtourism.",
+      "poziom": "PR",
+      "grupa": "zwiedzanie"
+    },
+    {
+      "id": "ang-08-v104",
+      "en": "lose luggage / lost property",
+      "pl": "zgubić bagaż / biuro rzeczy znalezionych",
+      "przyklad": "The airline lost my luggage.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v105",
+      "en": "be stranded",
+      "pl": "utknąć (bez możliwości powrotu)",
+      "przyklad": "We were stranded at the airport overnight.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v106",
+      "en": "pickpocket",
+      "pl": "kieszonkowiec",
+      "przyklad": "Watch out for pickpockets on the metro.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v107",
+      "en": "sunburn / get sunburnt",
+      "pl": "oparzenie słoneczne / spiec się",
+      "przyklad": "I got sunburnt on the first day.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v108",
+      "en": "food poisoning",
+      "pl": "zatrucie pokarmowe",
+      "przyklad": "He got food poisoning from the seafood.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v109",
+      "en": "strike",
+      "pl": "strajk",
+      "przyklad": "Flights were cancelled because of a strike.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v110",
+      "en": "embassy",
+      "pl": "ambasada",
+      "przyklad": "If you lose your passport, go to the embassy.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v111",
+      "en": "language barrier",
+      "pl": "bariera językowa",
+      "przyklad": "We used gestures to overcome the language barrier.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-08-v112",
+      "en": "set off / set out",
+      "pl": "wyruszyć",
+      "przyklad": "We set off at dawn.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v113",
+      "en": "get away",
+      "pl": "wyrwać się (na wypoczynek)",
+      "przyklad": "I need to get away for a few days.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v114",
+      "en": "see sb off",
+      "pl": "odprowadzić kogoś (na dworzec, lotnisko)",
+      "przyklad": "My parents saw me off at the airport.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v115",
+      "en": "pick sb up / drop sb off",
+      "pl": "odebrać kogoś / podrzucić kogoś",
+      "przyklad": "Can you drop me off at the station?",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v116",
+      "en": "stop over / stopover",
+      "pl": "zatrzymać się po drodze / międzylądowanie",
+      "przyklad": "We had a stopover in Dubai.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v117",
+      "en": "hold up / holdup",
+      "pl": "opóźnić / opóźnienie",
+      "przyklad": "We were held up by roadworks.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v118",
+      "en": "look around",
+      "pl": "rozejrzeć się, pozwiedzać",
+      "przyklad": "Let's look around the old town.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v119",
+      "en": "travel light",
+      "pl": "podróżować z małym bagażem",
+      "przyklad": "I always travel light.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v120",
+      "en": "hit the road",
+      "pl": "ruszać w drogę",
+      "przyklad": "It's late, let's hit the road.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v121",
+      "en": "itchy feet",
+      "pl": "chęć ciągłego podróżowania",
+      "przyklad": "After a month at home I get itchy feet.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-08-v122",
+      "en": "depart → departure",
+      "pl": "rodzina wyrazu: odjeżdżać",
+      "przyklad": "Departure is at 9 a.m.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v123",
+      "en": "arrive → arrival",
+      "pl": "rodzina wyrazu: przyjeżdżać",
+      "przyklad": "On arrival, go to reception.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v124",
+      "en": "accommodate → accommodation",
+      "pl": "rodzina wyrazu: zakwaterować",
+      "przyklad": "The hotel can accommodate 200 guests.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v125",
+      "en": "tour → tourist, tourism, touristy",
+      "pl": "rodzina wyrazu: wycieczka",
+      "przyklad": "The town has become very touristy.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v126",
+      "en": "explore → exploration, explorer",
+      "pl": "rodzina wyrazu: badać, odkrywać",
+      "przyklad": "Polar exploration is dangerous.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v127",
+      "en": "destine → destination",
+      "pl": "rodzina wyrazu: przeznaczyć",
+      "przyklad": "We finally reached our destination.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-08-v128",
+      "en": "help → helpful, unhelpful, helpless",
+      "pl": "rodzina wyrazu: pomoc",
+      "przyklad": "The staff were very unhelpful.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}
