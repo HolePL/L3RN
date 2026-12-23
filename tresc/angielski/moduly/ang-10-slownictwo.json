@@ -1,0 +1,839 @@
+{
+  "id": "ang-10-slownictwo",
+  "modul": "ang-10",
+  "obszar": "sport",
+  "hasla": [
+    {
+      "id": "ang-10-v001",
+      "en": "athletics",
+      "pl": "lekkoatletyka",
+      "przyklad": "She does athletics at school.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v002",
+      "en": "gymnastics",
+      "pl": "gimnastyka",
+      "przyklad": "Gymnastics requires great flexibility.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v003",
+      "en": "martial arts",
+      "pl": "sztuki walki",
+      "przyklad": "Karate and judo are martial arts.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v004",
+      "en": "extreme sports",
+      "pl": "sporty ekstremalne",
+      "przyklad": "Bungee jumping is an extreme sport.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v005",
+      "en": "team sport / individual sport",
+      "pl": "sport drużynowy / indywidualny",
+      "przyklad": "I prefer team sports.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v006",
+      "en": "weightlifting",
+      "pl": "podnoszenie ciężarów",
+      "przyklad": "Weightlifting builds strength.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v007",
+      "en": "cycling / cyclist",
+      "pl": "kolarstwo / kolarz",
+      "przyklad": "Cycling is popular in the Netherlands.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v008",
+      "en": "rowing / sailing",
+      "pl": "wioślarstwo / żeglarstwo",
+      "przyklad": "We went sailing on the Masurian lakes.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v009",
+      "en": "figure skating",
+      "pl": "łyżwiarstwo figurowe",
+      "przyklad": "Figure skating looks so elegant.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v010",
+      "en": "ski jumping",
+      "pl": "skoki narciarskie",
+      "przyklad": "Ski jumping is very popular in Poland.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v011",
+      "en": "climbing / rock climbing",
+      "pl": "wspinaczka / wspinaczka skałkowa",
+      "przyklad": "Rock climbing needs strong fingers.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v012",
+      "en": "horse riding",
+      "pl": "jazda konna",
+      "przyklad": "I go horse riding at weekends.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v013",
+      "en": "archery / fencing",
+      "pl": "łucznictwo / szermierka",
+      "przyklad": "Fencing is an Olympic sport.",
+      "poziom": "PR",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v014",
+      "en": "snowboarding / surfing",
+      "pl": "snowboard / surfing",
+      "przyklad": "I want to learn surfing.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v015",
+      "en": "Olympic Games / Paralympics",
+      "pl": "igrzyska olimpijskie / paraolimpiada",
+      "przyklad": "She competed in the Paralympics.",
+      "poziom": "PP",
+      "grupa": "dyscypliny"
+    },
+    {
+      "id": "ang-10-v016",
+      "en": "pitch",
+      "pl": "boisko (piłkarskie)",
+      "przyklad": "The players ran onto the pitch.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v017",
+      "en": "court",
+      "pl": "kort, boisko (tenis, koszykówka)",
+      "przyklad": "The tennis court was wet.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v018",
+      "en": "track",
+      "pl": "bieżnia, tor",
+      "przyklad": "We ran four laps of the track.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v019",
+      "en": "stadium",
+      "pl": "stadion",
+      "przyklad": "The stadium holds 50,000 fans.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v020",
+      "en": "swimming pool",
+      "pl": "basen",
+      "przyklad": "The swimming pool is open till 10.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v021",
+      "en": "ice rink",
+      "pl": "lodowisko",
+      "przyklad": "Let's go to the ice rink.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v022",
+      "en": "slope",
+      "pl": "stok",
+      "przyklad": "The slope was too steep for beginners.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v023",
+      "en": "ring",
+      "pl": "ring",
+      "przyklad": "The boxers entered the ring.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v024",
+      "en": "changing room",
+      "pl": "szatnia",
+      "przyklad": "Leave your bag in the changing room.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v025",
+      "en": "racket / bat",
+      "pl": "rakieta / kij (np. do krykieta)",
+      "przyklad": "I broke my tennis racket.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v026",
+      "en": "goggles / helmet",
+      "pl": "okulary pływackie, gogle / kask",
+      "przyklad": "Always wear a helmet.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v027",
+      "en": "trainers (BrE) / sneakers (AmE)",
+      "pl": "buty sportowe",
+      "przyklad": "I need new trainers.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v028",
+      "en": "net / goal",
+      "pl": "siatka / bramka",
+      "przyklad": "The ball hit the net.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v029",
+      "en": "whistle",
+      "pl": "gwizdek",
+      "przyklad": "The referee blew his whistle.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v030",
+      "en": "equipment / gear",
+      "pl": "sprzęt",
+      "przyklad": "Climbing gear is expensive.",
+      "poziom": "PP",
+      "grupa": "miejsca-sprzet"
+    },
+    {
+      "id": "ang-10-v031",
+      "en": "athlete",
+      "pl": "sportowiec, lekkoatleta",
+      "przyklad": "Athletes train every day.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v032",
+      "en": "coach",
+      "pl": "trener",
+      "przyklad": "Our coach is very strict.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v033",
+      "en": "referee / umpire",
+      "pl": "sędzia (piłka) / sędzia (tenis)",
+      "przyklad": "The referee showed a red card.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v034",
+      "en": "opponent / rival",
+      "pl": "przeciwnik / rywal",
+      "przyklad": "She shook hands with her opponent.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v035",
+      "en": "spectator / crowd",
+      "pl": "widz / tłum kibiców",
+      "przyklad": "The crowd went wild.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v036",
+      "en": "supporter / fan",
+      "pl": "kibic",
+      "przyklad": "Supporters sang during the match.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v037",
+      "en": "champion / runner-up",
+      "pl": "mistrz / wicemistrz",
+      "przyklad": "He was the runner-up in 2024.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v038",
+      "en": "amateur / professional",
+      "pl": "amator / zawodowiec",
+      "przyklad": "He turned professional at 18.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v039",
+      "en": "goalkeeper / striker / defender",
+      "pl": "bramkarz / napastnik / obrońca",
+      "przyklad": "The goalkeeper saved a penalty.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v040",
+      "en": "captain",
+      "pl": "kapitan",
+      "przyklad": "She's the captain of the team.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v041",
+      "en": "teammate",
+      "pl": "kolega z drużyny",
+      "przyklad": "My teammates support me.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v042",
+      "en": "physiotherapist / physio",
+      "pl": "fizjoterapeuta",
+      "przyklad": "The physio treated my knee.",
+      "poziom": "PP",
+      "grupa": "ludzie"
+    },
+    {
+      "id": "ang-10-v043",
+      "en": "competition / compete",
+      "pl": "zawody / rywalizować",
+      "przyklad": "Over 200 athletes competed.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v044",
+      "en": "tournament / championship",
+      "pl": "turniej / mistrzostwa",
+      "przyklad": "The European Championship starts in June.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v045",
+      "en": "league / cup",
+      "pl": "liga / puchar",
+      "przyklad": "They're top of the league.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v046",
+      "en": "match / game",
+      "pl": "mecz",
+      "przyklad": "We watched the match on TV.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v047",
+      "en": "semi-final / final",
+      "pl": "półfinał / finał",
+      "przyklad": "They lost in the semi-final.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v048",
+      "en": "score (n, v)",
+      "pl": "wynik / zdobyć (punkt, bramkę)",
+      "przyklad": "What's the score? He scored twice.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v049",
+      "en": "draw (v: drew, drawn)",
+      "pl": "remis / zremisować",
+      "przyklad": "The match ended in a draw.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v050",
+      "en": "win / beat",
+      "pl": "wygrać (mecz) / pokonać (przeciwnika)",
+      "przyklad": "We beat them 3–1.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v051",
+      "en": "lose / defeat",
+      "pl": "przegrać / porażka",
+      "przyklad": "It was a painful defeat.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v052",
+      "en": "break a record / set a record",
+      "pl": "pobić rekord / ustanowić rekord",
+      "przyklad": "She broke the world record.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v053",
+      "en": "gold / silver / bronze medal",
+      "pl": "złoty / srebrny / brązowy medal",
+      "przyklad": "Poland won a bronze medal.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v054",
+      "en": "qualify (for)",
+      "pl": "zakwalifikować się (do)",
+      "przyklad": "They qualified for the World Cup.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v055",
+      "en": "knock out / be knocked out",
+      "pl": "wyeliminować / odpaść",
+      "przyklad": "We were knocked out in the first round.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v056",
+      "en": "penalty / penalty shoot-out",
+      "pl": "rzut karny / seria rzutów karnych",
+      "przyklad": "They won on penalties.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v057",
+      "en": "extra time / injury time",
+      "pl": "dogrywka / doliczony czas",
+      "przyklad": "He scored in injury time.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v058",
+      "en": "half-time",
+      "pl": "przerwa (w połowie meczu)",
+      "przyklad": "It was 1–0 at half-time.",
+      "poziom": "PP",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v059",
+      "en": "home game / away game",
+      "pl": "mecz u siebie / na wyjeździe",
+      "przyklad": "We lost our away game.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v060",
+      "en": "underdog",
+      "pl": "skazany na porażkę, słabszy",
+      "przyklad": "The underdogs won the cup!",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v061",
+      "en": "neck and neck",
+      "pl": "łeb w łeb",
+      "przyklad": "The runners were neck and neck.",
+      "poziom": "PR",
+      "grupa": "zawody"
+    },
+    {
+      "id": "ang-10-v062",
+      "en": "work out / workout",
+      "pl": "ćwiczyć / trening",
+      "przyklad": "I work out three times a week.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v063",
+      "en": "warm up / cool down",
+      "pl": "rozgrzać się / schłodzić się (po wysiłku)",
+      "przyklad": "Always warm up before running.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v064",
+      "en": "stretch",
+      "pl": "rozciągać się",
+      "przyklad": "Stretch after every workout.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v065",
+      "en": "keep fit / be in shape",
+      "pl": "utrzymywać formę / być w formie",
+      "przyklad": "Swimming helps me keep fit.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v066",
+      "en": "fitness / stamina",
+      "pl": "sprawność / wytrzymałość",
+      "przyklad": "Running builds stamina.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v067",
+      "en": "strength / flexibility",
+      "pl": "siła / gibkość",
+      "przyklad": "Yoga improves flexibility.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v068",
+      "en": "personal best",
+      "pl": "rekord życiowy",
+      "przyklad": "I set a personal best in the 5K.",
+      "poziom": "PR",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v069",
+      "en": "lap",
+      "pl": "okrążenie",
+      "przyklad": "He ran ten laps.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v070",
+      "en": "sit-ups / push-ups",
+      "pl": "brzuszki / pompki",
+      "przyklad": "Do 20 push-ups.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v071",
+      "en": "training session",
+      "pl": "trening, zajęcia",
+      "przyklad": "We have two training sessions a week.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v072",
+      "en": "sweat",
+      "pl": "pocić się; pot",
+      "przyklad": "I was sweating after the run.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v073",
+      "en": "out of breath",
+      "pl": "bez tchu, zdyszany",
+      "przyklad": "I was out of breath after the stairs.",
+      "poziom": "PP",
+      "grupa": "trening"
+    },
+    {
+      "id": "ang-10-v074",
+      "en": "injury / get injured",
+      "pl": "kontuzja / doznać kontuzji",
+      "przyklad": "He got injured in the first half.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v075",
+      "en": "sprain an ankle",
+      "pl": "skręcić kostkę",
+      "przyklad": "I sprained my ankle playing volleyball.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v076",
+      "en": "pull a muscle",
+      "pl": "naciągnąć mięsień",
+      "przyklad": "She pulled a muscle in training.",
+      "poziom": "PR",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v077",
+      "en": "break a leg / broken arm",
+      "pl": "złamać nogę / złamana ręka",
+      "przyklad": "He broke his leg skiing.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v078",
+      "en": "bruise",
+      "pl": "siniak",
+      "przyklad": "I've got a big bruise on my knee.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v079",
+      "en": "recover / recovery",
+      "pl": "dochodzić do zdrowia / powrót do zdrowia",
+      "przyklad": "Her recovery took six months.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v080",
+      "en": "be out (for weeks)",
+      "pl": "pauzować (przez tygodnie)",
+      "przyklad": "He'll be out for six weeks.",
+      "poziom": "PR",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v081",
+      "en": "bandage / plaster cast",
+      "pl": "bandaż / gips",
+      "przyklad": "My arm is in a plaster cast.",
+      "poziom": "PP",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v082",
+      "en": "concussion",
+      "pl": "wstrząśnienie mózgu",
+      "przyklad": "The boxer suffered a concussion.",
+      "poziom": "PR",
+      "grupa": "kontuzje"
+    },
+    {
+      "id": "ang-10-v083",
+      "en": "fair play",
+      "pl": "uczciwa gra",
+      "przyklad": "Fair play is more important than winning.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v084",
+      "en": "doping / performance-enhancing drugs",
+      "pl": "doping / środki dopingujące",
+      "przyklad": "He was banned for doping.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v085",
+      "en": "be banned / disqualified",
+      "pl": "zostać zawieszonym / zdyskwalifikowanym",
+      "przyklad": "She was disqualified for a false start.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v086",
+      "en": "hooligan / hooliganism",
+      "pl": "chuligan / chuligaństwo stadionowe",
+      "przyklad": "Hooligans attacked the police.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v087",
+      "en": "sponsor / sponsorship",
+      "pl": "sponsor / sponsoring",
+      "przyklad": "The team has a new sponsor.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v088",
+      "en": "team spirit",
+      "pl": "duch drużyny",
+      "przyklad": "Our team spirit is amazing.",
+      "poziom": "PP",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v089",
+      "en": "sportsmanship",
+      "pl": "postawa sportowa",
+      "przyklad": "He showed great sportsmanship.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v090",
+      "en": "prize money",
+      "pl": "nagroda pieniężna",
+      "przyklad": "The prize money is huge.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v091",
+      "en": "transfer fee",
+      "pl": "kwota transferu",
+      "przyklad": "The transfer fee was 100 million euros.",
+      "poziom": "PR",
+      "grupa": "wartosci"
+    },
+    {
+      "id": "ang-10-v092",
+      "en": "join a club / team",
+      "pl": "zapisać się do klubu / drużyny",
+      "przyklad": "I joined the swimming club.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v093",
+      "en": "drop out (of a race)",
+      "pl": "wycofać się (z wyścigu)",
+      "przyklad": "He dropped out after 10 km.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v094",
+      "en": "cheer on",
+      "pl": "dopingować",
+      "przyklad": "Fans cheered the team on.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v095",
+      "en": "send off",
+      "pl": "wyrzucić z boiska",
+      "przyklad": "He was sent off for a foul.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v096",
+      "en": "kick off / kick-off",
+      "pl": "rozpocząć mecz / rozpoczęcie meczu",
+      "przyklad": "Kick-off is at 8 p.m.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v097",
+      "en": "be a good / bad loser",
+      "pl": "umieć / nie umieć przegrywać",
+      "przyklad": "Don't be a bad loser!",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v098",
+      "en": "move the goalposts",
+      "pl": "zmieniać zasady w trakcie",
+      "przyklad": "They keep moving the goalposts.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v099",
+      "en": "on the ball",
+      "pl": "bystry, czujny",
+      "przyklad": "Our new manager is really on the ball.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-10-v100",
+      "en": "compete → competition, competitor, competitive",
+      "pl": "rodzina wyrazu: rywalizować",
+      "przyklad": "Sport is very competitive.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-10-v101",
+      "en": "flexible → flexibility, inflexible",
+      "pl": "rodzina wyrazu: elastyczny",
+      "przyklad": "Flexibility helps prevent injuries.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-10-v102",
+      "en": "strong → strength, strengthen",
+      "pl": "rodzina wyrazu: silny",
+      "przyklad": "Strengthen your core muscles.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-10-v103",
+      "en": "injure → injury, injured",
+      "pl": "rodzina wyrazu: zranić",
+      "przyklad": "Three players are injured.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-10-v104",
+      "en": "athlete → athletic, athletics",
+      "pl": "rodzina wyrazu: sportowiec",
+      "przyklad": "He has an athletic build.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}

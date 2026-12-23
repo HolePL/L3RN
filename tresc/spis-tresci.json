@@ -117,12 +117,14 @@
             {
               "id": "mat-03-04",
               "tytul": "Równania wielomianowe w postaci iloczynowej",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-03-04-rownania-wielomianowe.md"
             },
             {
               "id": "mat-03-05",
               "tytul": "Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-03-05-rownania-wymierne.md"
             }
           ]
         },
@@ -558,7 +560,8 @@
             {
               "id": "pol-00-12",
               "tytul": "Lektury ze szkoły podstawowej w teście: bajki Krasickiego, Dziady cz. II, Pan Tadeusz (księgi I, II, IV, X, XI, XII), Zemsta, Balladyna",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "polski/warsztat/pol-00-12-lektury-szkola-podstawowa.md"
             }
           ]
         },
@@ -732,7 +735,9 @@
             {
               "id": "lek-dziady3",
               "tytul": "Dziady cz. III",
-              "autor": "Adam Mickiewicz"
+              "autor": "Adam Mickiewicz",
+              "plik": "polski/lektury/lek-dziady3.md",
+              "status": "gotowy"
             }
           ],
           "wiersze_w_tescie": [
@@ -1076,12 +1081,16 @@
             {
               "id": "ang-10",
               "tytul": "Sport + czasowniki modalne (teraźniejszość i przeszłość)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-10-sport-modalne.md",
+              "slownictwo": "angielski/moduly/ang-10-slownictwo.json"
             },
             {
               "id": "ang-11",
               "tytul": "Zdrowie + bezokolicznik i gerund (verb patterns)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-11-zdrowie-bezokolicznik-gerund.md",
+              "slownictwo": "angielski/moduly/ang-11-slownictwo.json"
             },
             {
               "id": "ang-12",
