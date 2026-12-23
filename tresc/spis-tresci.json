@@ -104,13 +104,15 @@
             {
               "id": "mat-03-02",
               "tytul": "Równania kwadratowe",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-03-02-rownania-kwadratowe.md"
             },
             {
               "id": "mat-03-03",
               "tytul": "Nierówności kwadratowe",
-              "status": "planowany",
-              "wizualizacja": "Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań"
+              "status": "gotowy",
+              "wizualizacja": "Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań",
+              "plik": "matematyka/moduly/mat-03-03-nierownosci-kwadratowe.md"
             },
             {
               "id": "mat-03-04",
@@ -399,8 +401,9 @@
             {
               "id": "mat-13-01",
               "tytul": "Zadania optymalizacyjne z funkcją kwadratową",
-              "status": "planowany",
-              "wizualizacja": "Prostokąt o stałym obwodzie z suwakiem boku obok wykresu pola: maksimum w wierzchołku paraboli"
+              "status": "gotowy",
+              "wizualizacja": "Prostokąt o stałym obwodzie z suwakiem boku obok wykresu pola: maksimum w wierzchołku paraboli",
+              "plik": "matematyka/moduly/mat-13-01-optymalizacja.md"
             }
           ]
         },
@@ -722,7 +725,9 @@
             {
               "id": "lek-ballady",
               "tytul": "Ballady i romanse, w tym Romantyczność",
-              "autor": "Adam Mickiewicz"
+              "autor": "Adam Mickiewicz",
+              "plik": "polski/lektury/lek-ballady.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-dziady3",
@@ -741,7 +746,9 @@
           "warto_znac": [
             "Juliusz Słowacki, Kordian",
             "Adam Mickiewicz, Sonety krymskie"
-          ]
+          ],
+          "plik": "polski/epoki/pol-07-romantyzm.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-08",
@@ -1062,7 +1069,9 @@
             {
               "id": "ang-09",
               "tytul": "Kultura + strona bierna (passive, have something done)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-09-kultura-strona-bierna.md",
+              "slownictwo": "angielski/moduly/ang-09-slownictwo.json"
             },
             {
               "id": "ang-10",
@@ -1139,7 +1148,9 @@
             {
               "id": "ang-B8",
               "tytul": "Phrasal verbs i kolokacje najczęstsze na maturze",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B8-phrasal-kolokacje.md",
+              "slownictwo": "angielski/moduly/ang-B8-slownictwo.json"
             }
           ]
         }

@@ -26,8 +26,8 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 
 ### mat-03 Równania i nierówności
 - `mat-03-01` Równania i nierówności liniowe, także sprzeczne i tożsamościowe (III.1–III.3) ✓
-- `mat-03-02` Równania kwadratowe
-- `mat-03-03` Nierówności kwadratowe
+- `mat-03-02` Równania kwadratowe ✓
+- `mat-03-03` Nierówności kwadratowe ✓
   - 🎞 Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań
 - `mat-03-04` Równania wielomianowe w postaci iloczynowej
 - `mat-03-05` Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1)
@@ -106,7 +106,7 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - Odchylenia standardowego nie ma w wymaganiach od 2025; mediana do potwierdzenia [Z]
 
 ### mat-13 Optymalizacja
-- `mat-13-01` Zadania optymalizacyjne z funkcją kwadratową
+- `mat-13-01` Zadania optymalizacyjne z funkcją kwadratową ✓
   - 🎞 Prostokąt o stałym obwodzie z suwakiem boku obok wykresu pola: maksimum w wierzchołku paraboli
 
 ### mat-14 Rozumowanie i dowody algebraiczne
@@ -224,8 +224,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - Wiersze z podstawy, które mogą być w teście: Ignacy Krasicki, Hymn do miłości ojczyzny
 - ✚ Warto znać (spoza wymagań): Julian Ursyn Niemcewicz, Powrót posła
 
-### pol-07 Romantyzm
-- `lek-ballady` Adam Mickiewicz, _Ballady i romanse, w tym Romantyczność_
+### pol-07 Romantyzm ✓
+- `lek-ballady` Adam Mickiewicz, _Ballady i romanse, w tym Romantyczność_ ✓
 - `lek-dziady3` Adam Mickiewicz, _Dziady cz. III_
 - Wiersze z podstawy, które mogą być w teście: Adam Mickiewicz, Oda do młodości; Juliusz Słowacki, Testament mój
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Adam Mickiewicz, Konrad Wallenrod; Adam Mickiewicz, Pan Tadeusz (lista ze szkoły podstawowej)
@@ -348,7 +348,7 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-06` Żywienie + przedimki i rzeczowniki policzalne/niepoliczalne ✓
 - `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania ✓
 - `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect) ✓
-- `ang-09` Kultura + strona bierna (passive, have something done)
+- `ang-09` Kultura + strona bierna (passive, have something done) ✓
 - `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość)
 - `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns)
 - `ang-12` Nauka i technika + mowa zależna (reported speech)
@@ -363,7 +363,7 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-B5` E-mail / wpis na blogu lub forum (PP, 100–150 słów) ✓
 - `ang-B6` List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)
 - `ang-B7` Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału ✓
-- `ang-B8` Phrasal verbs i kolokacje najczęstsze na maturze
+- `ang-B8` Phrasal verbs i kolokacje najczęstsze na maturze ✓
 
 **Kolejność nauki:**
 
