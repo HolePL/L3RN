@@ -50,3 +50,17 @@ export function liczAktywnosc() {
   const k = dzisKlucz();
   zmien({ aktywnosc: { ...stan.value.aktywnosc, [k]: (stan.value.aktywnosc[k] ?? 0) + 1 } });
 }
+
+/** Kopia zapasowa postępów jako tekst JSON (do przeniesienia między urządzeniami). */
+export const eksportuj = () => JSON.stringify({ l3rn: 1, stan: stan.value });
+
+export function importuj(tekst: string): boolean {
+  try {
+    const d = JSON.parse(tekst);
+    if (d?.l3rn !== 1 || typeof d.stan !== 'object') return false;
+    zmien({ ...DOMYSLNY, ...d.stan });
+    return true;
+  } catch {
+    return false;
+  }
+}
