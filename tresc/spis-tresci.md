@@ -29,8 +29,8 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-03-02` Równania kwadratowe ✓
 - `mat-03-03` Nierówności kwadratowe ✓
   - 🎞 Parabola z zaznaczonymi miejscami zerowymi: część wykresu nad i pod osią podświetla zbiór rozwiązań
-- `mat-03-04` Równania wielomianowe w postaci iloczynowej
-- `mat-03-05` Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1)
+- `mat-03-04` Równania wielomianowe w postaci iloczynowej ✓
+- `mat-03-05` Proste równania wymierne: przekształcanie do równania liniowego lub kwadratowego (III.1) ✓
 
 ### mat-04 Układy równań
 - `mat-04-01` Układy równań liniowych: metody rozwiązywania ✓
@@ -188,7 +188,7 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - `pol-00-10` Matura ustna: jak zbudować 10-minutową wypowiedź ✓
 - `pol-00-11` Oś czasu epok ✓
   - 🎞 Oś czasu epok z lekturami, wydarzeniami historycznymi i nakładaniem się epok; kliknięcie otwiera epokę
-- `pol-00-12` Lektury ze szkoły podstawowej w teście: bajki Krasickiego, Dziady cz. II, Pan Tadeusz (księgi I, II, IV, X, XI, XII), Zemsta, Balladyna
+- `pol-00-12` Lektury ze szkoły podstawowej w teście: bajki Krasickiego, Dziady cz. II, Pan Tadeusz (księgi I, II, IV, X, XI, XII), Zemsta, Balladyna ✓
 
 ### pol-01 Biblia
 - `lek-biblia` _Biblia_ ✓ (Księga Rodzaju, Księga Hioba, Księga Koheleta, Księga Psalmów, Apokalipsa św. Jana)
@@ -226,7 +226,7 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 
 ### pol-07 Romantyzm ✓
 - `lek-ballady` Adam Mickiewicz, _Ballady i romanse, w tym Romantyczność_ ✓
-- `lek-dziady3` Adam Mickiewicz, _Dziady cz. III_
+- `lek-dziady3` Adam Mickiewicz, _Dziady cz. III_ ✓
 - Wiersze z podstawy, które mogą być w teście: Adam Mickiewicz, Oda do młodości; Juliusz Słowacki, Testament mój
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Adam Mickiewicz, Konrad Wallenrod; Adam Mickiewicz, Pan Tadeusz (lista ze szkoły podstawowej)
 - ✚ Warto znać (spoza wymagań): Juliusz Słowacki, Kordian; Adam Mickiewicz, Sonety krymskie
@@ -349,8 +349,8 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-07` Zakupy i usługi + stopniowanie przymiotników, porównania ✓
 - `ang-08` Podróżowanie i turystyka + formy przyszłe (will, going to, Present Continuous, Future Continuous/Perfect) ✓
 - `ang-09` Kultura + strona bierna (passive, have something done) ✓
-- `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość)
-- `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns)
+- `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość) ✓
+- `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns) ✓
 - `ang-12` Nauka i technika + mowa zależna (reported speech)
 - `ang-13` Świat przyrody + zdania względne (relative clauses)
 - `ang-14` Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags

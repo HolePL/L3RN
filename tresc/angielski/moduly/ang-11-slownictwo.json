@@ -1,0 +1,839 @@
+{
+  "id": "ang-11-slownictwo",
+  "modul": "ang-11",
+  "obszar": "zdrowie",
+  "hasla": [
+    {
+      "id": "ang-11-v001",
+      "en": "throat",
+      "pl": "gardło",
+      "przyklad": "My throat hurts.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v002",
+      "en": "chest",
+      "pl": "klatka piersiowa",
+      "przyklad": "I've got a pain in my chest.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v003",
+      "en": "stomach",
+      "pl": "brzuch, żołądek",
+      "przyklad": "I've got a stomach ache.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v004",
+      "en": "back / spine",
+      "pl": "plecy / kręgosłup",
+      "przyklad": "Sitting all day is bad for your spine.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v005",
+      "en": "wrist / ankle",
+      "pl": "nadgarstek / kostka",
+      "przyklad": "I twisted my wrist.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v006",
+      "en": "lungs / heart",
+      "pl": "płuca / serce",
+      "przyklad": "Smoking damages your lungs.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v007",
+      "en": "brain",
+      "pl": "mózg",
+      "przyklad": "Sleep is important for the brain.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v008",
+      "en": "bone / muscle / joint",
+      "pl": "kość / mięsień / staw",
+      "przyklad": "My joints hurt when it's cold.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v009",
+      "en": "skin",
+      "pl": "skóra",
+      "przyklad": "Use sunscreen to protect your skin.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v010",
+      "en": "blood / blood pressure",
+      "pl": "krew / ciśnienie krwi",
+      "przyklad": "The nurse checked my blood pressure.",
+      "poziom": "PP",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v011",
+      "en": "immune system",
+      "pl": "układ odpornościowy",
+      "przyklad": "Vitamin C supports the immune system.",
+      "poziom": "PR",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v012",
+      "en": "kidney / liver",
+      "pl": "nerka / wątroba",
+      "przyklad": "Alcohol damages the liver.",
+      "poziom": "PR",
+      "grupa": "cialo"
+    },
+    {
+      "id": "ang-11-v013",
+      "en": "headache / toothache / stomach ache",
+      "pl": "ból głowy / zęba / brzucha",
+      "przyklad": "I've got a terrible headache.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v014",
+      "en": "sore throat",
+      "pl": "ból gardła",
+      "przyklad": "I've got a sore throat.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v015",
+      "en": "temperature / fever",
+      "pl": "gorączka",
+      "przyklad": "She's got a high temperature.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v016",
+      "en": "cough / sneeze",
+      "pl": "kaszel, kaszleć / kichać",
+      "przyklad": "He was coughing all night.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v017",
+      "en": "runny nose / blocked nose",
+      "pl": "katar / zatkany nos",
+      "przyklad": "I've got a runny nose.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v018",
+      "en": "feel sick",
+      "pl": "mieć mdłości",
+      "przyklad": "I feel sick after the boat trip.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v019",
+      "en": "dizzy",
+      "pl": "mający zawroty głowy",
+      "przyklad": "I felt dizzy and had to sit down.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v020",
+      "en": "rash",
+      "pl": "wysypka",
+      "przyklad": "I've got a rash on my arm.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v021",
+      "en": "swollen",
+      "pl": "spuchnięty",
+      "przyklad": "My ankle is swollen.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v022",
+      "en": "itchy",
+      "pl": "swędzący",
+      "przyklad": "Mosquito bites are itchy.",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v023",
+      "en": "ache / hurt / pain",
+      "pl": "boleć / ból",
+      "przyklad": "My back aches. Where does it hurt?",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v024",
+      "en": "faint",
+      "pl": "zemdleć",
+      "przyklad": "She fainted in the heat.",
+      "poziom": "PR",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v025",
+      "en": "vomit / throw up",
+      "pl": "wymiotować",
+      "przyklad": "The child threw up twice.",
+      "poziom": "PR",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v026",
+      "en": "symptom",
+      "pl": "objaw",
+      "przyklad": "What are the symptoms of flu?",
+      "poziom": "PP",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v027",
+      "en": "shiver",
+      "pl": "dreszcze, drżeć",
+      "przyklad": "I was shivering with fever.",
+      "poziom": "PR",
+      "grupa": "objawy"
+    },
+    {
+      "id": "ang-11-v028",
+      "en": "cold / catch a cold",
+      "pl": "przeziębienie / przeziębić się",
+      "przyklad": "I caught a cold at the weekend.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v029",
+      "en": "flu",
+      "pl": "grypa",
+      "przyklad": "Half the class has got flu.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v030",
+      "en": "infection / infectious",
+      "pl": "infekcja / zakaźny",
+      "przyklad": "It's an ear infection.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v031",
+      "en": "asthma",
+      "pl": "astma",
+      "przyklad": "He uses an inhaler for his asthma.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v032",
+      "en": "diabetes",
+      "pl": "cukrzyca",
+      "przyklad": "Diabetes is linked to diet.",
+      "poziom": "PR",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v033",
+      "en": "heart attack / stroke",
+      "pl": "zawał / udar",
+      "przyklad": "He had a heart attack at 50.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v034",
+      "en": "cancer",
+      "pl": "nowotwór, rak",
+      "przyklad": "Smoking causes cancer.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v035",
+      "en": "disease / illness",
+      "pl": "choroba",
+      "przyklad": "Heart disease is very common.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v036",
+      "en": "virus / bacteria",
+      "pl": "wirus / bakterie",
+      "przyklad": "Antibiotics don't kill viruses.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v037",
+      "en": "depression / anxiety",
+      "pl": "depresja / lęk",
+      "przyklad": "Anxiety is common among teenagers.",
+      "poziom": "PR",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v038",
+      "en": "obesity / overweight",
+      "pl": "otyłość / z nadwagą",
+      "przyklad": "Obesity is a growing problem.",
+      "poziom": "PR",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v039",
+      "en": "insomnia",
+      "pl": "bezsenność",
+      "przyklad": "Stress can cause insomnia.",
+      "poziom": "PR",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v040",
+      "en": "pandemic / epidemic",
+      "pl": "pandemia / epidemia",
+      "przyklad": "The pandemic changed our lives.",
+      "poziom": "PR",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v041",
+      "en": "ill / sick (AmE)",
+      "pl": "chory",
+      "przyklad": "I was ill last week.",
+      "poziom": "PP",
+      "grupa": "choroby"
+    },
+    {
+      "id": "ang-11-v042",
+      "en": "GP (general practitioner)",
+      "pl": "lekarz pierwszego kontaktu",
+      "przyklad": "See your GP if it gets worse.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v043",
+      "en": "dentist / specialist",
+      "pl": "dentysta / specjalista",
+      "przyklad": "She's a heart specialist.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v044",
+      "en": "patient",
+      "pl": "pacjent",
+      "przyklad": "The patient is feeling better.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v045",
+      "en": "examine / examination",
+      "pl": "badać / badanie",
+      "przyklad": "The doctor examined my throat.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v046",
+      "en": "check-up",
+      "pl": "badanie kontrolne",
+      "przyklad": "I go for a check-up once a year.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v047",
+      "en": "blood test",
+      "pl": "badanie krwi",
+      "przyklad": "I need a blood test.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v048",
+      "en": "X-ray",
+      "pl": "prześwietlenie",
+      "przyklad": "The X-ray showed a broken bone.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v049",
+      "en": "prescription / prescribe",
+      "pl": "recepta / przepisać (lek)",
+      "przyklad": "The doctor prescribed antibiotics.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v050",
+      "en": "diagnose / diagnosis",
+      "pl": "zdiagnozować / diagnoza",
+      "przyklad": "She was diagnosed with asthma.",
+      "poziom": "PR",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v051",
+      "en": "waiting room",
+      "pl": "poczekalnia",
+      "przyklad": "There were ten people in the waiting room.",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v052",
+      "en": "sick note",
+      "pl": "zwolnienie lekarskie",
+      "przyklad": "I need a sick note for school.",
+      "poziom": "PR",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v053",
+      "en": "health insurance",
+      "pl": "ubezpieczenie zdrowotne",
+      "przyklad": "Do you have health insurance?",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v054",
+      "en": "vaccine / vaccinate",
+      "pl": "szczepionka / szczepić",
+      "przyklad": "Have you been vaccinated against flu?",
+      "poziom": "PP",
+      "grupa": "lekarz"
+    },
+    {
+      "id": "ang-11-v055",
+      "en": "treatment / treat",
+      "pl": "leczenie / leczyć",
+      "przyklad": "The treatment lasted a month.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v056",
+      "en": "medicine / medication",
+      "pl": "lekarstwo, leki",
+      "przyklad": "Take this medicine twice a day.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v057",
+      "en": "pill / tablet",
+      "pl": "tabletka",
+      "przyklad": "Take one tablet after meals.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v058",
+      "en": "painkiller",
+      "pl": "środek przeciwbólowy",
+      "przyklad": "I took a painkiller for my headache.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v059",
+      "en": "antibiotics",
+      "pl": "antybiotyki",
+      "przyklad": "Antibiotics don't help with a cold.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v060",
+      "en": "side effects",
+      "pl": "skutki uboczne",
+      "przyklad": "The medicine has no side effects.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v061",
+      "en": "dose / overdose",
+      "pl": "dawka / przedawkowanie",
+      "przyklad": "Don't exceed the recommended dose.",
+      "poziom": "PR",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v062",
+      "en": "operation / surgery / surgeon",
+      "pl": "operacja / chirurgia / chirurg",
+      "przyklad": "She had an operation on her knee.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v063",
+      "en": "injection",
+      "pl": "zastrzyk",
+      "przyklad": "The nurse gave me an injection.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v064",
+      "en": "get better / heal",
+      "pl": "wyzdrowieć / goić się",
+      "przyklad": "I hope you get better soon.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v065",
+      "en": "cure / incurable",
+      "pl": "wyleczyć, lekarstwo / nieuleczalny",
+      "przyklad": "There's no cure for the common cold.",
+      "poziom": "PR",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v066",
+      "en": "pharmacy / pharmacist",
+      "pl": "apteka / farmaceuta",
+      "przyklad": "Ask the pharmacist for advice.",
+      "poziom": "PP",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v067",
+      "en": "herbal remedy",
+      "pl": "ziołowy środek leczniczy",
+      "przyklad": "Ginger tea is a herbal remedy.",
+      "poziom": "PR",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v068",
+      "en": "therapy / therapist",
+      "pl": "terapia / terapeuta",
+      "przyklad": "She sees a therapist every week.",
+      "poziom": "PR",
+      "grupa": "leczenie"
+    },
+    {
+      "id": "ang-11-v069",
+      "en": "ambulance",
+      "pl": "karetka",
+      "przyklad": "Call an ambulance!",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v070",
+      "en": "A&E (BrE) / ER (AmE)",
+      "pl": "SOR, izba przyjęć",
+      "przyklad": "He was taken to A&E.",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v071",
+      "en": "emergency / emergency number",
+      "pl": "nagły wypadek / numer alarmowy",
+      "przyklad": "In an emergency, dial 112.",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v072",
+      "en": "first aid / first-aid kit",
+      "pl": "pierwsza pomoc / apteczka",
+      "przyklad": "Every car should have a first-aid kit.",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v073",
+      "en": "stitches",
+      "pl": "szwy",
+      "przyklad": "I needed five stitches.",
+      "poziom": "PR",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v074",
+      "en": "ward",
+      "pl": "oddział, sala szpitalna",
+      "przyklad": "She's on the children's ward.",
+      "poziom": "PR",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v075",
+      "en": "nurse",
+      "pl": "pielęgniarka, pielęgniarz",
+      "przyklad": "The nurse took my temperature.",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v076",
+      "en": "be admitted / be discharged",
+      "pl": "zostać przyjętym / wypisanym (ze szpitala)",
+      "przyklad": "He was discharged after three days.",
+      "poziom": "PR",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v077",
+      "en": "unconscious",
+      "pl": "nieprzytomny",
+      "przyklad": "The driver was unconscious.",
+      "poziom": "PR",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v078",
+      "en": "CPR",
+      "pl": "resuscytacja krążeniowo-oddechowa",
+      "przyklad": "She did CPR until the ambulance came.",
+      "poziom": "PR",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v079",
+      "en": "wheelchair / crutches",
+      "pl": "wózek inwalidzki / kule",
+      "przyklad": "I was on crutches for a month.",
+      "poziom": "PP",
+      "grupa": "szpital"
+    },
+    {
+      "id": "ang-11-v080",
+      "en": "healthy / unhealthy lifestyle",
+      "pl": "zdrowy / niezdrowy tryb życia",
+      "przyklad": "She leads a healthy lifestyle.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v081",
+      "en": "get enough sleep",
+      "pl": "wysypiać się",
+      "przyklad": "Teenagers don't get enough sleep.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v082",
+      "en": "stay hydrated",
+      "pl": "nawadniać się",
+      "przyklad": "Stay hydrated in hot weather.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v083",
+      "en": "mental health / physical health",
+      "pl": "zdrowie psychiczne / fizyczne",
+      "przyklad": "Mental health is as important as physical health.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v084",
+      "en": "well-being",
+      "pl": "dobre samopoczucie",
+      "przyklad": "Exercise improves your well-being.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v085",
+      "en": "posture",
+      "pl": "postawa (ciała)",
+      "przyklad": "Bad posture causes back pain.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v086",
+      "en": "sedentary",
+      "pl": "siedzący (tryb życia)",
+      "przyklad": "A sedentary lifestyle is dangerous.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v087",
+      "en": "screen time",
+      "pl": "czas spędzany przed ekranem",
+      "przyklad": "Limit your screen time before bed.",
+      "poziom": "PP",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v088",
+      "en": "prevent / prevention",
+      "pl": "zapobiegać / profilaktyka",
+      "przyklad": "Prevention is better than cure.",
+      "poziom": "PR",
+      "grupa": "styl-zycia"
+    },
+    {
+      "id": "ang-11-v089",
+      "en": "addiction / addicted to",
+      "pl": "uzależnienie / uzależniony od",
+      "przyklad": "He's addicted to his phone.",
+      "poziom": "PP",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v090",
+      "en": "quit / give up smoking",
+      "pl": "rzucić palenie",
+      "przyklad": "My uncle quit smoking last year.",
+      "poziom": "PP",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v091",
+      "en": "drug / drug addict",
+      "pl": "narkotyk / narkoman",
+      "przyklad": "Drugs ruin lives.",
+      "poziom": "PP",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v092",
+      "en": "alcohol / alcoholic",
+      "pl": "alkohol / alkoholik",
+      "przyklad": "Alcohol is a drug too.",
+      "poziom": "PP",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v093",
+      "en": "e-cigarette / vaping",
+      "pl": "e-papieros / palenie e-papierosów",
+      "przyklad": "Vaping is popular among teenagers.",
+      "poziom": "PR",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v094",
+      "en": "withdrawal symptoms",
+      "pl": "objawy odstawienia",
+      "przyklad": "He suffered withdrawal symptoms.",
+      "poziom": "PR",
+      "grupa": "uzaleznienia"
+    },
+    {
+      "id": "ang-11-v095",
+      "en": "come down with",
+      "pl": "rozchorować się na",
+      "przyklad": "I think I'm coming down with flu.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-11-v096",
+      "en": "pass out",
+      "pl": "zemdleć",
+      "przyklad": "He passed out from the heat.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-11-v097",
+      "en": "fight off (an infection)",
+      "pl": "zwalczyć (infekcję)",
+      "przyklad": "Your body fights off viruses.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-11-v098",
+      "en": "as fit as a fiddle",
+      "pl": "zdrowy jak ryba",
+      "przyklad": "My grandpa is as fit as a fiddle.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-11-v099",
+      "en": "on the mend",
+      "pl": "na dobrej drodze do zdrowia",
+      "przyklad": "She's on the mend now.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-11-v100",
+      "en": "treat → treatment",
+      "pl": "rodzina wyrazu: leczyć",
+      "przyklad": "The treatment worked.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-11-v101",
+      "en": "prescribe → prescription",
+      "pl": "rodzina wyrazu: przepisać",
+      "przyklad": "You need a prescription.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-11-v102",
+      "en": "ill → illness",
+      "pl": "rodzina wyrazu: chory",
+      "przyklad": "She missed school because of illness.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-11-v103",
+      "en": "pain → painful, painless, painkiller",
+      "pl": "rodzina wyrazu: ból",
+      "przyklad": "The injection was painless.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-11-v104",
+      "en": "cure → curable, incurable",
+      "pl": "rodzina wyrazu: leczyć",
+      "przyklad": "The disease is curable.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    }
+  ]
+}
