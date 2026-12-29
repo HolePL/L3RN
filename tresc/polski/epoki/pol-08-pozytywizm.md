@@ -63,7 +63,7 @@ Po klęsce powstania styczniowego zaczyna się czas represji (zsyłki, konfiskat
 **Gatunki:**
 - **powieść** (realistyczna, tendencyjna, historyczna);
 - **nowela** (krótka, z wyraźnym punktem kulminacyjnym, często o krzywdzie najsłabszych): Prus, *Kamizelka*, *Antek*; Sienkiewicz, *Latarnik*, *Janko Muzykant*; Konopnicka, *Mendel Gdański*; Orzeszkowa, *Gloria victis*;
-- **powieść historyczna „ku pokrzepieniu serc”**: Sienkiewicz, *Trylogia* (*Ogniem i mieczem*, *Potop*, *Pan Wołodyjowski*, 1884–1888), [[lek-potop]].
+- **powieść historyczna „ku pokrzepieniu serc”**: Sienkiewicz, *Trylogia* (*Ogniem i mieczem*, *Potop*, *Pan Wołodyjowski*, 1883–1888), [[lek-potop]].
 
 **Najważniejsi twórcy w Polsce:** **Bolesław Prus** (*Lalka*, *Faraon*, nowele), **Eliza Orzeszkowa** (*Nad Niemnem*, *Gloria victis*, *Marta*), **Henryk Sienkiewicz** (*Trylogia*, *Quo vadis* – Nobel 1905), **Maria Konopnicka** (nowele, poezja). Ostatnie dwie dekady epoki przynoszą też odejście od „tendencyjności” na rzecz bardziej złożonych obrazów świata.
 

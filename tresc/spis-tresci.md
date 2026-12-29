@@ -50,10 +50,10 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Hiperbola z suwakiem a: zmiana ćwiartek dla a < 0
 - `mat-05-06` Funkcja wykładnicza i logarytmiczna w zastosowaniach (V.14) ✓
   - 🎞 y = aˣ z suwakiem podstawy: wzrost dla a > 1, spadek dla 0 < a < 1, wspólny punkt (0, 1)
-- `mat-05-07` Funkcje w zastosowaniach (modele z życia)
+- `mat-05-07` Funkcje w zastosowaniach (modele z życia) ✓
 
 ### mat-06 Ciągi
-- `mat-06-01` Ciągi: wzór ogólny, wzór rekurencyjny, monotoniczność (VI.1–VI.3)
+- `mat-06-01` Ciągi: wzór ogólny, wzór rekurencyjny, monotoniczność (VI.1–VI.3) ✓
 - `mat-06-02` Ciąg arytmetyczny
 - `mat-06-03` Ciąg geometryczny
 - `mat-06-04` Ciągi w zadaniach praktycznych (VI.7)
@@ -233,8 +233,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 
 ### pol-08 Pozytywizm ✓
 - `lek-lalka` Bolesław Prus, _Lalka_ ✓
-- `lek-potop` Henryk Sienkiewicz, _Potop (fragmenty)_
-- `lek-zbrodnia` Fiodor Dostojewski, _Zbrodnia i kara_
+- `lek-potop` Henryk Sienkiewicz, _Potop (fragmenty)_ ✓
+- `lek-zbrodnia` Fiodor Dostojewski, _Zbrodnia i kara_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Bolesław Prus, Z legend dawnego Egiptu; Eliza Orzeszkowa, Gloria victis
 - ✚ Warto znać (spoza wymagań): Eliza Orzeszkowa, Nad Niemnem; Bolesław Prus, Kamizelka
 
@@ -352,8 +352,8 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość) ✓
 - `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns) ✓
 - `ang-12` Nauka i technika + mowa zależna (reported speech) ✓
-- `ang-13` Świat przyrody + zdania względne (relative clauses)
-- `ang-14` Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags
+- `ang-13` Świat przyrody + zdania względne (relative clauses) ✓
+- `ang-14` Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags ✓
 
 ### ang-B Umiejętności egzaminacyjne
 - `ang-B1` Rozumienie ze słuchu: typy zadań i strategie ✓
