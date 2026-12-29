@@ -46,9 +46,9 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Prosta y = ax + b z suwakami a i b: a obraca prostą, b przesuwa ją w pionie
 - `mat-05-04` Funkcja kwadratowa ★
   - 🎞 Parabola z suwakami a, b, c oraz a, p, q (postać kanoniczna); znak Δ i liczba miejsc zerowych na żywo
-- `mat-05-05` Proporcjonalność odwrotna, funkcja y = a/x (V.13)
+- `mat-05-05` Proporcjonalność odwrotna, funkcja y = a/x (V.13) ✓
   - 🎞 Hiperbola z suwakiem a: zmiana ćwiartek dla a < 0
-- `mat-05-06` Funkcja wykładnicza i logarytmiczna w zastosowaniach (V.14)
+- `mat-05-06` Funkcja wykładnicza i logarytmiczna w zastosowaniach (V.14) ✓
   - 🎞 y = aˣ z suwakiem podstawy: wzrost dla a > 1, spadek dla 0 < a < 1, wspólny punkt (0, 1)
 - `mat-05-07` Funkcje w zastosowaniach (modele z życia)
 
@@ -231,8 +231,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Adam Mickiewicz, Konrad Wallenrod; Adam Mickiewicz, Pan Tadeusz (lista ze szkoły podstawowej)
 - ✚ Warto znać (spoza wymagań): Juliusz Słowacki, Kordian; Adam Mickiewicz, Sonety krymskie
 
-### pol-08 Pozytywizm
-- `lek-lalka` Bolesław Prus, _Lalka_
+### pol-08 Pozytywizm ✓
+- `lek-lalka` Bolesław Prus, _Lalka_ ✓
 - `lek-potop` Henryk Sienkiewicz, _Potop (fragmenty)_
 - `lek-zbrodnia` Fiodor Dostojewski, _Zbrodnia i kara_
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Bolesław Prus, Z legend dawnego Egiptu; Eliza Orzeszkowa, Gloria victis
@@ -351,7 +351,7 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-09` Kultura + strona bierna (passive, have something done) ✓
 - `ang-10` Sport + czasowniki modalne (teraźniejszość i przeszłość) ✓
 - `ang-11` Zdrowie + bezokolicznik i gerund (verb patterns) ✓
-- `ang-12` Nauka i technika + mowa zależna (reported speech)
+- `ang-12` Nauka i technika + mowa zależna (reported speech) ✓
 - `ang-13` Świat przyrody + zdania względne (relative clauses)
 - `ang-14` Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags
 
@@ -361,7 +361,7 @@ Układ: Każdy moduł łączy jeden obszar słownictwa z podstawy z jednym zagad
 - `ang-B3` Środki językowe: luki, słowotwórstwo, transformacje, tłumaczenie fragmentów ✓
 - `ang-B4` Słowotwórstwo: przedrostki i przyrostki (PR) ✓
 - `ang-B5` E-mail / wpis na blogu lub forum (PP, 100–150 słów) ✓
-- `ang-B6` List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)
+- `ang-B6` List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów) ✓
 - `ang-B7` Matura ustna: rozmowa z odgrywaniem roli, opis ilustracji, wypowiedź na podstawie materiału ✓
 - `ang-B8` Phrasal verbs i kolokacje najczęstsze na maturze ✓
 

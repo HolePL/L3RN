@@ -1,0 +1,871 @@
+{
+  "id": "ang-12-slownictwo",
+  "modul": "ang-12",
+  "obszar": "nauka-i-technika",
+  "hasla": [
+    {
+      "id": "ang-12-v001",
+      "en": "device",
+      "pl": "urządzenie",
+      "przyklad": "Turn off all electronic devices.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v002",
+      "en": "gadget",
+      "pl": "gadżet, urządzenie",
+      "przyklad": "He loves the latest gadgets.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v003",
+      "en": "appliance",
+      "pl": "urządzenie AGD",
+      "przyklad": "A fridge is a household appliance.",
+      "poziom": "PR",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v004",
+      "en": "charger / charge",
+      "pl": "ładowarka / ładować",
+      "przyklad": "Can I borrow your charger?",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v005",
+      "en": "battery / power bank",
+      "pl": "bateria, akumulator / powerbank",
+      "przyklad": "My battery is almost flat.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v006",
+      "en": "screen / touchscreen",
+      "pl": "ekran / ekran dotykowy",
+      "przyklad": "I cracked the screen of my phone.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v007",
+      "en": "headphones / earphones",
+      "pl": "słuchawki nauszne / douszne",
+      "przyklad": "I always wear headphones on the bus.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v008",
+      "en": "keyboard / mouse",
+      "pl": "klawiatura / mysz",
+      "przyklad": "The keyboard on this laptop is small.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v009",
+      "en": "printer / scanner",
+      "pl": "drukarka / skaner",
+      "przyklad": "The printer has run out of ink.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v010",
+      "en": "remote control",
+      "pl": "pilot",
+      "przyklad": "Where's the remote control?",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v011",
+      "en": "plug in / unplug",
+      "pl": "podłączyć / odłączyć od prądu",
+      "przyklad": "Unplug the charger when you're not using it.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v012",
+      "en": "smartwatch",
+      "pl": "smartwatch",
+      "przyklad": "My smartwatch counts my steps.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v013",
+      "en": "wireless",
+      "pl": "bezprzewodowy",
+      "przyklad": "I use a wireless mouse.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v014",
+      "en": "user-friendly",
+      "pl": "łatwy w obsłudze",
+      "przyklad": "The app is very user-friendly.",
+      "poziom": "PR",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v015",
+      "en": "state-of-the-art",
+      "pl": "najnowocześniejszy",
+      "przyklad": "The lab has state-of-the-art equipment.",
+      "poziom": "PR",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v016",
+      "en": "download",
+      "pl": "pobrać, ściągnąć",
+      "przyklad": "I downloaded the file yesterday.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v017",
+      "en": "install / uninstall",
+      "pl": "zainstalować / odinstalować",
+      "przyklad": "You need to install the latest version.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v018",
+      "en": "update / upgrade",
+      "pl": "aktualizacja, aktualizować / ulepszyć",
+      "przyklad": "My phone needs an update.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v019",
+      "en": "log in / log out",
+      "pl": "zalogować się / wylogować się",
+      "przyklad": "Don't forget to log out.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v020",
+      "en": "password / username",
+      "pl": "hasło / nazwa użytkownika",
+      "przyklad": "Choose a strong password.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v021",
+      "en": "account / sign up",
+      "pl": "konto / zarejestrować się",
+      "przyklad": "I signed up for a free account.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v022",
+      "en": "browser / search engine",
+      "pl": "przeglądarka / wyszukiwarka",
+      "przyklad": "Which browser do you use?",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v023",
+      "en": "website / web page",
+      "pl": "strona internetowa / podstrona",
+      "przyklad": "The website is down.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v024",
+      "en": "attachment / attach",
+      "pl": "załącznik / załączyć",
+      "przyklad": "I've attached the photos.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v025",
+      "en": "file / folder",
+      "pl": "plik / folder",
+      "przyklad": "Save the file in this folder.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v026",
+      "en": "save / delete",
+      "pl": "zapisać / usunąć",
+      "przyklad": "I accidentally deleted the document.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v027",
+      "en": "type",
+      "pl": "pisać na klawiaturze",
+      "przyklad": "She can type really fast.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v028",
+      "en": "click on / scroll",
+      "pl": "kliknąć w / przewijać",
+      "przyklad": "Click on the icon. I scrolled through the news.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v029",
+      "en": "connection / connect to",
+      "pl": "połączenie / połączyć się z",
+      "przyklad": "The internet connection is very slow.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v030",
+      "en": "cloud / cloud storage",
+      "pl": "chmura / przechowywanie w chmurze",
+      "przyklad": "My photos are stored in the cloud.",
+      "poziom": "PR",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v031",
+      "en": "streaming / stream",
+      "pl": "streaming / przesyłać strumieniowo",
+      "przyklad": "We stream films instead of buying DVDs.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v032",
+      "en": "software / hardware",
+      "pl": "oprogramowanie / sprzęt",
+      "przyklad": "The software is free.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v033",
+      "en": "app",
+      "pl": "aplikacja",
+      "przyklad": "There's an app for everything.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v034",
+      "en": "broadband",
+      "pl": "szerokopasmowy internet",
+      "przyklad": "We've got fast broadband at home.",
+      "poziom": "PR",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v035",
+      "en": "share",
+      "pl": "udostępniać",
+      "przyklad": "I shared the link with my friends.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v036",
+      "en": "follower / follow",
+      "pl": "obserwujący / obserwować",
+      "przyklad": "He has thousands of followers.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v037",
+      "en": "notification",
+      "pl": "powiadomienie",
+      "przyklad": "Turn off notifications when you study.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v038",
+      "en": "comment / like",
+      "pl": "komentarz, komentować / polubić",
+      "przyklad": "Nobody liked my post.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v039",
+      "en": "profile / profile picture",
+      "pl": "profil / zdjęcie profilowe",
+      "przyklad": "Change your profile picture.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v040",
+      "en": "online privacy / privacy settings",
+      "pl": "prywatność w sieci / ustawienia prywatności",
+      "przyklad": "Check your privacy settings.",
+      "poziom": "PR",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v041",
+      "en": "chat / text message",
+      "pl": "czat / SMS",
+      "przyklad": "I sent her a text message.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v042",
+      "en": "video call",
+      "pl": "wideorozmowa",
+      "przyklad": "We had a video call with Grandma.",
+      "poziom": "PP",
+      "grupa": "media-spol"
+    },
+    {
+      "id": "ang-12-v043",
+      "en": "crash",
+      "pl": "zawiesić się, paść (o systemie)",
+      "przyklad": "My computer crashed and I lost everything.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v044",
+      "en": "freeze",
+      "pl": "zawiesić się (o ekranie)",
+      "przyklad": "The screen froze.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v045",
+      "en": "out of order",
+      "pl": "nieczynny, zepsuty",
+      "przyklad": "The lift is out of order.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v046",
+      "en": "run out of battery / be flat",
+      "pl": "rozładować się",
+      "przyklad": "My phone has run out of battery.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v047",
+      "en": "antivirus software",
+      "pl": "program antywirusowy",
+      "przyklad": "Install antivirus software.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v048",
+      "en": "bug / glitch",
+      "pl": "błąd w programie / usterka",
+      "przyklad": "The game has a lot of bugs.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v049",
+      "en": "restart / reboot",
+      "pl": "uruchomić ponownie",
+      "przyklad": "Try restarting your phone.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v050",
+      "en": "back up / backup",
+      "pl": "zrobić kopię zapasową / kopia zapasowa",
+      "przyklad": "Always back up your files.",
+      "poziom": "PR",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v051",
+      "en": "no signal / no coverage",
+      "pl": "brak zasięgu",
+      "przyklad": "There's no signal in the mountains.",
+      "poziom": "PP",
+      "grupa": "problemy"
+    },
+    {
+      "id": "ang-12-v052",
+      "en": "research (uncountable)",
+      "pl": "badania naukowe",
+      "przyklad": "Research shows that sleep improves memory.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v053",
+      "en": "researcher",
+      "pl": "badacz",
+      "przyklad": "Researchers found a new species.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v054",
+      "en": "experiment / carry out an experiment",
+      "pl": "eksperyment / przeprowadzić eksperyment",
+      "przyklad": "We carried out an experiment in chemistry.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v055",
+      "en": "lab",
+      "pl": "laboratorium (skrót)",
+      "przyklad": "She works in a lab.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v056",
+      "en": "discover / discovery",
+      "pl": "odkryć / odkrycie",
+      "przyklad": "Fleming discovered penicillin.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v057",
+      "en": "evidence",
+      "pl": "dowody",
+      "przyklad": "There is no evidence that it works.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v058",
+      "en": "theory / prove",
+      "pl": "teoria / udowodnić",
+      "przyklad": "They proved the theory was wrong.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v059",
+      "en": "result / findings",
+      "pl": "wynik / wyniki badań",
+      "przyklad": "The findings were published last year.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v060",
+      "en": "chemical / substance",
+      "pl": "substancja chemiczna / substancja",
+      "przyklad": "Some chemicals are dangerous.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v061",
+      "en": "microscope / telescope",
+      "pl": "mikroskop / teleskop",
+      "przyklad": "We looked at cells under a microscope.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v062",
+      "en": "space / space exploration",
+      "pl": "kosmos / eksploracja kosmosu",
+      "przyklad": "Space exploration is very expensive.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v063",
+      "en": "genetic / gene",
+      "pl": "genetyczny / gen",
+      "przyklad": "Eye colour is genetic.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v064",
+      "en": "test a hypothesis",
+      "pl": "sprawdzić hipotezę",
+      "przyklad": "The experiment tested the hypothesis.",
+      "poziom": "PR",
+      "grupa": "nauka"
+    },
+    {
+      "id": "ang-12-v065",
+      "en": "invent / invention / inventor",
+      "pl": "wynaleźć / wynalazek / wynalazca",
+      "przyklad": "Who invented the light bulb?",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v066",
+      "en": "breakthrough",
+      "pl": "przełom",
+      "przyklad": "It was a major breakthrough in medicine.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v067",
+      "en": "cutting-edge",
+      "pl": "najnowocześniejszy, pionierski",
+      "przyklad": "They use cutting-edge technology.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v068",
+      "en": "innovation / innovative",
+      "pl": "innowacja / innowacyjny",
+      "przyklad": "The company is famous for innovation.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v069",
+      "en": "develop / development",
+      "pl": "rozwijać, opracować / rozwój",
+      "przyklad": "They developed a new vaccine.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v070",
+      "en": "progress",
+      "pl": "postęp (niepoliczalne)",
+      "przyklad": "Technology has made great progress.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v071",
+      "en": "advanced",
+      "pl": "zaawansowany",
+      "przyklad": "This is an advanced model.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v072",
+      "en": "outdated / obsolete",
+      "pl": "przestarzały",
+      "przyklad": "Fax machines are obsolete.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v073",
+      "en": "patent",
+      "pl": "patent",
+      "przyklad": "He took out a patent on his idea.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v074",
+      "en": "engineering",
+      "pl": "inżynieria",
+      "przyklad": "She wants to study engineering.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v075",
+      "en": "technology / technological",
+      "pl": "technika, technologia / technologiczny",
+      "przyklad": "Technology changes our lives.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v076",
+      "en": "electric / electronic / electrical",
+      "pl": "elektryczny (na prąd) / elektroniczny / elektryczny (dot. elektryczności)",
+      "przyklad": "Electric cars are quiet.",
+      "poziom": "PR",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v077",
+      "en": "wheel / steam engine / light bulb",
+      "pl": "koło / maszyna parowa / żarówka",
+      "przyklad": "The steam engine changed industry.",
+      "poziom": "PP",
+      "grupa": "wynalazki"
+    },
+    {
+      "id": "ang-12-v078",
+      "en": "artificial intelligence (AI)",
+      "pl": "sztuczna inteligencja",
+      "przyklad": "AI can write texts and draw pictures.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v079",
+      "en": "robot / robotics",
+      "pl": "robot / robotyka",
+      "przyklad": "Robots work in many factories.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v080",
+      "en": "drone",
+      "pl": "dron",
+      "przyklad": "The parcel was delivered by drone.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v081",
+      "en": "virtual reality (VR)",
+      "pl": "rzeczywistość wirtualna",
+      "przyklad": "VR headsets are popular with gamers.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v082",
+      "en": "3D printer",
+      "pl": "drukarka 3D",
+      "przyklad": "They printed a house with a 3D printer.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v083",
+      "en": "self-driving car",
+      "pl": "samochód autonomiczny",
+      "przyklad": "Self-driving cars are being tested.",
+      "poziom": "PR",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v084",
+      "en": "smart home",
+      "pl": "inteligentny dom",
+      "przyklad": "In a smart home you control lights with your phone.",
+      "poziom": "PR",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v085",
+      "en": "automation / automated",
+      "pl": "automatyzacja / zautomatyzowany",
+      "przyklad": "Automation may replace some jobs.",
+      "poziom": "PR",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v086",
+      "en": "algorithm",
+      "pl": "algorytm",
+      "przyklad": "The algorithm decides what you see.",
+      "poziom": "PR",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v087",
+      "en": "chatbot",
+      "pl": "chatbot",
+      "przyklad": "I asked a chatbot for help.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v088",
+      "en": "renewable energy / solar panel",
+      "pl": "energia odnawialna / panel słoneczny",
+      "przyklad": "We have solar panels on our roof.",
+      "poziom": "PP",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v089",
+      "en": "hacker / hack",
+      "pl": "haker / włamać się (do systemu)",
+      "przyklad": "Hackers stole millions of passwords.",
+      "poziom": "PP",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v090",
+      "en": "cyberbullying",
+      "pl": "cyberprzemoc",
+      "przyklad": "Cyberbullying is a serious problem.",
+      "poziom": "PP",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v091",
+      "en": "personal data",
+      "pl": "dane osobowe",
+      "przyklad": "Never share your personal data online.",
+      "poziom": "PP",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v092",
+      "en": "scam / phishing",
+      "pl": "oszustwo / wyłudzanie danych",
+      "przyklad": "That email is a phishing scam.",
+      "poziom": "PR",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v093",
+      "en": "identity theft",
+      "pl": "kradzież tożsamości",
+      "przyklad": "Identity theft is increasing.",
+      "poziom": "PR",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v094",
+      "en": "security / secure",
+      "pl": "bezpieczeństwo / bezpieczny",
+      "przyklad": "Is this website secure?",
+      "poziom": "PP",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v095",
+      "en": "surveillance",
+      "pl": "inwigilacja, monitoring",
+      "przyklad": "Cameras provide surveillance in the city.",
+      "poziom": "PR",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v096",
+      "en": "addicted to technology",
+      "pl": "uzależniony od technologii",
+      "przyklad": "Many teens are addicted to technology.",
+      "poziom": "PP",
+      "grupa": "bezpieczenstwo"
+    },
+    {
+      "id": "ang-12-v097",
+      "en": "set up",
+      "pl": "skonfigurować, zainstalować",
+      "przyklad": "Can you help me set up my new phone?",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-12-v098",
+      "en": "turn down",
+      "pl": "ściszyć",
+      "przyklad": "Turn the volume down, please.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-12-v099",
+      "en": "make a discovery",
+      "pl": "dokonać odkrycia",
+      "przyklad": "They made an important discovery.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-12-v100",
+      "en": "invent → invention, inventor, inventive",
+      "pl": "rodzina wyrazu: wynaleźć",
+      "przyklad": "The printing press was a great invention.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-12-v101",
+      "en": "discover → discovery",
+      "pl": "rodzina wyrazu: odkryć",
+      "przyklad": "It was an amazing discovery.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-12-v102",
+      "en": "electric → electricity",
+      "pl": "rodzina wyrazu: elektryczny",
+      "przyklad": "The village had no electricity.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-12-v103",
+      "en": "USB stick / hard drive",
+      "pl": "pendrive / dysk twardy",
+      "przyklad": "I saved my project on a USB stick.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v104",
+      "en": "plug",
+      "pl": "wtyczka",
+      "przyklad": "Pull out the plug before cleaning it.",
+      "poziom": "PP",
+      "grupa": "urzadzenia"
+    },
+    {
+      "id": "ang-12-v105",
+      "en": "swipe",
+      "pl": "przesunąć palcem (po ekranie)",
+      "przyklad": "Swipe left to see more photos.",
+      "poziom": "PR",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v106",
+      "en": "online / offline",
+      "pl": "w sieci / bez sieci",
+      "przyklad": "You can use the map offline.",
+      "poziom": "PP",
+      "grupa": "internet"
+    },
+    {
+      "id": "ang-12-v107",
+      "en": "wearable technology",
+      "pl": "technologia ubieralna",
+      "przyklad": "Wearable technology monitors your health.",
+      "poziom": "PR",
+      "grupa": "nowe-tech"
+    },
+    {
+      "id": "ang-12-v108",
+      "en": "space station / satellite",
+      "pl": "stacja kosmiczna / satelita",
+      "przyklad": "The satellite sends data to Earth.",
+      "poziom": "PP",
+      "grupa": "nauka"
+    }
+  ]
+}

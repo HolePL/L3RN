@@ -187,14 +187,16 @@
             {
               "id": "mat-05-05",
               "tytul": "Proporcjonalność odwrotna, funkcja y = a/x (V.13)",
-              "status": "planowany",
-              "wizualizacja": "Hiperbola z suwakiem a: zmiana ćwiartek dla a < 0"
+              "status": "gotowy",
+              "wizualizacja": "Hiperbola z suwakiem a: zmiana ćwiartek dla a < 0",
+              "plik": "matematyka/moduly/mat-05-05-proporcjonalnosc-odwrotna.md"
             },
             {
               "id": "mat-05-06",
               "tytul": "Funkcja wykładnicza i logarytmiczna w zastosowaniach (V.14)",
-              "status": "planowany",
-              "wizualizacja": "y = aˣ z suwakiem podstawy: wzrost dla a > 1, spadek dla 0 < a < 1, wspólny punkt (0, 1)"
+              "status": "gotowy",
+              "wizualizacja": "y = aˣ z suwakiem podstawy: wzrost dla a > 1, spadek dla 0 < a < 1, wspólny punkt (0, 1)",
+              "plik": "matematyka/moduly/mat-05-06-funkcja-wykladnicza.md"
             },
             {
               "id": "mat-05-07",
@@ -762,7 +764,9 @@
             {
               "id": "lek-lalka",
               "tytul": "Lalka",
-              "autor": "Bolesław Prus"
+              "autor": "Bolesław Prus",
+              "plik": "polski/lektury/lek-lalka.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-potop",
@@ -782,7 +786,9 @@
           "warto_znac": [
             "Eliza Orzeszkowa, Nad Niemnem",
             "Bolesław Prus, Kamizelka"
-          ]
+          ],
+          "plik": "polski/epoki/pol-08-pozytywizm.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-09",
@@ -1095,7 +1101,9 @@
             {
               "id": "ang-12",
               "tytul": "Nauka i technika + mowa zależna (reported speech)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-12-nauka-technika-mowa-zalezna.md",
+              "slownictwo": "angielski/moduly/ang-12-slownictwo.json"
             },
             {
               "id": "ang-13",
@@ -1146,7 +1154,8 @@
             {
               "id": "ang-B6",
               "tytul": "List formalny, rozprawka, artykuł publicystyczny (PR, 200–250 słów)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-B6-dluzsze-formy-pisemne.md"
             },
             {
               "id": "ang-B7",
