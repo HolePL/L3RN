@@ -1,0 +1,863 @@
+{
+  "id": "ang-13-slownictwo",
+  "modul": "ang-13",
+  "obszar": "swiat-przyrody",
+  "hasla": [
+    {
+      "id": "ang-13-v001",
+      "en": "mountain range",
+      "pl": "pasmo górskie",
+      "przyklad": "The Tatras are a mountain range in the south of Poland.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v002",
+      "en": "summit",
+      "pl": "szczyt (góry)",
+      "przyklad": "We reached the summit at noon.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v003",
+      "en": "valley",
+      "pl": "dolina",
+      "przyklad": "The village lies in a green valley.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v004",
+      "en": "hill",
+      "pl": "wzgórze",
+      "przyklad": "Our house is on a hill.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v005",
+      "en": "cliff",
+      "pl": "klif",
+      "przyklad": "Don't go too close to the edge of the cliff.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v006",
+      "en": "cave",
+      "pl": "jaskinia",
+      "przyklad": "Bats live in this cave.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v007",
+      "en": "waterfall",
+      "pl": "wodospad",
+      "przyklad": "The waterfall is 30 metres high.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v008",
+      "en": "stream (small river) / river bank",
+      "pl": "strumień / brzeg rzeki",
+      "przyklad": "We had a picnic on the river bank.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v009",
+      "en": "pond / lake",
+      "pl": "staw / jezioro",
+      "przyklad": "There are frogs in the pond.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v010",
+      "en": "desert",
+      "pl": "pustynia",
+      "przyklad": "It hardly ever rains in the desert.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v011",
+      "en": "rainforest",
+      "pl": "las deszczowy",
+      "przyklad": "Rainforests produce a lot of oxygen.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v012",
+      "en": "meadow / field",
+      "pl": "łąka / pole",
+      "przyklad": "Cows were standing in the meadow.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v013",
+      "en": "swamp / marsh",
+      "pl": "bagno, mokradło",
+      "przyklad": "The Biebrza marshes are home to many birds.",
+      "poziom": "PR",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v014",
+      "en": "glacier",
+      "pl": "lodowiec",
+      "przyklad": "The glacier is melting fast.",
+      "poziom": "PR",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v015",
+      "en": "ocean / sea level",
+      "pl": "ocean / poziom morza",
+      "przyklad": "Sea levels are rising.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v016",
+      "en": "weather forecast",
+      "pl": "prognoza pogody",
+      "przyklad": "The weather forecast says it will rain.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v017",
+      "en": "sunny / cloudy / foggy",
+      "pl": "słonecznie / pochmurno / mglisto",
+      "przyklad": "It was foggy in the morning.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v018",
+      "en": "windy / stormy",
+      "pl": "wietrznie / burzowo",
+      "przyklad": "It's too windy to go sailing.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v019",
+      "en": "freezing / chilly",
+      "pl": "mroźno / chłodno",
+      "przyklad": "It's freezing outside!",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v020",
+      "en": "boiling / scorching",
+      "pl": "upalnie",
+      "przyklad": "It was scorching hot in July.",
+      "poziom": "PR",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v021",
+      "en": "shower (of rain) / drizzle",
+      "pl": "przelotny deszcz / mżawka",
+      "przyklad": "There may be a few showers in the afternoon.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v022",
+      "en": "pour with rain",
+      "pl": "lać (o deszczu)",
+      "przyklad": "It's pouring with rain.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v023",
+      "en": "hail / sleet",
+      "pl": "grad / deszcz ze śniegiem",
+      "przyklad": "The hail damaged the cars.",
+      "poziom": "PR",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v024",
+      "en": "thunder / lightning",
+      "pl": "grzmot / błyskawica",
+      "przyklad": "The tree was struck by lightning.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v025",
+      "en": "heatwave",
+      "pl": "fala upałów",
+      "przyklad": "Europe is suffering from a heatwave.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v026",
+      "en": "drought",
+      "pl": "susza",
+      "przyklad": "The drought destroyed the crops.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v027",
+      "en": "temperature (weather) / degrees",
+      "pl": "temperatura / stopnie",
+      "przyklad": "The temperature dropped to minus ten degrees.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v028",
+      "en": "humid / dry",
+      "pl": "wilgotny, parny / suchy",
+      "przyklad": "The air is very humid today.",
+      "poziom": "PR",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v029",
+      "en": "climate / climate change",
+      "pl": "klimat / zmiana klimatu",
+      "przyklad": "Climate change affects everyone.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v030",
+      "en": "season (of the year)",
+      "pl": "pora roku",
+      "przyklad": "Autumn is my favourite season.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v031",
+      "en": "rainbow",
+      "pl": "tęcza",
+      "przyklad": "After the storm we saw a rainbow.",
+      "poziom": "PP",
+      "grupa": "pogoda"
+    },
+    {
+      "id": "ang-13-v032",
+      "en": "mammal / reptile / amphibian",
+      "pl": "ssak / gad / płaz",
+      "przyklad": "Whales are mammals, not fish.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v033",
+      "en": "insect / bee",
+      "pl": "owad / pszczoła",
+      "przyklad": "Bees are important insects.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v034",
+      "en": "species",
+      "pl": "gatunek (l.poj. = l.mn.)",
+      "przyklad": "This species is very rare.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v035",
+      "en": "wildlife",
+      "pl": "dzika przyroda, dzikie zwierzęta",
+      "przyklad": "The park is famous for its wildlife.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v036",
+      "en": "endangered / extinct",
+      "pl": "zagrożony wyginięciem / wymarły",
+      "przyklad": "Dinosaurs are extinct.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v037",
+      "en": "habitat",
+      "pl": "siedlisko, środowisko życia",
+      "przyklad": "Forests are the natural habitat of bears.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v038",
+      "en": "predator / prey",
+      "pl": "drapieżnik / ofiara",
+      "przyklad": "Wolves are predators.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v039",
+      "en": "fur / feathers / scales",
+      "pl": "futro / pióra / łuski",
+      "przyklad": "Polar bears have thick fur.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v040",
+      "en": "nest / burrow",
+      "pl": "gniazdo / nora",
+      "przyklad": "The birds built a nest in our garden.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v041",
+      "en": "hunt / hunter",
+      "pl": "polować / myśliwy",
+      "przyklad": "Owls hunt at night.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v042",
+      "en": "migrate / migration",
+      "pl": "migrować / migracja",
+      "przyklad": "Storks migrate to Africa.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v043",
+      "en": "hibernate",
+      "pl": "zapadać w sen zimowy",
+      "przyklad": "Bears hibernate in winter.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v044",
+      "en": "bison / wolf / lynx",
+      "pl": "żubr / wilk / ryś",
+      "przyklad": "European bison live in Białowieża Forest.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v045",
+      "en": "stork / eagle / owl",
+      "pl": "bocian / orzeł / sowa",
+      "przyklad": "The white eagle is a Polish symbol.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v046",
+      "en": "whale / dolphin / shark",
+      "pl": "wieloryb / delfin / rekin",
+      "przyklad": "We saw dolphins near the coast.",
+      "poziom": "PP",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v047",
+      "en": "poaching / poacher",
+      "pl": "kłusownictwo / kłusownik",
+      "przyklad": "Poaching threatens elephants.",
+      "poziom": "PR",
+      "grupa": "zwierzeta"
+    },
+    {
+      "id": "ang-13-v048",
+      "en": "plant (living thing) / grow",
+      "pl": "roślina, sadzić / rosnąć",
+      "przyklad": "We planted tomatoes in the garden.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v049",
+      "en": "tree / branch (of a tree) / trunk",
+      "pl": "drzewo / gałąź / pień",
+      "przyklad": "The branch broke in the wind.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v050",
+      "en": "leaf (leaves) / root",
+      "pl": "liść (liście) / korzeń",
+      "przyklad": "The leaves turn red in autumn.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v051",
+      "en": "bush / grass",
+      "pl": "krzak / trawa",
+      "przyklad": "A rabbit was hiding in the bush.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v052",
+      "en": "bloom / blossom",
+      "pl": "kwitnąć / kwiat (drzew)",
+      "przyklad": "Cherry trees blossom in spring.",
+      "poziom": "PR",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v053",
+      "en": "seed / crop",
+      "pl": "nasiono / plon, uprawa",
+      "przyklad": "Farmers lost their crops.",
+      "poziom": "PR",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v054",
+      "en": "mushroom",
+      "pl": "grzyb",
+      "przyklad": "We went mushroom picking.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v055",
+      "en": "oak / pine / birch",
+      "pl": "dąb / sosna / brzoza",
+      "przyklad": "Pine forests cover much of Poland.",
+      "poziom": "PP",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v056",
+      "en": "natural disaster",
+      "pl": "klęska żywiołowa",
+      "przyklad": "Floods are the most common natural disaster in Poland.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v057",
+      "en": "earthquake",
+      "pl": "trzęsienie ziemi",
+      "przyklad": "The earthquake destroyed the city.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v058",
+      "en": "volcano / erupt / eruption",
+      "pl": "wulkan / wybuchnąć / erupcja",
+      "przyklad": "The volcano erupted last year.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v059",
+      "en": "hurricane / tornado",
+      "pl": "huragan / tornado",
+      "przyklad": "The hurricane hit the coast.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v060",
+      "en": "tsunami",
+      "pl": "tsunami",
+      "przyklad": "The tsunami was caused by an earthquake.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v061",
+      "en": "flood / be flooded",
+      "pl": "powódź / zostać zalanym",
+      "przyklad": "Our basement was flooded.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v062",
+      "en": "wildfire / forest fire",
+      "pl": "pożar lasu",
+      "przyklad": "Wildfires spread quickly in dry weather.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v063",
+      "en": "avalanche / landslide",
+      "pl": "lawina / osuwisko",
+      "przyklad": "An avalanche blocked the road.",
+      "poziom": "PR",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v064",
+      "en": "victim / survivor",
+      "pl": "ofiara / ocalały",
+      "przyklad": "There were no victims, all survived.",
+      "poziom": "PP",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v065",
+      "en": "evacuate / evacuation",
+      "pl": "ewakuować / ewakuacja",
+      "przyklad": "Thousands of people were evacuated.",
+      "poziom": "PR",
+      "grupa": "katastrofy"
+    },
+    {
+      "id": "ang-13-v066",
+      "en": "air / water pollution",
+      "pl": "zanieczyszczenie powietrza / wody",
+      "przyklad": "Air pollution is a big problem in winter.",
+      "poziom": "PP",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v067",
+      "en": "smog",
+      "pl": "smog",
+      "przyklad": "Smog is caused by burning coal.",
+      "poziom": "PP",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v068",
+      "en": "global warming",
+      "pl": "globalne ocieplenie",
+      "przyklad": "Global warming is melting the ice.",
+      "poziom": "PP",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v069",
+      "en": "greenhouse effect / greenhouse gases",
+      "pl": "efekt cieplarniany / gazy cieplarniane",
+      "przyklad": "Cars produce greenhouse gases.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v070",
+      "en": "deforestation",
+      "pl": "wylesianie",
+      "przyklad": "Deforestation destroys habitats.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v071",
+      "en": "exhaust fumes / emissions",
+      "pl": "spaliny / emisja",
+      "przyklad": "Exhaust fumes pollute the air.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v072",
+      "en": "waste / litter",
+      "pl": "odpady / śmieci (porzucone)",
+      "przyklad": "Plastic waste ends up in the ocean.",
+      "poziom": "PP",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v073",
+      "en": "oil spill",
+      "pl": "wyciek ropy",
+      "przyklad": "The oil spill killed many seabirds.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v074",
+      "en": "fossil fuels",
+      "pl": "paliwa kopalne",
+      "przyklad": "We must stop burning fossil fuels.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v075",
+      "en": "ozone layer",
+      "pl": "warstwa ozonowa",
+      "przyklad": "The ozone layer protects us from UV rays.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v076",
+      "en": "acid rain",
+      "pl": "kwaśny deszcz",
+      "przyklad": "Acid rain damages forests.",
+      "poziom": "PR",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v077",
+      "en": "threaten / threat",
+      "pl": "zagrażać / zagrożenie",
+      "przyklad": "Pollution threatens wildlife.",
+      "poziom": "PP",
+      "grupa": "zagrozenia"
+    },
+    {
+      "id": "ang-13-v078",
+      "en": "environment / environmental",
+      "pl": "środowisko / środowiskowy",
+      "przyklad": "We must protect the environment.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v079",
+      "en": "environmentally friendly / eco-friendly",
+      "pl": "przyjazny dla środowiska",
+      "przyklad": "Bikes are eco-friendly.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v080",
+      "en": "recycle / recycling bin",
+      "pl": "przetwarzać / pojemnik na surowce wtórne",
+      "przyklad": "Put the bottles in the recycling bin.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v081",
+      "en": "reduce / reuse",
+      "pl": "ograniczać / używać ponownie",
+      "przyklad": "Reduce, reuse, recycle!",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v082",
+      "en": "save energy / water",
+      "pl": "oszczędzać energię / wodę",
+      "przyklad": "Turn off the lights to save energy.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v083",
+      "en": "carbon footprint",
+      "pl": "ślad węglowy",
+      "przyklad": "Flying increases your carbon footprint.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v084",
+      "en": "wind farm / wind turbine",
+      "pl": "farma wiatrowa / turbina wiatrowa",
+      "przyklad": "A new wind farm was built on the coast.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v085",
+      "en": "national park / nature reserve",
+      "pl": "park narodowy / rezerwat przyrody",
+      "przyklad": "Hunting is banned in the national park.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v086",
+      "en": "conservation / conservationist",
+      "pl": "ochrona przyrody / działacz na rzecz przyrody",
+      "przyklad": "Conservationists saved the bison.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v087",
+      "en": "sustainable",
+      "pl": "zrównoważony",
+      "przyklad": "We need sustainable farming.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v088",
+      "en": "biodegradable",
+      "pl": "biodegradowalny",
+      "przyklad": "Use biodegradable bags.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v089",
+      "en": "single-use plastic",
+      "pl": "plastik jednorazowy",
+      "przyklad": "The EU banned some single-use plastics.",
+      "poziom": "PR",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v090",
+      "en": "climate activist / protest",
+      "pl": "aktywista klimatyczny / protest",
+      "przyklad": "Climate activists organised a protest.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v091",
+      "en": "organic",
+      "pl": "ekologiczny (żywność)",
+      "przyklad": "She only buys organic vegetables.",
+      "poziom": "PP",
+      "grupa": "ochrona"
+    },
+    {
+      "id": "ang-13-v092",
+      "en": "planet / solar system",
+      "pl": "planeta / układ słoneczny",
+      "przyklad": "Mars is a planet in our solar system.",
+      "poziom": "PP",
+      "grupa": "kosmos"
+    },
+    {
+      "id": "ang-13-v093",
+      "en": "the Earth / the Moon / the Sun",
+      "pl": "Ziemia / Księżyc / Słońce",
+      "przyklad": "The Moon goes round the Earth.",
+      "poziom": "PP",
+      "grupa": "kosmos"
+    },
+    {
+      "id": "ang-13-v094",
+      "en": "star / galaxy",
+      "pl": "gwiazda / galaktyka",
+      "przyklad": "There are billions of stars in our galaxy.",
+      "poziom": "PP",
+      "grupa": "kosmos"
+    },
+    {
+      "id": "ang-13-v095",
+      "en": "full moon / eclipse",
+      "pl": "pełnia / zaćmienie",
+      "przyklad": "We watched the solar eclipse.",
+      "poziom": "PR",
+      "grupa": "kosmos"
+    },
+    {
+      "id": "ang-13-v096",
+      "en": "die out",
+      "pl": "wymrzeć",
+      "przyklad": "Many species are dying out.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-13-v097",
+      "en": "cut down (trees)",
+      "pl": "wycinać (drzewa)",
+      "przyklad": "They cut down the old forest.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-13-v098",
+      "en": "clear up",
+      "pl": "przejaśnić się",
+      "przyklad": "The sky cleared up in the afternoon.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-13-v099",
+      "en": "it's raining cats and dogs",
+      "pl": "leje jak z cebra",
+      "przyklad": "Take an umbrella, it's raining cats and dogs.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-13-v100",
+      "en": "pollutant",
+      "pl": "substancja zanieczyszczająca",
+      "przyklad": "Factories release pollutants into rivers.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-13-v101",
+      "en": "predict → predictable, unpredictable",
+      "pl": "rodzina wyrazu: przewidywać",
+      "przyklad": "The weather is unpredictable.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-13-v102",
+      "en": "destroy → destruction, destructive",
+      "pl": "rodzina wyrazu: niszczyć",
+      "przyklad": "The storm was very destructive.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-13-v103",
+      "en": "nature → natural, unnatural",
+      "pl": "rodzina wyrazu: przyroda",
+      "przyklad": "It's a natural process.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-13-v104",
+      "en": "danger → endanger, dangerous",
+      "pl": "rodzina wyrazu: niebezpieczeństwo",
+      "przyklad": "Tourism can endanger rare plants.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-13-v105",
+      "en": "moss / fern",
+      "pl": "mech / paproć",
+      "przyklad": "Moss grows on the north side of trees.",
+      "poziom": "PR",
+      "grupa": "rosliny"
+    },
+    {
+      "id": "ang-13-v106",
+      "en": "Arctic / Antarctic",
+      "pl": "Arktyka / Antarktyda",
+      "przyklad": "Penguins live in the Antarctic, not the Arctic.",
+      "poziom": "PP",
+      "grupa": "krajobraz"
+    },
+    {
+      "id": "ang-13-v107",
+      "en": "vegetation",
+      "pl": "roślinność",
+      "przyklad": "There is little vegetation in the desert.",
+      "poziom": "PR",
+      "grupa": "rosliny"
+    }
+  ]
+}

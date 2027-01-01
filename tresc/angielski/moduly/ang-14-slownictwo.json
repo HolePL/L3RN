@@ -1,0 +1,807 @@
+{
+  "id": "ang-14-slownictwo",
+  "modul": "ang-14",
+  "obszar": "panstwo-i-spoleczenstwo",
+  "hasla": [
+    {
+      "id": "ang-14-v001",
+      "en": "state / country",
+      "pl": "państwo / kraj",
+      "przyklad": "Poland is a member state of the EU.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v002",
+      "en": "government",
+      "pl": "rząd",
+      "przyklad": "The government announced new reforms.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v003",
+      "en": "parliament / MP",
+      "pl": "parlament / poseł",
+      "przyklad": "The MP voted against the bill.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v004",
+      "en": "president / prime minister",
+      "pl": "prezydent / premier",
+      "przyklad": "The prime minister met the president.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v005",
+      "en": "minister / ministry",
+      "pl": "minister / ministerstwo",
+      "przyklad": "She is the minister of education.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v006",
+      "en": "democracy / democratic",
+      "pl": "demokracja / demokratyczny",
+      "przyklad": "Free elections are the basis of democracy.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v007",
+      "en": "dictatorship / dictator",
+      "pl": "dyktatura / dyktator",
+      "przyklad": "People suffered under the dictatorship.",
+      "poziom": "PR",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v008",
+      "en": "monarchy / king / queen",
+      "pl": "monarchia / król / królowa",
+      "przyklad": "The UK is a constitutional monarchy.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v009",
+      "en": "constitution",
+      "pl": "konstytucja",
+      "przyklad": "The constitution guarantees freedom of speech.",
+      "poziom": "PR",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v010",
+      "en": "power / in power",
+      "pl": "władza / u władzy",
+      "przyklad": "The party has been in power for eight years.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v011",
+      "en": "rule / ruler (of a country)",
+      "pl": "rządzić / władca",
+      "przyklad": "The king ruled for 40 years.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v012",
+      "en": "local authorities / council",
+      "pl": "władze lokalne / rada miasta",
+      "przyklad": "The council decided to build a new park.",
+      "poziom": "PR",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v013",
+      "en": "mayor",
+      "pl": "burmistrz, prezydent miasta",
+      "przyklad": "The mayor opened the new bridge.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v014",
+      "en": "border",
+      "pl": "granica",
+      "przyklad": "We crossed the border at night.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v015",
+      "en": "army / soldier",
+      "pl": "armia / żołnierz",
+      "przyklad": "He served in the army for two years.",
+      "poziom": "PP",
+      "grupa": "panstwo"
+    },
+    {
+      "id": "ang-14-v016",
+      "en": "election / elect",
+      "pl": "wybory / wybierać (w głosowaniu)",
+      "przyklad": "She was elected mayor.",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v017",
+      "en": "vote / voter",
+      "pl": "głosować, głos / wyborca",
+      "przyklad": "Every vote counts.",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v018",
+      "en": "run for (president)",
+      "pl": "kandydować na (prezydenta)",
+      "przyklad": "He is running for president.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v019",
+      "en": "election campaign",
+      "pl": "kampania wyborcza",
+      "przyklad": "The election campaign was very aggressive.",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v020",
+      "en": "political party",
+      "pl": "partia polityczna",
+      "przyklad": "Which political party do you support?",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v021",
+      "en": "politics / politician / policy",
+      "pl": "polityka (dziedzina) / polityk / polityka (program)",
+      "przyklad": "The new policy was criticised by politicians.",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v022",
+      "en": "referendum",
+      "pl": "referendum",
+      "przyklad": "The country held a referendum on EU membership.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v023",
+      "en": "ballot / polling station",
+      "pl": "karta do głosowania / lokal wyborczy",
+      "przyklad": "The polling station opens at 7 a.m.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v024",
+      "en": "turnout",
+      "pl": "frekwencja",
+      "przyklad": "Turnout was over 70 per cent.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v025",
+      "en": "left-wing / right-wing",
+      "pl": "lewicowy / prawicowy",
+      "przyklad": "He has left-wing views.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v026",
+      "en": "opposition",
+      "pl": "opozycja",
+      "przyklad": "The opposition criticised the budget.",
+      "poziom": "PR",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v027",
+      "en": "reform",
+      "pl": "reforma",
+      "przyklad": "The education reform was controversial.",
+      "poziom": "PP",
+      "grupa": "wybory"
+    },
+    {
+      "id": "ang-14-v028",
+      "en": "law / legal / illegal",
+      "pl": "prawo / legalny / nielegalny",
+      "przyklad": "It's illegal to drive without a licence.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v029",
+      "en": "obey the law",
+      "pl": "przestrzegać prawa",
+      "przyklad": "Everyone must obey the law.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v030",
+      "en": "pass a law / bill",
+      "pl": "uchwalić ustawę / projekt ustawy",
+      "przyklad": "Parliament passed a new law.",
+      "poziom": "PR",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v031",
+      "en": "ban",
+      "pl": "zakaz, zakazywać",
+      "przyklad": "Smoking is banned in restaurants.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v032",
+      "en": "court (of law) / trial",
+      "pl": "sąd / proces",
+      "przyklad": "The trial lasted three months.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v033",
+      "en": "judge / jury",
+      "pl": "sędzia / ława przysięgłych",
+      "przyklad": "The judge sentenced him to five years.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v034",
+      "en": "guilty / innocent",
+      "pl": "winny / niewinny",
+      "przyklad": "The jury found her not guilty.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v035",
+      "en": "sentence / be sentenced to",
+      "pl": "wyrok / zostać skazanym na",
+      "przyklad": "He was sentenced to ten years in prison.",
+      "poziom": "PR",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v036",
+      "en": "fine / be fined",
+      "pl": "grzywna / zostać ukaranym grzywną",
+      "przyklad": "I was fined for speeding.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v037",
+      "en": "prison / prisoner",
+      "pl": "więzienie / więzień",
+      "przyklad": "He spent two years in prison.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v038",
+      "en": "witness",
+      "pl": "świadek",
+      "przyklad": "The witness saw everything.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v039",
+      "en": "accuse of / charge with",
+      "pl": "oskarżyć o / postawić zarzut",
+      "przyklad": "He was charged with fraud.",
+      "poziom": "PR",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v040",
+      "en": "rights / human rights",
+      "pl": "prawa / prawa człowieka",
+      "przyklad": "Everyone has the right to a fair trial.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v041",
+      "en": "crime / criminal",
+      "pl": "przestępstwo / przestępca",
+      "przyklad": "Crime in the city has fallen.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v042",
+      "en": "theft / thief",
+      "pl": "kradzież / złodziej",
+      "przyklad": "Car theft is common here.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v043",
+      "en": "burglary / burglar",
+      "pl": "włamanie / włamywacz",
+      "przyklad": "There was a burglary next door.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v044",
+      "en": "robbery / robber / rob",
+      "pl": "rozbój, napad / rabuś / okraść",
+      "przyklad": "Two men robbed a petrol station.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v045",
+      "en": "shoplifting / shoplifter",
+      "pl": "kradzież sklepowa / złodziej sklepowy",
+      "przyklad": "The shoplifter was caught on camera.",
+      "poziom": "PR",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v046",
+      "en": "murder / murderer",
+      "pl": "morderstwo / morderca",
+      "przyklad": "The murder shocked the town.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v047",
+      "en": "kidnap / kidnapping",
+      "pl": "porwać / porwanie",
+      "przyklad": "The businessman was kidnapped.",
+      "poziom": "PR",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v048",
+      "en": "vandalism / vandal",
+      "pl": "wandalizm / wandal",
+      "przyklad": "Vandals destroyed the bus stop.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v049",
+      "en": "fraud",
+      "pl": "oszustwo (finansowe)",
+      "przyklad": "Tax fraud is a serious crime.",
+      "poziom": "PR",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v050",
+      "en": "bribe / bribery / corruption",
+      "pl": "łapówka / przekupstwo / korupcja",
+      "przyklad": "The official took a bribe.",
+      "poziom": "PR",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v051",
+      "en": "arrest / suspect",
+      "pl": "aresztować / podejrzany",
+      "przyklad": "The police arrested two suspects.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v052",
+      "en": "police officer / investigate",
+      "pl": "policjant / prowadzić śledztwo",
+      "przyklad": "The police are investigating the case.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v053",
+      "en": "report a crime",
+      "pl": "zgłosić przestępstwo",
+      "przyklad": "You should report the theft to the police.",
+      "poziom": "PP",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v054",
+      "en": "poverty / poor",
+      "pl": "bieda / biedny",
+      "przyklad": "Millions of people live in poverty.",
+      "poziom": "PP",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v055",
+      "en": "homelessness",
+      "pl": "bezdomność",
+      "przyklad": "The charity helps homeless people.",
+      "poziom": "PP",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v056",
+      "en": "discrimination / discriminate against",
+      "pl": "dyskryminacja / dyskryminować",
+      "przyklad": "It's wrong to discriminate against women.",
+      "poziom": "PP",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v057",
+      "en": "racism / racist",
+      "pl": "rasizm / rasista",
+      "przyklad": "Racism has no place in sport.",
+      "poziom": "PP",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v058",
+      "en": "inequality / equality",
+      "pl": "nierówność / równość",
+      "przyklad": "There is still inequality between men and women.",
+      "poziom": "PR",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v059",
+      "en": "violence / violent",
+      "pl": "przemoc / brutalny",
+      "przyklad": "Violence is never the answer.",
+      "poziom": "PP",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v060",
+      "en": "ageing population",
+      "pl": "starzejące się społeczeństwo",
+      "przyklad": "Europe has an ageing population.",
+      "poziom": "PR",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v061",
+      "en": "social benefits / welfare",
+      "pl": "zasiłki / opieka socjalna",
+      "przyklad": "He lives on social benefits.",
+      "poziom": "PR",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v062",
+      "en": "minority / majority",
+      "pl": "mniejszość / większość",
+      "przyklad": "The law protects national minorities.",
+      "poziom": "PR",
+      "grupa": "problemy-spol"
+    },
+    {
+      "id": "ang-14-v063",
+      "en": "citizen / citizenship",
+      "pl": "obywatel / obywatelstwo",
+      "przyklad": "She applied for Polish citizenship.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v064",
+      "en": "taxpayer",
+      "pl": "podatnik",
+      "przyklad": "Taxpayers fund public services.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v065",
+      "en": "official",
+      "pl": "urzędnik",
+      "przyklad": "A government official answered our questions.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v066",
+      "en": "public services",
+      "pl": "usługi publiczne",
+      "przyklad": "Public services need more money.",
+      "poziom": "PR",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v067",
+      "en": "community",
+      "pl": "społeczność",
+      "przyklad": "The local community organised a festival.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v068",
+      "en": "society / social",
+      "pl": "społeczeństwo / społeczny",
+      "przyklad": "Modern society depends on technology.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v069",
+      "en": "nation / national",
+      "pl": "naród / narodowy",
+      "przyklad": "The whole nation watched the match.",
+      "poziom": "PP",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v070",
+      "en": "freedom of speech",
+      "pl": "wolność słowa",
+      "przyklad": "Freedom of speech is a basic right.",
+      "poziom": "PR",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v071",
+      "en": "the European Union (EU)",
+      "pl": "Unia Europejska",
+      "przyklad": "Poland joined the EU in 2004.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v072",
+      "en": "the United Nations (UN)",
+      "pl": "Organizacja Narodów Zjednoczonych",
+      "przyklad": "The UN was founded in 1945.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v073",
+      "en": "NATO",
+      "pl": "NATO (Pakt Północnoatlantycki)",
+      "przyklad": "Poland joined NATO in 1999.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v074",
+      "en": "charity / donate",
+      "pl": "organizacja charytatywna / przekazać darowiznę",
+      "przyklad": "We donated money to a charity.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v075",
+      "en": "refugee / asylum",
+      "pl": "uchodźca / azyl",
+      "przyklad": "Many refugees came to Poland in 2022.",
+      "poziom": "PR",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v076",
+      "en": "immigrant / emigrate",
+      "pl": "imigrant / emigrować",
+      "przyklad": "His grandparents emigrated to the USA.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v077",
+      "en": "war / peace",
+      "pl": "wojna / pokój",
+      "przyklad": "Everyone wants peace.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v078",
+      "en": "terrorism / terrorist attack",
+      "pl": "terroryzm / zamach terrorystyczny",
+      "przyklad": "The terrorist attack shocked Europe.",
+      "poziom": "PR",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v079",
+      "en": "humanitarian aid",
+      "pl": "pomoc humanitarna",
+      "przyklad": "The EU sent humanitarian aid.",
+      "poziom": "PR",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v080",
+      "en": "public opinion",
+      "pl": "opinia publiczna",
+      "przyklad": "Public opinion is divided.",
+      "poziom": "PR",
+      "grupa": "opinia"
+    },
+    {
+      "id": "ang-14-v081",
+      "en": "demonstration",
+      "pl": "demonstracja",
+      "przyklad": "Thousands joined the demonstration.",
+      "poziom": "PP",
+      "grupa": "opinia"
+    },
+    {
+      "id": "ang-14-v082",
+      "en": "petition / sign a petition",
+      "pl": "petycja / podpisać petycję",
+      "przyklad": "We signed a petition against the plan.",
+      "poziom": "PP",
+      "grupa": "opinia"
+    },
+    {
+      "id": "ang-14-v083",
+      "en": "controversial",
+      "pl": "kontrowersyjny",
+      "przyklad": "The new law is very controversial.",
+      "poziom": "PR",
+      "grupa": "opinia"
+    },
+    {
+      "id": "ang-14-v084",
+      "en": "stand for",
+      "pl": "kandydować (BrE); oznaczać",
+      "przyklad": "What does UN stand for?",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-14-v085",
+      "en": "break into",
+      "pl": "włamać się do",
+      "przyklad": "Someone broke into our car.",
+      "poziom": "PP",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-14-v086",
+      "en": "get away with",
+      "pl": "uniknąć kary za",
+      "przyklad": "He won't get away with it.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-14-v087",
+      "en": "lock up",
+      "pl": "zamknąć (w więzieniu)",
+      "przyklad": "He was locked up for years.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-14-v088",
+      "en": "step down",
+      "pl": "ustąpić (ze stanowiska)",
+      "przyklad": "The minister stepped down after the scandal.",
+      "poziom": "PR",
+      "grupa": "phrasal"
+    },
+    {
+      "id": "ang-14-v089",
+      "en": "govern → government, governor",
+      "pl": "rodzina wyrazu: rządzić",
+      "przyklad": "The governor visited the town.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-14-v090",
+      "en": "law → lawful, unlawful",
+      "pl": "rodzina wyrazu: prawo",
+      "przyklad": "The arrest was unlawful.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-14-v091",
+      "en": "equal → equality, inequality, unequal",
+      "pl": "rodzina wyrazu: równy",
+      "przyklad": "We must fight inequality.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-14-v092",
+      "en": "politics → political, politician",
+      "pl": "rodzina wyrazu: polityka",
+      "przyklad": "He is a well-known politician.",
+      "poziom": "PR",
+      "grupa": "slowotworstwo"
+    },
+    {
+      "id": "ang-14-v093",
+      "en": "censorship / censor",
+      "pl": "cenzura / cenzurować",
+      "przyklad": "Censorship is common in dictatorships.",
+      "poziom": "PR",
+      "grupa": "obywatel"
+    },
+    {
+      "id": "ang-14-v094",
+      "en": "riot",
+      "pl": "zamieszki",
+      "przyklad": "The protest turned into a riot.",
+      "poziom": "PR",
+      "grupa": "opinia"
+    },
+    {
+      "id": "ang-14-v095",
+      "en": "jail",
+      "pl": "więzienie (areszt)",
+      "przyklad": "He was sent to jail.",
+      "poziom": "PP",
+      "grupa": "prawo"
+    },
+    {
+      "id": "ang-14-v096",
+      "en": "sanctions",
+      "pl": "sankcje",
+      "przyklad": "The EU imposed sanctions on the country.",
+      "poziom": "PR",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v097",
+      "en": "ambassador",
+      "pl": "ambasador",
+      "przyklad": "The ambassador met the president.",
+      "poziom": "PP",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v098",
+      "en": "treaty",
+      "pl": "traktat",
+      "przyklad": "The two countries signed a peace treaty.",
+      "poziom": "PR",
+      "grupa": "swiat"
+    },
+    {
+      "id": "ang-14-v099",
+      "en": "corrupt",
+      "pl": "skorumpowany",
+      "przyklad": "The corrupt official lost his job.",
+      "poziom": "PR",
+      "grupa": "przestepczosc"
+    },
+    {
+      "id": "ang-14-v100",
+      "en": "law and order",
+      "pl": "porządek publiczny",
+      "przyklad": "The police maintain law and order.",
+      "poziom": "PR",
+      "grupa": "prawo"
+    }
+  ]
+}

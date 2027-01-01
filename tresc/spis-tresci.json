@@ -201,7 +201,8 @@
             {
               "id": "mat-05-07",
               "tytul": "Funkcje w zastosowaniach (modele z życia)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-05-07-funkcje-w-zastosowaniach.md"
             }
           ]
         },
@@ -212,7 +213,8 @@
             {
               "id": "mat-06-01",
               "tytul": "Ciągi: wzór ogólny, wzór rekurencyjny, monotoniczność (VI.1–VI.3)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-06-01-ciagi-wstep.md"
             },
             {
               "id": "mat-06-02",
@@ -771,12 +773,16 @@
             {
               "id": "lek-potop",
               "tytul": "Potop (fragmenty)",
-              "autor": "Henryk Sienkiewicz"
+              "autor": "Henryk Sienkiewicz",
+              "plik": "polski/lektury/lek-potop.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-zbrodnia",
               "tytul": "Zbrodnia i kara",
-              "autor": "Fiodor Dostojewski"
+              "autor": "Fiodor Dostojewski",
+              "plik": "polski/lektury/lek-zbrodnia.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -1108,12 +1114,16 @@
             {
               "id": "ang-13",
               "tytul": "Świat przyrody + zdania względne (relative clauses)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-13-przyroda-zdania-wzgledne.md",
+              "slownictwo": "angielski/moduly/ang-13-slownictwo.json"
             },
             {
               "id": "ang-14",
               "tytul": "Państwo i społeczeństwo + inwersja, konstrukcje emfatyczne (PR), question tags",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "angielski/moduly/ang-14-panstwo-spoleczenstwo-inwersja.md",
+              "slownictwo": "angielski/moduly/ang-14-slownictwo.json"
             }
           ]
         },
