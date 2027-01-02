@@ -288,8 +288,9 @@
             {
               "id": "mat-08-03",
               "tytul": "Przystawanie i podobieństwo figur",
-              "status": "planowany",
-              "wizualizacja": "Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy"
+              "status": "gotowy",
+              "wizualizacja": "Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy",
+              "plik": "matematyka/moduly/mat-08-03-podobienstwo.md"
             },
             {
               "id": "mat-08-04",
@@ -875,12 +876,16 @@
             {
               "id": "lek-inny-swiat",
               "tytul": "Inny świat (fragmenty)",
-              "autor": "Gustaw Herling-Grudziński"
+              "autor": "Gustaw Herling-Grudziński",
+              "plik": "polski/lektury/lek-inny-swiat.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-krall",
               "tytul": "Zdążyć przed Panem Bogiem",
-              "autor": "Hanna Krall"
+              "autor": "Hanna Krall",
+              "plik": "polski/lektury/lek-krall.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -938,7 +943,9 @@
             "Wisława Szymborska, wybrane wiersze",
             "Tadeusz Różewicz, Ocalony",
             "Aldous Huxley, Nowy wspaniały świat"
-          ]
+          ],
+          "plik": "polski/epoki/pol-12-literatura-powojenna.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-13",

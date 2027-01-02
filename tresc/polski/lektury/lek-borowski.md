@@ -21,7 +21,7 @@ status: gotowy
 | | |
 |---|---|
 | Autor | Tadeusz Borowski (1922–1951), poeta i prozaik; aresztowany w 1943 r., więzień **Auschwitz** i Dachau; po wojnie zaangażowany w komunistyczny system; zmarł śmiercią samobójczą w 1951 r. |
-| Wydanie | opowiadanie w tomie ***Pożegnanie z Marią*** (1948); wcześniej w zbiorze *Byliśmy w Oświęcimiu* (1946) `[DO SPRAWDZENIA]` pierwodruk i ewentualny pierwotny tytuł |
+| Wydanie | pierwodruk w zbiorze ***Byliśmy w Oświęcimiu*** (Monachium 1946), napisanym razem z Januszem Nelem Siedleckim i Krystynem Olszewskim; potem w tomie ***Pożegnanie z Marią*** (ukazał się pod koniec 1947 r., w opracowaniach często z datą 1948) |
 | Gatunek | opowiadanie; jedno z tzw. **opowiadań oświęcimskich** |
 | Czas i miejsce | lato (upał), obóz **Auschwitz-Birkenau**, rampa kolejowa |
 | Narrator | **Tadek**, polski więzień, narrator pierwszoosobowy, „swój” w obozie |
@@ -140,7 +140,8 @@ Podaj **konkretne sceny**: odwszawianie, jedzenie z paczek, rampa, martwe niemow
 
 | Przód | Tył |
 |---|---|
-| Tom, w którym ukazało się opowiadanie | *Pożegnanie z Marią* (1948) |
+| Pierwodruk opowiadania | zbiór *Byliśmy w Oświęcimiu* (Monachium 1946) |
+| Tom Borowskiego z opowiadaniem | *Pożegnanie z Marią* (koniec 1947 / 1948) |
 | Miejsce akcji | Auschwitz-Birkenau, rampa |
 | Narrator | Tadek, polski więzień |
 | Kto zabiera Tadka na rampę? | Henri, Francuz |
