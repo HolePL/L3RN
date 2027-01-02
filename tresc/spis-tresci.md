@@ -91,14 +91,14 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą
 - `mat-10-02` Ostrosłupy ✓
   - 🎞 Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą
-- `mat-10-03` Bryły obrotowe: walec, stożek, kula
+- `mat-10-03` Bryły obrotowe: walec, stożek, kula ✓
   - 🎞 Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę
-- `mat-10-04` Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6)
+- `mat-10-04` Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6) ✓
 
 ### mat-11 Kombinatoryka
-- `mat-11-01` Reguła mnożenia i reguła dodawania
+- `mat-11-01` Reguła mnożenia i reguła dodawania ✓
   - 🎞 Drzewko wyborów rozwijane krok po kroku
-- `mat-11-02` Zliczanie: ustawienia i wybory bez powtórzeń
+- `mat-11-02` Zliczanie: ustawienia i wybory bez powtórzeń ✓
 
 ### mat-12 Rachunek prawdopodobieństwa i statystyka
 - `mat-12-01` Prawdopodobieństwo klasyczne

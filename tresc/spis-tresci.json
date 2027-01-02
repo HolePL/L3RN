@@ -377,13 +377,15 @@
             {
               "id": "mat-10-03",
               "tytul": "Bryły obrotowe: walec, stożek, kula",
-              "status": "planowany",
-              "wizualizacja": "Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę"
+              "status": "gotowy",
+              "wizualizacja": "Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę",
+              "plik": "matematyka/moduly/mat-10-03-bryly-obrotowe.md"
             },
             {
               "id": "mat-10-04",
               "tytul": "Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-10-04-katy-w-brylach.md"
             }
           ]
         },
@@ -394,13 +396,15 @@
             {
               "id": "mat-11-01",
               "tytul": "Reguła mnożenia i reguła dodawania",
-              "status": "planowany",
-              "wizualizacja": "Drzewko wyborów rozwijane krok po kroku"
+              "status": "gotowy",
+              "wizualizacja": "Drzewko wyborów rozwijane krok po kroku",
+              "plik": "matematyka/moduly/mat-11-01-regula-mnozenia-dodawania.md"
             },
             {
               "id": "mat-11-02",
               "tytul": "Zliczanie: ustawienia i wybory bez powtórzeń",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-11-02-ustawienia-wybory.md"
             }
           ]
         },
