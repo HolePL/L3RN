@@ -82,14 +82,14 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 ### mat-09 Geometria analityczna
 - `mat-09-01` Równanie prostej, proste równoległe i prostopadłe ✓
 - `mat-09-02` Długość i środek odcinka ✓
-- `mat-09-03` Równanie okręgu
+- `mat-09-03` Równanie okręgu ✓
   - 🎞 Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo
-- `mat-09-04` Symetrie względem osi i początku układu
+- `mat-09-04` Symetrie względem osi i początku układu ✓
 
 ### mat-10 Stereometria
-- `mat-10-01` Graniastosłupy
+- `mat-10-01` Graniastosłupy ✓
   - 🎞 Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą
-- `mat-10-02` Ostrosłupy
+- `mat-10-02` Ostrosłupy ✓
   - 🎞 Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą
 - `mat-10-03` Bryły obrotowe: walec, stożek, kula
   - 🎞 Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę

@@ -344,13 +344,15 @@
             {
               "id": "mat-09-03",
               "tytul": "Równanie okręgu",
-              "status": "planowany",
-              "wizualizacja": "Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo"
+              "status": "gotowy",
+              "wizualizacja": "Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo",
+              "plik": "matematyka/moduly/mat-09-03-rownanie-okregu.md"
             },
             {
               "id": "mat-09-04",
               "tytul": "Symetrie względem osi i początku układu",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-04-symetrie.md"
             }
           ]
         },
@@ -361,14 +363,16 @@
             {
               "id": "mat-10-01",
               "tytul": "Graniastosłupy",
-              "status": "planowany",
-              "wizualizacja": "Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą"
+              "status": "gotowy",
+              "wizualizacja": "Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą",
+              "plik": "matematyka/moduly/mat-10-01-graniastoslupy.md"
             },
             {
               "id": "mat-10-02",
               "tytul": "Ostrosłupy",
-              "status": "planowany",
-              "wizualizacja": "Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą"
+              "status": "gotowy",
+              "wizualizacja": "Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą",
+              "plik": "matematyka/moduly/mat-10-02-ostroslupy.md"
             },
             {
               "id": "mat-10-03",
