@@ -244,24 +244,28 @@
             {
               "id": "mat-07-01",
               "tytul": "Funkcje trygonometryczne kąta ostrego",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-07-01-trygonometria-kat-ostry.md"
             },
             {
               "id": "mat-07-02",
               "tytul": "Kąty od 0° do 180°, wartości szczególne",
-              "status": "planowany",
-              "wizualizacja": "Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego"
+              "status": "gotowy",
+              "wizualizacja": "Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego",
+              "plik": "matematyka/moduly/mat-07-02-katy-do-180.md"
             },
             {
               "id": "mat-07-03",
               "tytul": "Tożsamości trygonometryczne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-07-03-tozsamosci.md"
             },
             {
               "id": "mat-07-04",
               "tytul": "Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)",
-              "status": "planowany",
-              "uwagi": "Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony"
+              "status": "gotowy",
+              "uwagi": "Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony",
+              "plik": "matematyka/moduly/mat-07-04-twierdzenie-cosinusow.md"
             }
           ]
         },
@@ -272,34 +276,40 @@
             {
               "id": "mat-08-01",
               "tytul": "Kąty, proste równoległe i prostopadłe",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-01-katy-proste.md"
             },
             {
               "id": "mat-08-02",
               "tytul": "Trójkąty: Pitagoras, nierówność trójkąta, Tales",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-02-trojkaty-pitagoras-tales.md"
             },
             {
               "id": "mat-08-03",
               "tytul": "Przystawanie i podobieństwo figur",
-              "status": "planowany",
-              "wizualizacja": "Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy"
+              "status": "gotowy",
+              "wizualizacja": "Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy",
+              "plik": "matematyka/moduly/mat-08-03-podobienstwo.md"
             },
             {
               "id": "mat-08-04",
               "tytul": "Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-04-wielokaty-czworokaty.md"
             },
             {
               "id": "mat-08-05",
               "tytul": "Okrąg i koło: kąty środkowe i wpisane, styczna",
-              "status": "planowany",
-              "wizualizacja": "Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia"
+              "status": "gotowy",
+              "wizualizacja": "Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia",
+              "plik": "matematyka/moduly/mat-08-05-okrag-katy-styczna.md"
             },
             {
               "id": "mat-08-06",
               "tytul": "Pola i obwody, wycinek koła i długość łuku (VIII.6)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-06-pola-wycinek-luk.md"
             },
             {
               "id": "mat-08-08",
@@ -813,7 +823,9 @@
             {
               "id": "lek-chlopi",
               "tytul": "Chłopi (fragmenty)",
-              "autor": "Władysław Stanisław Reymont"
+              "autor": "Władysław Stanisław Reymont",
+              "plik": "polski/lektury/lek-chlopi.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -833,19 +845,25 @@
             {
               "id": "lek-przedwiosnie",
               "tytul": "Przedwiośnie",
-              "autor": "Stefan Żeromski"
+              "autor": "Stefan Żeromski",
+              "plik": "polski/lektury/lek-przedwiosnie.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-ferdydurke",
               "tytul": "Ferdydurke (fragmenty)",
-              "autor": "Witold Gombrowicz"
+              "autor": "Witold Gombrowicz",
+              "plik": "polski/lektury/lek-ferdydurke.md",
+              "status": "gotowy"
             }
           ],
           "warto_znac": [
             "Michaił Bułhakow, Mistrz i Małgorzata",
             "Franz Kafka, Proces",
             "Bruno Schulz, Sklepy cynamonowe"
-          ]
+          ],
+          "plik": "polski/epoki/pol-10-dwudziestolecie.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-11",
@@ -854,17 +872,23 @@
             {
               "id": "lek-borowski",
               "tytul": "Proszę państwa do gazu",
-              "autor": "Tadeusz Borowski"
+              "autor": "Tadeusz Borowski",
+              "plik": "polski/lektury/lek-borowski.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-inny-swiat",
               "tytul": "Inny świat (fragmenty)",
-              "autor": "Gustaw Herling-Grudziński"
+              "autor": "Gustaw Herling-Grudziński",
+              "plik": "polski/lektury/lek-inny-swiat.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-krall",
               "tytul": "Zdążyć przed Panem Bogiem",
-              "autor": "Hanna Krall"
+              "autor": "Hanna Krall",
+              "plik": "polski/lektury/lek-krall.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -875,7 +899,9 @@
             "Zofia Nałkowska, Medaliony",
             "Krzysztof Kamil Baczyński, wybrane wiersze",
             "Czesław Miłosz, Campo di Fiori"
-          ]
+          ],
+          "plik": "polski/epoki/pol-11-literatura-wojny.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-12",
@@ -884,32 +910,44 @@
             {
               "id": "lek-dzuma",
               "tytul": "Dżuma",
-              "autor": "Albert Camus"
+              "autor": "Albert Camus",
+              "plik": "polski/lektury/lek-dzuma.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-1984",
               "tytul": "Rok 1984",
-              "autor": "George Orwell"
+              "autor": "George Orwell",
+              "plik": "polski/lektury/lek-1984.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-tango",
               "tytul": "Tango",
-              "autor": "Sławomir Mrożek"
+              "autor": "Sławomir Mrożek",
+              "plik": "polski/lektury/lek-tango.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-edek",
               "tytul": "Górą „Edek”",
-              "autor": "Marek Nowakowski"
+              "autor": "Marek Nowakowski",
+              "plik": "polski/lektury/lek-edek.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-tokarczuk",
               "tytul": "Profesor Andrews w Warszawie",
-              "autor": "Olga Tokarczuk"
+              "autor": "Olga Tokarczuk",
+              "plik": "polski/lektury/lek-tokarczuk.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-kapuscinski",
               "tytul": "Podróże z Herodotem (fragmenty)",
-              "autor": "Ryszard Kapuściński"
+              "autor": "Ryszard Kapuściński",
+              "plik": "polski/lektury/lek-kapuscinski.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -920,7 +958,9 @@
             "Wisława Szymborska, wybrane wiersze",
             "Tadeusz Różewicz, Ocalony",
             "Aldous Huxley, Nowy wspaniały świat"
-          ]
+          ],
+          "plik": "polski/epoki/pol-12-literatura-powojenna.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-13",
@@ -929,7 +969,9 @@
             {
               "id": "lek-miejsce",
               "tytul": "Miejsce",
-              "autor": "Andrzej Stasiuk"
+              "autor": "Andrzej Stasiuk",
+              "plik": "polski/lektury/lek-miejsce.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -939,7 +981,9 @@
           "warto_znac": [
             "Olga Tokarczuk, Prawiek i inne czasy",
             "Wiesław Myśliwski, Traktat o łuskaniu fasoli"
-          ]
+          ],
+          "plik": "polski/epoki/pol-13-literatura-po-1989.md",
+          "status": "gotowy"
         }
       ],
       "w_kazdej_epoce": [

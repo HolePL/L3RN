@@ -12,7 +12,7 @@ const SUB = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅':
 const SYM = {
   '−': '-', '·': ' \\cdot ', '×': ' \\times ', '≤': ' \\le ', '≥': ' \\ge ', '≠': ' \\neq ', '∈': ' \\in ', '∉': ' \\notin ',
   '∞': '\\infty ', 'Δ': '\\Delta ', 'α': '\\alpha ', 'β': '\\beta ', 'γ': '\\gamma ', 'π': '\\pi ', '°': '^{\\circ}',
-  '≈': ' \\approx ', '±': ' \\pm ', '∓': ' \\mp ', '⇒': ' \\Rightarrow ', '⇔': ' \\Leftrightarrow ', '∪': ' \\cup ', '∩': ' \\cap ', '…': '\\ldots ', '½': '\\frac{1}{2}', 'ℕ': '\\mathbb{N}', 'ℤ': '\\mathbb{Z}', 'ℚ': '\\mathbb{Q}', 'ℝ': '\\mathbb{R}', '∅': '\\emptyset ', '∖': ' \\setminus ', '⊂': ' \\subset ', '≡': ' \\equiv ', '∣': ' \\mid ', '¼': '\\frac{1}{4}', '%': '\\%',
+  '≈': ' \\approx ', '±': ' \\pm ', '∓': ' \\mp ', '⇒': ' \\Rightarrow ', '⇔': ' \\Leftrightarrow ', '∪': ' \\cup ', '∩': ' \\cap ', '…': '\\ldots ', '½': '\\frac{1}{2}', 'ℕ': '\\mathbb{N}', 'ℤ': '\\mathbb{Z}', 'ℚ': '\\mathbb{Q}', 'ℝ': '\\mathbb{R}', '∅': '\\emptyset ', '∖': ' \\setminus ', '⊂': ' \\subset ', '≡': ' \\equiv ', '∣': ' \\mid ', '¼': '\\frac{1}{4}', '%': '\\%', '△': '\\triangle ', '∥': ' \\parallel ', '∼': ' \\sim ',
 };
 const ATOM = /[0-9A-Za-zΔαβγπ.'%⁰¹²³⁴⁵⁶⁷⁸⁹ⁿˣ⁻ᵐ⁺ᶜᵇᵏʸᵗ₀₁₂₃₄₅₆₇₈₉ₙₐₓₘₖ₊₋√∛∜⋔]/;
 const ROOT = { '√': '\\sqrt', '∛': '\\sqrt[3]', '∜': '\\sqrt[4]', '⋔': '\\sqrt[n]' };

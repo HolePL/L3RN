@@ -60,22 +60,22 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)
 
 ### mat-07 Trygonometria
-- `mat-07-01` Funkcje trygonometryczne kąta ostrego
-- `mat-07-02` Kąty od 0° do 180°, wartości szczególne
+- `mat-07-01` Funkcje trygonometryczne kąta ostrego ✓
+- `mat-07-02` Kąty od 0° do 180°, wartości szczególne ✓
   - 🎞 Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego
-- `mat-07-03` Tożsamości trygonometryczne
-- `mat-07-04` Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)
+- `mat-07-03` Tożsamości trygonometryczne ✓
+- `mat-07-04` Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3) ✓
   - Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony
 
 ### mat-08 Planimetria
-- `mat-08-01` Kąty, proste równoległe i prostopadłe
-- `mat-08-02` Trójkąty: Pitagoras, nierówność trójkąta, Tales
-- `mat-08-03` Przystawanie i podobieństwo figur
+- `mat-08-01` Kąty, proste równoległe i prostopadłe ✓
+- `mat-08-02` Trójkąty: Pitagoras, nierówność trójkąta, Tales ✓
+- `mat-08-03` Przystawanie i podobieństwo figur ✓
   - 🎞 Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy
-- `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)
-- `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna
+- `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4) ✓
+- `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna ✓
   - 🎞 Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia
-- `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6)
+- `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6) ✓
 - `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)
 - `mat-08-07` Dowody geometryczne
 
@@ -240,34 +240,34 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 
 ### pol-09 Młoda Polska ✓
 - `lek-wesele` Stanisław Wyspiański, _Wesele_ ✓
-- `lek-chlopi` Władysław Stanisław Reymont, _Chłopi (fragmenty)_
+- `lek-chlopi` Władysław Stanisław Reymont, _Chłopi (fragmenty)_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Stefan Żeromski, Rozdzióbią nas kruki, wrony…
 - ✚ Warto znać (spoza wymagań): Stefan Żeromski, Ludzie bezdomni; Kazimierz Przerwa-Tetmajer i Jan Kasprowicz, wybrane wiersze
 
-### pol-10 Dwudziestolecie międzywojenne
-- `lek-przedwiosnie` Stefan Żeromski, _Przedwiośnie_
-- `lek-ferdydurke` Witold Gombrowicz, _Ferdydurke (fragmenty)_
+### pol-10 Dwudziestolecie międzywojenne ✓
+- `lek-przedwiosnie` Stefan Żeromski, _Przedwiośnie_ ✓
+- `lek-ferdydurke` Witold Gombrowicz, _Ferdydurke (fragmenty)_ ✓
 - ✚ Warto znać (spoza wymagań): Michaił Bułhakow, Mistrz i Małgorzata; Franz Kafka, Proces; Bruno Schulz, Sklepy cynamonowe
 
-### pol-11 Literatura wojny i okupacji
-- `lek-borowski` Tadeusz Borowski, _Proszę państwa do gazu_
-- `lek-inny-swiat` Gustaw Herling-Grudziński, _Inny świat (fragmenty)_
-- `lek-krall` Hanna Krall, _Zdążyć przed Panem Bogiem_
+### pol-11 Literatura wojny i okupacji ✓
+- `lek-borowski` Tadeusz Borowski, _Proszę państwa do gazu_ ✓
+- `lek-inny-swiat` Gustaw Herling-Grudziński, _Inny świat (fragmenty)_ ✓
+- `lek-krall` Hanna Krall, _Zdążyć przed Panem Bogiem_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Tadeusz Borowski, Ludzie, którzy szli; Józef Mackiewicz, Droga donikąd (fragmenty)
 - ✚ Warto znać (spoza wymagań): Zofia Nałkowska, Medaliony; Krzysztof Kamil Baczyński, wybrane wiersze; Czesław Miłosz, Campo di Fiori
 
-### pol-12 Literatura powojenna (po 1945)
-- `lek-dzuma` Albert Camus, _Dżuma_
-- `lek-1984` George Orwell, _Rok 1984_
-- `lek-tango` Sławomir Mrożek, _Tango_
-- `lek-edek` Marek Nowakowski, _Górą „Edek”_
-- `lek-tokarczuk` Olga Tokarczuk, _Profesor Andrews w Warszawie_
-- `lek-kapuscinski` Ryszard Kapuściński, _Podróże z Herodotem (fragmenty)_
+### pol-12 Literatura powojenna (po 1945) ✓
+- `lek-dzuma` Albert Camus, _Dżuma_ ✓
+- `lek-1984` George Orwell, _Rok 1984_ ✓
+- `lek-tango` Sławomir Mrożek, _Tango_ ✓
+- `lek-edek` Marek Nowakowski, _Górą „Edek”_ ✓
+- `lek-tokarczuk` Olga Tokarczuk, _Profesor Andrews w Warszawie_ ✓
+- `lek-kapuscinski` Ryszard Kapuściński, _Podróże z Herodotem (fragmenty)_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Marek Nowakowski, Raport o stanie wojennym (wybrane opowiadanie)
 - ✚ Warto znać (spoza wymagań): Zbigniew Herbert, Przesłanie Pana Cogito, Potęga smaku; Wisława Szymborska, wybrane wiersze; Tadeusz Różewicz, Ocalony; Aldous Huxley, Nowy wspaniały świat
 
-### pol-13 Literatura po 1989
-- `lek-miejsce` Andrzej Stasiuk, _Miejsce_
+### pol-13 Literatura po 1989 ✓
+- `lek-miejsce` Andrzej Stasiuk, _Miejsce_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Antoni Libera, Madame; Jacek Dukaj, Katedra
 - ✚ Warto znać (spoza wymagań): Olga Tokarczuk, Prawiek i inne czasy; Wiesław Myśliwski, Traktat o łuskaniu fasoli
 
