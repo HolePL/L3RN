@@ -121,7 +121,7 @@ Groteska łączy komizm i tragizm: katafalk w salonie, babcia w karcianej rozgry
 
 ## Konteksty
 
-- **Literacki:** Gombrowicz, *Ferdydurke* ([[lek-ferdydurke]]: forma, gęba); Wyspiański, *Wesele* ([[lek-wesele]]: chocholi taniec i niemoc inteligencji); Nowakowski, *Górą „Edek”* ([[lek-edek]]: nawiązanie do Mrożka w stanie wojennym).
+- **Literacki:** Gombrowicz, *Ferdydurke* ([[lek-ferdydurke]]: forma, gęba); Wyspiański, *Wesele* ([[lek-wesele]]: chocholi taniec i niemoc inteligencji); Nowakowski, *Górą „Edek”* ([[lek-edek]], 1999: „Edek” jako typ cwaniaka, który wygrywa w kapitalizmie lat 90.).
 - **Historyczny:** XX-wieczne totalitaryzmy, w których władzę przejmowali ludzie siły; rewolucja obyczajowa lat 60.
 - **Filozoficzny:** kryzys wartości, nihilizm; Hamlet (Artur jako bohater, który „myśli”, a przegrywa z tym, który działa).
 

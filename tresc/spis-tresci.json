@@ -301,13 +301,15 @@
             {
               "id": "mat-08-05",
               "tytul": "Okrąg i koło: kąty środkowe i wpisane, styczna",
-              "status": "planowany",
-              "wizualizacja": "Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia"
+              "status": "gotowy",
+              "wizualizacja": "Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia",
+              "plik": "matematyka/moduly/mat-08-05-okrag-katy-styczna.md"
             },
             {
               "id": "mat-08-06",
               "tytul": "Pola i obwody, wycinek koła i długość łuku (VIII.6)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-06-pola-wycinek-luk.md"
             },
             {
               "id": "mat-08-08",
@@ -929,17 +931,23 @@
             {
               "id": "lek-edek",
               "tytul": "Górą „Edek”",
-              "autor": "Marek Nowakowski"
+              "autor": "Marek Nowakowski",
+              "plik": "polski/lektury/lek-edek.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-tokarczuk",
               "tytul": "Profesor Andrews w Warszawie",
-              "autor": "Olga Tokarczuk"
+              "autor": "Olga Tokarczuk",
+              "plik": "polski/lektury/lek-tokarczuk.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-kapuscinski",
               "tytul": "Podróże z Herodotem (fragmenty)",
-              "autor": "Ryszard Kapuściński"
+              "autor": "Ryszard Kapuściński",
+              "plik": "polski/lektury/lek-kapuscinski.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -961,7 +969,9 @@
             {
               "id": "lek-miejsce",
               "tytul": "Miejsce",
-              "autor": "Andrzej Stasiuk"
+              "autor": "Andrzej Stasiuk",
+              "plik": "polski/lektury/lek-miejsce.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -971,7 +981,9 @@
           "warto_znac": [
             "Olga Tokarczuk, Prawiek i inne czasy",
             "Wiesław Myśliwski, Traktat o łuskaniu fasoli"
-          ]
+          ],
+          "plik": "polski/epoki/pol-13-literatura-po-1989.md",
+          "status": "gotowy"
         }
       ],
       "w_kazdej_epoce": [

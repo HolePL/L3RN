@@ -73,9 +73,9 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-08-03` Przystawanie i podobieństwo figur ✓
   - 🎞 Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy
 - `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4) ✓
-- `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna
+- `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna ✓
   - 🎞 Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia
-- `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6)
+- `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6) ✓
 - `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)
 - `mat-08-07` Dowody geometryczne
 
@@ -260,14 +260,14 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - `lek-dzuma` Albert Camus, _Dżuma_ ✓
 - `lek-1984` George Orwell, _Rok 1984_ ✓
 - `lek-tango` Sławomir Mrożek, _Tango_ ✓
-- `lek-edek` Marek Nowakowski, _Górą „Edek”_
-- `lek-tokarczuk` Olga Tokarczuk, _Profesor Andrews w Warszawie_
-- `lek-kapuscinski` Ryszard Kapuściński, _Podróże z Herodotem (fragmenty)_
+- `lek-edek` Marek Nowakowski, _Górą „Edek”_ ✓
+- `lek-tokarczuk` Olga Tokarczuk, _Profesor Andrews w Warszawie_ ✓
+- `lek-kapuscinski` Ryszard Kapuściński, _Podróże z Herodotem (fragmenty)_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Marek Nowakowski, Raport o stanie wojennym (wybrane opowiadanie)
 - ✚ Warto znać (spoza wymagań): Zbigniew Herbert, Przesłanie Pana Cogito, Potęga smaku; Wisława Szymborska, wybrane wiersze; Tadeusz Różewicz, Ocalony; Aldous Huxley, Nowy wspaniały świat
 
-### pol-13 Literatura po 1989
-- `lek-miejsce` Andrzej Stasiuk, _Miejsce_
+### pol-13 Literatura po 1989 ✓
+- `lek-miejsce` Andrzej Stasiuk, _Miejsce_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Antoni Libera, Madame; Jacek Dukaj, Katedra
 - ✚ Warto znać (spoza wymagań): Olga Tokarczuk, Prawiek i inne czasy; Wiesław Myśliwski, Traktat o łuskaniu fasoli
 

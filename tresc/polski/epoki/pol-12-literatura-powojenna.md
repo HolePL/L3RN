@@ -16,7 +16,7 @@ status: gotowy
 ## 1. Charakter epoki
 
 :::teoria
-**Ramy.** Od **1945** (koniec wojny) do **1989** (upadek komunizmu w Polsce). Lektury obce (Camus, Orwell) powstały tuż po wojnie i opisują doświadczenia całej Europy. Teksty Tokarczuk i Kapuścińskiego wydano po 1989 r., ale dotyczą PRL lub tradycji reportażu tej epoki, dlatego omawiamy je tutaj.
+**Ramy.** Od **1945** (koniec wojny) do **1989** (upadek komunizmu w Polsce). Lektury obce (Camus, Orwell) powstały tuż po wojnie i opisują doświadczenia całej Europy. Teksty Nowakowskiego, Tokarczuk i Kapuścińskiego wydano po 1989 r., ale wyrastają z doświadczenia PRL (stan wojenny, reportaż, „Edek” z dramatu Mrożka), dlatego omawiamy je tutaj.
 
 **Tło historyczne w Polsce:**
 - **1945–1948**: władzę przejmują komuniści; granice przesunięte na zachód.
@@ -44,7 +44,7 @@ status: gotowy
 | **poezja moralistyczna i ironiczna** | Zbigniew Herbert (Pan Cogito), Wisława Szymborska (Nobel 1996), Czesław Miłosz (Nobel 1980) | obrona wartości, ironia, dystans wobec ideologii |
 | **teatr absurdu** | Samuel Beckett, Eugène Ionesco, **Sławomir Mrożek** | absurd, groteska, zdeformowany język, parodia ([[lek-tango]]) |
 | **Nowa Fala** (pokolenie ’68) | Stanisław Barańczak, Adam Zagajewski, Ryszard Krynicki | demaskowanie kłamstwa nowomowy, „mówić wprost” |
-| **proza stanu wojennego** | **Marek Nowakowski** (*Raport o stanie wojennym*, 1982) | krótkie scenki z życia pod rządami wojska ([[lek-edek]]) |
+| **proza obyczajowa, „mała proza”** | **Marek Nowakowski** (*Raport o stanie wojennym*, 1982; *Górą „Edek”*, 1999) | krótkie, rzeczowe scenki z ulicy: stan wojenny, a po 1989 r. brutalny kapitalizm ([[lek-edek]]) |
 | **reportaż** | **Ryszard Kapuściński**, Hanna Krall | literatura faktu, świadek i uczestnik, podróż i spotkanie z Innym ([[lek-kapuscinski]], [[lek-krall]]) |
 :::
 
@@ -81,7 +81,7 @@ status: gotowy
 | [[lek-dzuma]] Camus, *Dżuma* (1947) | epidemia w Oranie jako parabola zła; lekarz Rieux i ludzie wobec cierpienia | cierpienie, poświęcenie, solidarność, przyjaźń | 3 (zad. 55–57) |
 | [[lek-1984]] Orwell, *Rok 1984* (1949) | Winston Smith w państwie Wielkiego Brata | totalitaryzm, propaganda, nowomowa, wolność | 4 (zad. 58–61) |
 | [[lek-tango]] Mrożek, *Tango* (1964) | Artur próbuje przywrócić porządek w rodzinie bez zasad; władzę przejmuje cham Edek | bunt, upadek wartości, normy | 3 (zad. 62–64) |
-| [[lek-edek]] Nowakowski, *Górą „Edek”* | scenka ze stanu wojennego nawiązująca do *Tanga* | stan wojenny, władza, nawiązanie | 1 (zad. 65) |
+| [[lek-edek]] Nowakowski, *Górą „Edek”* (1999) | walka o miejsce parkingowe w latach 90.; cwaniak wygrywa z inteligentem, jak Edek u Mrożka | transformacja, siła, nawiązanie | 1 (zad. 65) |
 | [[lek-tokarczuk]] Tokarczuk, *Profesor Andrews w Warszawie* | brytyjski psycholog w Warszawie 13 grudnia 1981 | obcość, stan wojenny, samotność | 1 (zad. 67) |
 | [[lek-kapuscinski]] Kapuściński, *Podróże z Herodotem* (fragmenty, 2004) | pierwsze podróże reportera i lektura Herodota | podróż, spotkanie z Innym, historia | 1 (zad. 68) |
 
