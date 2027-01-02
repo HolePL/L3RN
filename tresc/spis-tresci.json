@@ -244,18 +244,21 @@
             {
               "id": "mat-07-01",
               "tytul": "Funkcje trygonometryczne kąta ostrego",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-07-01-trygonometria-kat-ostry.md"
             },
             {
               "id": "mat-07-02",
               "tytul": "Kąty od 0° do 180°, wartości szczególne",
-              "status": "planowany",
-              "wizualizacja": "Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego"
+              "status": "gotowy",
+              "wizualizacja": "Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego",
+              "plik": "matematyka/moduly/mat-07-02-katy-do-180.md"
             },
             {
               "id": "mat-07-03",
               "tytul": "Tożsamości trygonometryczne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-07-03-tozsamosci.md"
             },
             {
               "id": "mat-07-04",
@@ -813,7 +816,9 @@
             {
               "id": "lek-chlopi",
               "tytul": "Chłopi (fragmenty)",
-              "autor": "Władysław Stanisław Reymont"
+              "autor": "Władysław Stanisław Reymont",
+              "plik": "polski/lektury/lek-chlopi.md",
+              "status": "gotowy"
             }
           ],
           "z_podstawy_2018": [
@@ -833,7 +838,9 @@
             {
               "id": "lek-przedwiosnie",
               "tytul": "Przedwiośnie",
-              "autor": "Stefan Żeromski"
+              "autor": "Stefan Żeromski",
+              "plik": "polski/lektury/lek-przedwiosnie.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-ferdydurke",
@@ -845,7 +852,9 @@
             "Michaił Bułhakow, Mistrz i Małgorzata",
             "Franz Kafka, Proces",
             "Bruno Schulz, Sklepy cynamonowe"
-          ]
+          ],
+          "plik": "polski/epoki/pol-10-dwudziestolecie.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-11",

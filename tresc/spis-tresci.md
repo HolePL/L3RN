@@ -60,10 +60,10 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)
 
 ### mat-07 Trygonometria
-- `mat-07-01` Funkcje trygonometryczne kąta ostrego
-- `mat-07-02` Kąty od 0° do 180°, wartości szczególne
+- `mat-07-01` Funkcje trygonometryczne kąta ostrego ✓
+- `mat-07-02` Kąty od 0° do 180°, wartości szczególne ✓
   - 🎞 Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego
-- `mat-07-03` Tożsamości trygonometryczne
+- `mat-07-03` Tożsamości trygonometryczne ✓
 - `mat-07-04` Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)
   - Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony
 
@@ -240,12 +240,12 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 
 ### pol-09 Młoda Polska ✓
 - `lek-wesele` Stanisław Wyspiański, _Wesele_ ✓
-- `lek-chlopi` Władysław Stanisław Reymont, _Chłopi (fragmenty)_
+- `lek-chlopi` Władysław Stanisław Reymont, _Chłopi (fragmenty)_ ✓
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Stefan Żeromski, Rozdzióbią nas kruki, wrony…
 - ✚ Warto znać (spoza wymagań): Stefan Żeromski, Ludzie bezdomni; Kazimierz Przerwa-Tetmajer i Jan Kasprowicz, wybrane wiersze
 
-### pol-10 Dwudziestolecie międzywojenne
-- `lek-przedwiosnie` Stefan Żeromski, _Przedwiośnie_
+### pol-10 Dwudziestolecie międzywojenne ✓
+- `lek-przedwiosnie` Stefan Żeromski, _Przedwiośnie_ ✓
 - `lek-ferdydurke` Witold Gombrowicz, _Ferdydurke (fragmenty)_
 - ✚ Warto znać (spoza wymagań): Michaił Bułhakow, Mistrz i Małgorzata; Franz Kafka, Proces; Bruno Schulz, Sklepy cynamonowe
 
