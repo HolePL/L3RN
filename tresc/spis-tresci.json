@@ -314,12 +314,14 @@
             {
               "id": "mat-08-08",
               "tytul": "Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-08-punkty-szczegolne.md"
             },
             {
               "id": "mat-08-07",
               "tytul": "Dowody geometryczne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-07-dowody-geometryczne.md"
             }
           ]
         },
@@ -330,23 +332,27 @@
             {
               "id": "mat-09-01",
               "tytul": "Równanie prostej, proste równoległe i prostopadłe",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-01-rownanie-prostej.md"
             },
             {
               "id": "mat-09-02",
               "tytul": "Długość i środek odcinka",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-02-dlugosc-srodek-odcinka.md"
             },
             {
               "id": "mat-09-03",
               "tytul": "Równanie okręgu",
-              "status": "planowany",
-              "wizualizacja": "Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo"
+              "status": "gotowy",
+              "wizualizacja": "Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo",
+              "plik": "matematyka/moduly/mat-09-03-rownanie-okregu.md"
             },
             {
               "id": "mat-09-04",
               "tytul": "Symetrie względem osi i początku układu",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-04-symetrie.md"
             }
           ]
         },
@@ -357,25 +363,29 @@
             {
               "id": "mat-10-01",
               "tytul": "Graniastosłupy",
-              "status": "planowany",
-              "wizualizacja": "Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą"
+              "status": "gotowy",
+              "wizualizacja": "Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą",
+              "plik": "matematyka/moduly/mat-10-01-graniastoslupy.md"
             },
             {
               "id": "mat-10-02",
               "tytul": "Ostrosłupy",
-              "status": "planowany",
-              "wizualizacja": "Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą"
+              "status": "gotowy",
+              "wizualizacja": "Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą",
+              "plik": "matematyka/moduly/mat-10-02-ostroslupy.md"
             },
             {
               "id": "mat-10-03",
               "tytul": "Bryły obrotowe: walec, stożek, kula",
-              "status": "planowany",
-              "wizualizacja": "Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę"
+              "status": "gotowy",
+              "wizualizacja": "Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę",
+              "plik": "matematyka/moduly/mat-10-03-bryly-obrotowe.md"
             },
             {
               "id": "mat-10-04",
               "tytul": "Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-10-04-katy-w-brylach.md"
             }
           ]
         },
@@ -386,13 +396,15 @@
             {
               "id": "mat-11-01",
               "tytul": "Reguła mnożenia i reguła dodawania",
-              "status": "planowany",
-              "wizualizacja": "Drzewko wyborów rozwijane krok po kroku"
+              "status": "gotowy",
+              "wizualizacja": "Drzewko wyborów rozwijane krok po kroku",
+              "plik": "matematyka/moduly/mat-11-01-regula-mnozenia-dodawania.md"
             },
             {
               "id": "mat-11-02",
               "tytul": "Zliczanie: ustawienia i wybory bez powtórzeń",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-11-02-ustawienia-wybory.md"
             }
           ]
         },

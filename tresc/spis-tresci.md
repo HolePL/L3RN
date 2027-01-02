@@ -76,29 +76,29 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna ✓
   - 🎞 Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia
 - `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6) ✓
-- `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)
-- `mat-08-07` Dowody geometryczne
+- `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10) ✓
+- `mat-08-07` Dowody geometryczne ✓
 
 ### mat-09 Geometria analityczna
-- `mat-09-01` Równanie prostej, proste równoległe i prostopadłe
-- `mat-09-02` Długość i środek odcinka
-- `mat-09-03` Równanie okręgu
+- `mat-09-01` Równanie prostej, proste równoległe i prostopadłe ✓
+- `mat-09-02` Długość i środek odcinka ✓
+- `mat-09-03` Równanie okręgu ✓
   - 🎞 Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo
-- `mat-09-04` Symetrie względem osi i początku układu
+- `mat-09-04` Symetrie względem osi i początku układu ✓
 
 ### mat-10 Stereometria
-- `mat-10-01` Graniastosłupy
+- `mat-10-01` Graniastosłupy ✓
   - 🎞 Obracany model 3D z zaznaczaniem przekątnej i kąta między przekątną a podstawą
-- `mat-10-02` Ostrosłupy
+- `mat-10-02` Ostrosłupy ✓
   - 🎞 Obracany model 3D: wysokość, wysokość ściany bocznej i kąty, które uczniowie najczęściej mylą
-- `mat-10-03` Bryły obrotowe: walec, stożek, kula
+- `mat-10-03` Bryły obrotowe: walec, stożek, kula ✓
   - 🎞 Obrót prostokąta, trójkąta i półkola wokół osi tworzy bryłę
-- `mat-10-04` Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6)
+- `mat-10-04` Proste w przestrzeni, kąty w bryłach, bryły podobne (X.1–X.4, X.6) ✓
 
 ### mat-11 Kombinatoryka
-- `mat-11-01` Reguła mnożenia i reguła dodawania
+- `mat-11-01` Reguła mnożenia i reguła dodawania ✓
   - 🎞 Drzewko wyborów rozwijane krok po kroku
-- `mat-11-02` Zliczanie: ustawienia i wybory bez powtórzeń
+- `mat-11-02` Zliczanie: ustawienia i wybory bez powtórzeń ✓
 
 ### mat-12 Rachunek prawdopodobieństwa i statystyka
 - `mat-12-01` Prawdopodobieństwo klasyczne
