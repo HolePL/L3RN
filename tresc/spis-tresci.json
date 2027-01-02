@@ -219,18 +219,21 @@
             {
               "id": "mat-06-02",
               "tytul": "Ciąg arytmetyczny",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-06-02-ciag-arytmetyczny.md"
             },
             {
               "id": "mat-06-03",
               "tytul": "Ciąg geometryczny",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-06-03-ciag-geometryczny.md"
             },
             {
               "id": "mat-06-04",
               "tytul": "Ciągi w zadaniach praktycznych (VI.7)",
-              "status": "planowany",
-              "wizualizacja": "Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)"
+              "status": "gotowy",
+              "wizualizacja": "Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)",
+              "plik": "matematyka/moduly/mat-06-04-ciagi-w-praktyce.md"
             }
           ]
         },
@@ -803,7 +806,9 @@
             {
               "id": "lek-wesele",
               "tytul": "Wesele",
-              "autor": "Stanisław Wyspiański"
+              "autor": "Stanisław Wyspiański",
+              "plik": "polski/lektury/lek-wesele.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-chlopi",
@@ -817,7 +822,9 @@
           "warto_znac": [
             "Stefan Żeromski, Ludzie bezdomni",
             "Kazimierz Przerwa-Tetmajer i Jan Kasprowicz, wybrane wiersze"
-          ]
+          ],
+          "plik": "polski/epoki/pol-09-mloda-polska.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-10",

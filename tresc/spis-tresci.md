@@ -54,9 +54,9 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 
 ### mat-06 Ciągi
 - `mat-06-01` Ciągi: wzór ogólny, wzór rekurencyjny, monotoniczność (VI.1–VI.3) ✓
-- `mat-06-02` Ciąg arytmetyczny
-- `mat-06-03` Ciąg geometryczny
-- `mat-06-04` Ciągi w zadaniach praktycznych (VI.7)
+- `mat-06-02` Ciąg arytmetyczny ✓
+- `mat-06-03` Ciąg geometryczny ✓
+- `mat-06-04` Ciągi w zadaniach praktycznych (VI.7) ✓
   - 🎞 Słupki kolejnych wyrazów: przyrost stały (arytmetyczny) obok przyrostu procentowego (geometryczny)
 
 ### mat-07 Trygonometria
@@ -238,8 +238,8 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Bolesław Prus, Z legend dawnego Egiptu; Eliza Orzeszkowa, Gloria victis
 - ✚ Warto znać (spoza wymagań): Eliza Orzeszkowa, Nad Niemnem; Bolesław Prus, Kamizelka
 
-### pol-09 Młoda Polska
-- `lek-wesele` Stanisław Wyspiański, _Wesele_
+### pol-09 Młoda Polska ✓
+- `lek-wesele` Stanisław Wyspiański, _Wesele_ ✓
 - `lek-chlopi` Władysław Stanisław Reymont, _Chłopi (fragmenty)_
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Stefan Żeromski, Rozdzióbią nas kruki, wrony…
 - ✚ Warto znać (spoza wymagań): Stefan Żeromski, Ludzie bezdomni; Kazimierz Przerwa-Tetmajer i Jan Kasprowicz, wybrane wiersze
