@@ -72,7 +72,7 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-08-02` Trójkąty: Pitagoras, nierówność trójkąta, Tales ✓
 - `mat-08-03` Przystawanie i podobieństwo figur ✓
   - 🎞 Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy
-- `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)
+- `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4) ✓
 - `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna
   - 🎞 Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia
 - `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6)
@@ -257,9 +257,9 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 - ✚ Warto znać (spoza wymagań): Zofia Nałkowska, Medaliony; Krzysztof Kamil Baczyński, wybrane wiersze; Czesław Miłosz, Campo di Fiori
 
 ### pol-12 Literatura powojenna (po 1945) ✓
-- `lek-dzuma` Albert Camus, _Dżuma_
-- `lek-1984` George Orwell, _Rok 1984_
-- `lek-tango` Sławomir Mrożek, _Tango_
+- `lek-dzuma` Albert Camus, _Dżuma_ ✓
+- `lek-1984` George Orwell, _Rok 1984_ ✓
+- `lek-tango` Sławomir Mrożek, _Tango_ ✓
 - `lek-edek` Marek Nowakowski, _Górą „Edek”_
 - `lek-tokarczuk` Olga Tokarczuk, _Profesor Andrews w Warszawie_
 - `lek-kapuscinski` Ryszard Kapuściński, _Podróże z Herodotem (fragmenty)_

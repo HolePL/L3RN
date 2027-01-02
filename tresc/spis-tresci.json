@@ -295,7 +295,8 @@
             {
               "id": "mat-08-04",
               "tytul": "Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-04-wielokaty-czworokaty.md"
             },
             {
               "id": "mat-08-05",
@@ -907,17 +908,23 @@
             {
               "id": "lek-dzuma",
               "tytul": "Dżuma",
-              "autor": "Albert Camus"
+              "autor": "Albert Camus",
+              "plik": "polski/lektury/lek-dzuma.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-1984",
               "tytul": "Rok 1984",
-              "autor": "George Orwell"
+              "autor": "George Orwell",
+              "plik": "polski/lektury/lek-1984.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-tango",
               "tytul": "Tango",
-              "autor": "Sławomir Mrożek"
+              "autor": "Sławomir Mrożek",
+              "plik": "polski/lektury/lek-tango.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-edek",
