@@ -64,12 +64,12 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-07-02` Kąty od 0° do 180°, wartości szczególne ✓
   - 🎞 Półokrąg jednostkowy: obracany promień, rzuty na osie pokazują sin i cos, znak cos dla kąta rozwartego
 - `mat-07-03` Tożsamości trygonometryczne ✓
-- `mat-07-04` Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)
+- `mat-07-04` Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3) ✓
   - Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony
 
 ### mat-08 Planimetria
-- `mat-08-01` Kąty, proste równoległe i prostopadłe
-- `mat-08-02` Trójkąty: Pitagoras, nierówność trójkąta, Tales
+- `mat-08-01` Kąty, proste równoległe i prostopadłe ✓
+- `mat-08-02` Trójkąty: Pitagoras, nierówność trójkąta, Tales ✓
 - `mat-08-03` Przystawanie i podobieństwo figur
   - 🎞 Skalowanie trójkąta suwakiem k: boki rosną k razy, pole k² razy
 - `mat-08-04` Wielokąty foremne i czworokąty: kąty i przekątne (VIII.3–VIII.4)
@@ -246,11 +246,11 @@ _Egzamin: Pisemny 4 maja 2027, 240 min, 60 pkt (język w użyciu 10, test histor
 
 ### pol-10 Dwudziestolecie międzywojenne ✓
 - `lek-przedwiosnie` Stefan Żeromski, _Przedwiośnie_ ✓
-- `lek-ferdydurke` Witold Gombrowicz, _Ferdydurke (fragmenty)_
+- `lek-ferdydurke` Witold Gombrowicz, _Ferdydurke (fragmenty)_ ✓
 - ✚ Warto znać (spoza wymagań): Michaił Bułhakow, Mistrz i Małgorzata; Franz Kafka, Proces; Bruno Schulz, Sklepy cynamonowe
 
-### pol-11 Literatura wojny i okupacji
-- `lek-borowski` Tadeusz Borowski, _Proszę państwa do gazu_
+### pol-11 Literatura wojny i okupacji ✓
+- `lek-borowski` Tadeusz Borowski, _Proszę państwa do gazu_ ✓
 - `lek-inny-swiat` Gustaw Herling-Grudziński, _Inny świat (fragmenty)_
 - `lek-krall` Hanna Krall, _Zdążyć przed Panem Bogiem_
 - Z podstawy 2018, dozwolone w wypracowaniu do 2028: Tadeusz Borowski, Ludzie, którzy szli; Józef Mackiewicz, Droga donikąd (fragmenty)

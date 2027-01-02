@@ -263,8 +263,9 @@
             {
               "id": "mat-07-04",
               "tytul": "Twierdzenie cosinusów i pole trójkąta ½·a·b·sin γ (VII.3)",
-              "status": "planowany",
-              "uwagi": "Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony"
+              "status": "gotowy",
+              "uwagi": "Twierdzenie sinusów jest w karcie wzorów, ale wymaga go tylko poziom rozszerzony",
+              "plik": "matematyka/moduly/mat-07-04-twierdzenie-cosinusow.md"
             }
           ]
         },
@@ -275,12 +276,14 @@
             {
               "id": "mat-08-01",
               "tytul": "Kąty, proste równoległe i prostopadłe",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-01-katy-proste.md"
             },
             {
               "id": "mat-08-02",
               "tytul": "Trójkąty: Pitagoras, nierówność trójkąta, Tales",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-02-trojkaty-pitagoras-tales.md"
             },
             {
               "id": "mat-08-03",
@@ -845,7 +848,9 @@
             {
               "id": "lek-ferdydurke",
               "tytul": "Ferdydurke (fragmenty)",
-              "autor": "Witold Gombrowicz"
+              "autor": "Witold Gombrowicz",
+              "plik": "polski/lektury/lek-ferdydurke.md",
+              "status": "gotowy"
             }
           ],
           "warto_znac": [
@@ -863,7 +868,9 @@
             {
               "id": "lek-borowski",
               "tytul": "Proszę państwa do gazu",
-              "autor": "Tadeusz Borowski"
+              "autor": "Tadeusz Borowski",
+              "plik": "polski/lektury/lek-borowski.md",
+              "status": "gotowy"
             },
             {
               "id": "lek-inny-swiat",
@@ -884,7 +891,9 @@
             "Zofia Nałkowska, Medaliony",
             "Krzysztof Kamil Baczyński, wybrane wiersze",
             "Czesław Miłosz, Campo di Fiori"
-          ]
+          ],
+          "plik": "polski/epoki/pol-11-literatura-wojny.md",
+          "status": "gotowy"
         },
         {
           "id": "pol-12",
