@@ -101,8 +101,8 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-11-02` Zliczanie: ustawienia i wybory bez powtórzeń ✓
 
 ### mat-12 Rachunek prawdopodobieństwa i statystyka
-- `mat-12-01` Prawdopodobieństwo klasyczne
-- `mat-12-02` Średnia arytmetyczna i średnia ważona (XII.2)
+- `mat-12-01` Prawdopodobieństwo klasyczne ✓
+- `mat-12-02` Średnia arytmetyczna i średnia ważona (XII.2) ✓
   - Odchylenia standardowego nie ma w wymaganiach od 2025; mediana do potwierdzenia [Z]
 
 ### mat-13 Optymalizacja
@@ -110,7 +110,7 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
   - 🎞 Prostokąt o stałym obwodzie z suwakiem boku obok wykresu pola: maksimum w wierzchołku paraboli
 
 ### mat-14 Rozumowanie i dowody algebraiczne
-- `mat-14-01` Dowody algebraiczne: podzielność, reszty, proste nierówności
+- `mat-14-01` Dowody algebraiczne: podzielność, reszty, proste nierówności ✓
 
 **Kolejność nauki:**
 

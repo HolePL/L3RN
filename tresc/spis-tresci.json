@@ -415,13 +415,15 @@
             {
               "id": "mat-12-01",
               "tytul": "Prawdopodobieństwo klasyczne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-12-01-prawdopodobienstwo.md"
             },
             {
               "id": "mat-12-02",
               "tytul": "Średnia arytmetyczna i średnia ważona (XII.2)",
-              "status": "planowany",
-              "uwagi": "Odchylenia standardowego nie ma w wymaganiach od 2025; mediana do potwierdzenia [Z]"
+              "status": "gotowy",
+              "uwagi": "Odchylenia standardowego nie ma w wymaganiach od 2025; mediana do potwierdzenia [Z]",
+              "plik": "matematyka/moduly/mat-12-02-srednie-mediana.md"
             }
           ]
         },
@@ -445,7 +447,8 @@
             {
               "id": "mat-14-01",
               "tytul": "Dowody algebraiczne: podzielność, reszty, proste nierówności",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-14-01-dowody-algebraiczne.md"
             }
           ]
         }
