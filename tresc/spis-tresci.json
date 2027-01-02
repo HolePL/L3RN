@@ -314,12 +314,14 @@
             {
               "id": "mat-08-08",
               "tytul": "Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-08-punkty-szczegolne.md"
             },
             {
               "id": "mat-08-07",
               "tytul": "Dowody geometryczne",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-08-07-dowody-geometryczne.md"
             }
           ]
         },
@@ -330,12 +332,14 @@
             {
               "id": "mat-09-01",
               "tytul": "Równanie prostej, proste równoległe i prostopadłe",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-01-rownanie-prostej.md"
             },
             {
               "id": "mat-09-02",
               "tytul": "Długość i środek odcinka",
-              "status": "planowany"
+              "status": "gotowy",
+              "plik": "matematyka/moduly/mat-09-02-dlugosc-srodek-odcinka.md"
             },
             {
               "id": "mat-09-03",

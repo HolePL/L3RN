@@ -76,12 +76,12 @@ _Egzamin: 5 maja 2027, 180 min, 50 pkt (25 zamknięte + 25 otwarte), 27–39 zad
 - `mat-08-05` Okrąg i koło: kąty środkowe i wpisane, styczna ✓
   - 🎞 Przesuwanie wierzchołka kąta wpisanego po okręgu: miara kąta się nie zmienia
 - `mat-08-06` Pola i obwody, wycinek koła i długość łuku (VIII.6) ✓
-- `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10)
-- `mat-08-07` Dowody geometryczne
+- `mat-08-08` Punkty szczególne trójkąta: środki okręgów wpisanego i opisanego, ortocentrum, środek ciężkości (VIII.10) ✓
+- `mat-08-07` Dowody geometryczne ✓
 
 ### mat-09 Geometria analityczna
-- `mat-09-01` Równanie prostej, proste równoległe i prostopadłe
-- `mat-09-02` Długość i środek odcinka
+- `mat-09-01` Równanie prostej, proste równoległe i prostopadłe ✓
+- `mat-09-02` Długość i środek odcinka ✓
 - `mat-09-03` Równanie okręgu
   - 🎞 Okrąg z przeciąganym środkiem (a, b) i promieniem r; równanie aktualizuje się na żywo
 - `mat-09-04` Symetrie względem osi i początku układu
